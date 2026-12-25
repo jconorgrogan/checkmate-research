@@ -1,0 +1,6 @@
+name = "checkmate"
+version = "0.1.0"
+defaultTargets = ["Checkmate"]
+
+[[lean_lib]]
+name = "Checkmate"

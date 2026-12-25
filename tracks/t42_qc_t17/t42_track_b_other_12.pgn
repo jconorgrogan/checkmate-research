@@ -1,0 +1,120 @@
+[Event "SA-42 Audit: E3_2step_pawn_mate_pinned_EP"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 f5 2. Rh3 f4 3. Rf3 e6 4. g3 Ke7 5. Bg2 Kf6 6. Nh3 Kf5 7. d3 e5 8. Ng5 g6 9. b3 Be7 10. Bb2 Bf6 11. Qd2 Nh6 12. Nc3 Ng4 13. e4# 1-0
+
+[Event "SA-42 Audit: E4_DoubleCheck_Bishop_Knight"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Nf3 e6 2. Nd4 Ke7 3. b3 Kf6 4. Bb2 Ke5 5. e4 f6 6. d3 d6 7. g3 Na6 8. Nf3# 1-0
+
+[Event "SA-42 Audit: E5_DoubleCheck_Rook_Bishop"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. d3 e6 2. Be3 Ke7 3. Bc5+ Kf6 4. a4 Ke5 5. Ra3 f6 6. Rb3 d6 7. Rb5 Na6 8. e4 Nb8 9. g3 Na6 10. c3 Nb8 11. Bd4# 1-0
+
+[Event "SA-42 Audit: E7_Black_Knight_in_sealed_a1b1"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Na3 Na6 2. Rb1 Nc5 3. Nh3 Nb3 4. Ng5 Na1 5. Nb5 e6 6. e3 Ne7 7. Be2 Nc6 8. O-O Be7 9. Re1 O-O 10. Rf1 Kh8 11. Re1 f6 12. Rf1 Rg8 13. Nf7# 1-0
+
+[Event "SA-42 Audit: E11_DoubleCheck_Queen_Rook"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. b4 e6 2. a4 Ke7 3. Ra3 Kf6 4. Rd3 Ke5 5. Rd4 f6 6. Ba3 d6 7. Qc1 Na6 8. Qb2 Nb8 9. g3 Na6 10. f3 Nb8 11. c4 Na6 12. Bh3 Nb8 13. Re4# 1-0
+
+[Event "SA-42 Audit: E12_Trapped_BR_on_Wfile"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. d3 Na6 2. c3 Rb8 3. Na3 Nc5 4. Be3 e6 5. Qd2 Ne7 6. O-O-O Nc6 7. Kb1 Be7 8. Nh3 O-O 9. Ng5 Kh8 10. Nc2 f6 11. Na3 Rg8 12. Nf7# 1-0
+
+[Event "SA-42 Extra: E1_Castle_OO_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. f4 e6 2. f5 Ke7 3. Nf3 Kf6 4. Ne5 Kg5 5. b3 Kf4 6. Bb2 Na6 7. e4 Nb8 8. Nc4 Na6 9. d4 Nb8 10. g4 Na6 11. h4 Nb8 12. Qd3 Na6 13. Qh3 Nb8 14. Bd3 Na6 15. O-O# 1-0
+
+[Event "SA-42 Extra: E2_Castle_OOO_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. d4 e6 2. d5 Ke7 3. Nc3 Kd6 4. Na4 Ke5 5. e4 Kd6 6. Qe2 Ke5 7. b3 Kd4 8. c4 Na6 9. Bg5 Nb8 10. Bh4 Na6 11. f4 Nb8 12. Qf3 Na6 13. O-O-O# 1-0
+
+[Event "SA-42 Extra: E10_Same_file_W_B_xray_cover"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 b5 2. a5 b4 3. a6 b3 4. Ra4 d5 5. Rb4 Kd7 6. g3 Kc6 7. Bh3 Kd6 8. c4 Ke5 9. c5 f6 10. Rb6 Bb7 11. Na3 Nh6 12. Nc2 Ng8 13. Re6# 1-0
+
+[Event "SA-42 Final: E8_Trapped_Ra1_on_b1_BK_on_c2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. c4 e6 2. Na3 Ke7 3. Rb1 Kd6 4. e3 Ke5 5. g3 Ke4 6. Bh3 Kd3 7. Nb5 Na6 8. Qg4 Nb8 9. Ne2 Kc2 10. Bg2 Na6 11. Nbc3 Nb8 12. O-O Na6 13. Be4# 1-0
+
+[Event "SA-42 Final: E6_Pinned_BQ_and_BP_adj_checker"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 e6 2. Ra3 Ke7 3. Rc3 Kf6 4. b3 Ke5 5. d3 d5 6. Rc5 Qf6 7. e3 Qf4 8. g3 Qd4 9. Bb2 f6 10. e4 Bd6 11. Na3 Na6 12. Nc4# 1-0
+
+[Event "SA-42 Final: E9_Pinned_BR_cant_block_slider_check"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 e6 2. Rh3 Ke7 3. Rc3 Kf6 4. b3 Ke5 5. d3 f6 6. e3 Nh6 7. g3 Nf7 8. Nd2 Nd6 9. Ne2 h5 10. Bg2 Rh6 11. Kf1 Rg6 12. a4 Rg4 13. a5 Rd4 14. e4 c6 15. Bb2 b5 16. Rc5# 1-0
+

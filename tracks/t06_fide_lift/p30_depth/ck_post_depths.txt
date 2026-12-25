@@ -1,0 +1,4 @@
+0 0 132000 448597 74500 0 max_reached_d=4 max_t=2 max_chk=2
+0 1 264500 916223 157500 0 max_reached_d=3 max_t=3 max_chk=2
+1 0 132000 448597 74500 0 max_reached_d=4 max_t=2 max_chk=2
+1 1 264500 916133 157500 0 max_reached_d=3 max_t=3 max_chk=2

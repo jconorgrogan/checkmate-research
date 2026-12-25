@@ -1,0 +1,272 @@
+'Checkmate.FiniteType.card_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.FiniteType.even_card_of_fpf_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.J_fpf' does not depend on any axioms
+'Checkmate.MateSystem.W_eq_P_add_U' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.B_eq_P_add_V' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.diff_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.universalPairing_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.colorEquality_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.evenTotal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.universalPairing_imp_colorEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.colorEquality_imp_evenTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.even_reachable_of_universalPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.colorEquality_of_exclusive_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.sep_colorEquality_not_universalPairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.sep_evenTotal_not_colorEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.sep_not_evenTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.no_placement_twin_imp_no_full_twin' does not depend on any axioms
+'Checkmate.no_full_twin_not_imp_no_placement_twin' does not depend on any axioms
+'Checkmate.ChessRules.Walk.no_reset_in_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.cycle_endClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.erase_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.eraseAllLoops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.twoSided_loop_erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.walk_rights' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.usedRights_disjoint_terminal' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.transfer' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.clockBound_of_firstResetDist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.clockBound_of_allQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.mate_occurs_once' depends on axioms: [propext]
+'Checkmate.ChessRules.not_isDead_of_walk_to_mate' does not depend on any axioms
+'Checkmate.ChessRules.FIDEMateGame.no_dead_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.FIDEMateGame.mirror' depends on axioms: [propext]
+'Checkmate.ChessRules.moveGraph_prefix_replacement' depends on axioms: [propext]
+'Checkmate.ChessRules.fide_direct_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.fide_splicing_with_loop_erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.f3_clock_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.exact_terminal_rights_eq' depends on axioms: [propext]
+'Checkmate.ChessRules.fide_exact_rights_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.downward_closure_terminal_rights' depends on axioms: [propext]
+'Checkmate.ChessRules.downward_closure_terminal_mate_rights' depends on axioms: [propext]
+'Checkmate.ChessRules.fide_downward_closure_terminal_rights' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.wp_attacks_no_bk_neighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.wk_defends_wp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.bk_on_edge_file' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.aFile_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.mem_allGeomMates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.allGeomMates_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.allGeomMates_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.geomCount_eq_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.edgeFileCaptures_lower_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.six_pawn_capture_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.six_pawn_exceeds_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.mem_allAdmissibleMates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.allAdmissibleMates_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.admissibleCount_eq_N' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.N_values' does not depend on any axioms
+'Checkmate.SingleFile.N_total_172' does not depend on any axioms
+'Checkmate.SingleFile.allAdmissibleMates_length' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.bothWinners_admissible_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.geom_count_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.SingleFile.wk_not_checked_by_bp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.step_reserved_invariant' depends on axioms: [propext]
+'Checkmate.ChessRules.certTree_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.root_family_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.step_exact_reserved_invariant' depends on axioms: [propext]
+'Checkmate.ChessRules.certTree_exactRights_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.toyRules_inhabited_fide_mate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.toyRules_certTree_demo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.toyRules_certTree_sound_demo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.allQuiet_iff_firstResetDist_none' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.firstResetDist_append_reset' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.clockBound_149_of_allQuiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.onePly_imp_twoPlyQuietClosed' does not depend on any axioms
+'Checkmate.ChessRules.onePlyQuietClosed_walk' does not depend on any axioms
+'Checkmate.ChessRules.twoPlyQuietClosed_walk' depends on axioms: [propext]
+'Checkmate.ChessRules.quietClosed_splicing_149' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.quietClosed_halfClock_75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.twoPlyQuietClosed_splicing_148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.twoPlyQuietClosed_halfClock_73' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.forcedEarlyReset_fide_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.quietDiameter_fide_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.quietDiameter_uniform_fide_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.quietEccentricity_fide_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.lexLt_wf' depends on axioms: [Classical.choice]
+'Checkmate.lexLt_minimal_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.linearMeasure_strict_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.mirrorPreservesNoCastle_of_eq' does not depend on any axioms
+'Checkmate.ChessRules.Walk.isNoCastle_mirror' depends on axioms: [propext]
+'Checkmate.ChessRules.noCastleMateReachable_imp_moveGraph' does not depend on any axioms
+'Checkmate.ChessRules.noCastle_prefix_replacement' depends on axioms: [propext]
+'Checkmate.ChessRules.noCastleJoinable_imp_pairedExit' depends on axioms: [propext]
+'Checkmate.ChessRules.base_layer_no_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.noCastle_layer_descent' depends on axioms: [propext, Classical.choice]
+'Checkmate.ChessRules.noCastle_universal_pairing' depends on axioms: [propext, Classical.choice]
+'Checkmate.ChessRules.global_castling_necessity' depends on axioms: [propext, Classical.choice]
+'Checkmate.ChessRules.fide_global_castling_necessity' depends on axioms: [propext, Classical.choice]
+'Checkmate.MateSystem.stratum_universalPairing_and_colorEquality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.MateSystem.all_n_colorEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.MateSystem.all_n_p_colorEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.noCastle_descent_imp_all_n_colorEquality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.sa19Edge_strict_descent' depends on axioms: [propext, Classical.choice]
+'Checkmate.sa19_terminal_layers_empty' depends on axioms: [propext, Classical.choice]
+'Checkmate.sa19_universal_noCastle_pairing' depends on axioms: [propext, Classical.choice]
+'Checkmate.sa19_global_castling_necessity' depends on axioms: [propext, Classical.choice]
+'Checkmate.RetrogradeDepth.fide_switch_bound_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.fide_switch_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.fide_switch_length_bound_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.fide_switch_bound_nonfinal_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.fide_switch_length_bound_terminal_reset' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.RetrogradeDepth.clockBound_imp_fideClockOk' does not depend on any axioms
+'Checkmate.RetrogradeDepth.walk_switch_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.file_pigeonhole_collisions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.file_pigeonhole_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.pawn_push_bound_general' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.pawn_push_bound_frozen_home' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.opposing_file_push_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.opposing_file_eq_11_forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.eight_file_sum_88_forces_all_promote' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.RetrogradeDepth.corner_file_a_le_10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.corner_obstruction_32_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.corner_obstruction_31_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.split_first_switch' depends on axioms: [propext]
+'Checkmate.RetrogradeDepth.runs_of_switchCount_le_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.runs_of_switchCount_le_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.min_side_captures_ge_11_32_6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.min_side_captures_ge_11_31_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.forced_three_switches_R114' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.forced_two_switches_of_high_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.m_le_5_length_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.R_114_forces_tight_params' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.m_ge_6_length_bound_17247' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.m_ge_6_nofile_length_bound_17248' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.retrograde_depth_upper_bound_17248' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.RetrogradeDepth.retrograde_depth_nofile_upper_bound_17249' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.RetrogradeDepth.end_to_end_m_ge_6_sequence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.end_to_end_m_le_5_sequence_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.end_to_end_m_ge_6_fileCondition_17247' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.RetrogradeDepth.end_to_end_m_ge_6_nofile_sequence_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.RetrogradeDepth.fide_switch_bound_sharp_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.RetrogradeDepth.retrograde_interval_summary' does not depend on any axioms
+'Checkmate.ChessRules.Walk.clockBound_iff_clocks' depends on axioms: [propext, Quot.sound]
+'Checkmate.ChessRules.Walk.clockBound_iff_maxNonFinal_and_end' depends on axioms: [propext, Quot.sound]
+'Checkmate.ChessRules.Walk.fide75_iff_explicit' depends on axioms: [propext, Quot.sound]
+'Checkmate.ChessRules.Walk.mate_precedence_at_ply_150' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.nonFinal_150_violates_fide75' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.repCount_le_maxRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.fiveFoldOk_iff_maxRep_lt_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.nodup_iff_maxRep_eq_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.flatten_resetSegments' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.disjoint_states_across_reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.nodup_iff_all_resetSegments_nodup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.eraseAllLoops_maxNonFinalClock_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.eraseAllLoops_maxClock_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.eraseAllLoops_maxRep_and_segments' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.eraseAllLoops_strictly_shorter_of_dup' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.ChessRules.Walk.eraseAllLoops_fide_mate_game' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.suffixLoopErase_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.suffixLoopErase_fiveFoldOk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.fide_suffix_loop_erasure_splicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.fide_suffix_loop_erasure_exactRights_splicing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.ChessRules.fide_global_loop_erasure_splicing_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.verbatim_splice_fivefold_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ply150_mate_precedence_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeAtt_of_drawExit' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.safeFromAtt_mono_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.InvariantDefense.SafetyGame.safeFromAtt_mono_threshold' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeAtt_mono_threshold' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeDef_mono_threshold' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.strategy_sound_imp_safeFromAtt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.InvariantDefense.SafetyGame.strategy_infinite_sound_imp_safe' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.InvariantDefense.SafetyGame.concreteInvariant_infinite_horizon' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.concretePolicyInvariant_strategy_sound' does not depend on any axioms
+'Checkmate.InvariantDefense.abstract_coarsening_strengthens_adversary' does not depend on any axioms
+'Checkmate.InvariantDefense.abstractBFS_infinite_horizon' does not depend on any axioms
+'Checkmate.InvariantDefense.abstractBFS_stateful_strategy_sound' does not depend on any axioms
+'Checkmate.InvariantDefense.opening_plus_abstractBFS_infinite_horizon_att' does not depend on any axioms
+'Checkmate.InvariantDefense.opening_plus_abstractBFS_infinite_horizon_def' does not depend on any axioms
+'Checkmate.InvariantDefense.mirror_transfer_safeFromAtt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.InvariantDefense.both_colors_defense_of_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.InvariantDefense.threeCaptures_both_colors_infinite_horizon' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.InvariantDefense.fourCaptures_both_colors_and_implies_threeCaptures' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.InvariantDefense.toySafety_infinite_horizon_demo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.isNoCastle_iff_forall_moves' depends on axioms: [propext, Quot.sound]
+'Checkmate.ChessRules.Walk.walk_executesCastle_iff_usedRights_ne_empty' depends on axioms: [propext, Quot.sound]
+'Checkmate.ChessRules.Walk.walk_not_executesCastle_iff_isNoCastle' depends on axioms: [propext, Quot.sound]
+'Checkmate.ChessRules.Walk.walk_executesCastle_iff_castleCount_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.ChessRules.Walk.walk_executesCastle_iff_hasCastlingSplit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.noCastle_descent_imp_all_n_p_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.sa19_imp_all_n_p_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.global_castling_necessity_from_stratified_noCastle' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.noCastle_descent_path_castling_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.sa19_path_castling_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.fide_path_castling_necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.CoupledMateSystem.full_W_B_decompose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.CoupledMateSystem.asymmetry_reduces_to_castlingForced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.CoupledMateSystem.unmatched_implies_castlingForced' depends on axioms: [propext]
+'Checkmate.CoupledMateSystem.full_universalPairing_iff_castlingForced_paired' depends on axioms: [propext]
+'Checkmate.CoupledMateSystem.stratum_asymmetry_reduces_to_castlingForced' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.castlingForced_nonempty_compatible_with_universalPairing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.noCastle_pairing_not_sufficient_for_full_colorEquality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.Partition30p13p.File.abcd_efgh_partition' does not depend on any axioms
+'Checkmate.Partition30p13p.File.abcd_efgh_disjoint' does not depend on any axioms
+'Checkmate.Partition30p13p.Shape13.allValid_length' depends on axioms: [propext]
+'Checkmate.Partition30p13p.Shape13.allValid_nodup' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.Shape13.mem_allValid_iff' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.homeClassA_count' depends on axioms: [propext]
+'Checkmate.Partition30p13p.homeClassB_count' depends on axioms: [propext]
+'Checkmate.Partition30p13p.homeClassA_disjoint_B' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.homeShapes_derived_count' depends on axioms: [propext]
+'Checkmate.Partition30p13p.all54_valid_and_nodup' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.all54_entries_consistent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.Partition30p13p.homeShapes54_eq_derived' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.interruption_shape_partition' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.interruption_branch_partition' does not depend on any axioms
+'Checkmate.Partition30p13p.fiftyFour_shape_exact_decompositions' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.layout_ceiling_accounting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.Partition30p13p.flagship_abd_exact' depends on axioms: [propext]
+'Checkmate.Partition30p13p.quadrant_partition_exhaustive_disjoint' does not depend on any axioms
+'Checkmate.Partition30p13p.every_30p13p_history_in_54_shapes' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.quadrant_shape_membership' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.exclusive_shape_quadrant_forcing' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.four_quadrant_closure_imp_full_30p13p_closure' does not depend on any axioms
+'Checkmate.Partition30p13p.partial_quadrant_eliminations' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.four_quadrant_closure_imp_30p13p_colorEquality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.Partition30p13p.q3_q4_exact_ledger_identities' does not depend on any axioms

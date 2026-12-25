@@ -1,0 +1,7 @@
+r0:BD,N,Pa,Pa,Pb,n 1
+r0:BL,N,Pg,Ph,Ph,n 1
+r0:BD,BD,Pd,n,pg|CORNER:h8 2
+r0:BD,BL,Pf,n,pb|CORNER:a8 1
+r0:BL,BL,Pe,n,pb|CORNER:a8 2
+r0:BL,BL,Pf,n,pb|CORNER:a8 1
+r0:BD,BL,Pd,n,pg|CORNER:h8 1

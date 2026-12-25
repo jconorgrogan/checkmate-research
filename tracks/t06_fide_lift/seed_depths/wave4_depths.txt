@@ -1,0 +1,1 @@
+wave4_bishop DONE! paired=(135554730,153143460) miss=(370,370) max_king_steps=7 max_post_h0=38 max_post_h1=32 max_post_h1_t0=31 max_stage_h1_t0=31

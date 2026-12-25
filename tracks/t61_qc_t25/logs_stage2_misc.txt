@@ -1,0 +1,71 @@
+=== exact_stage2_all ===
+========================================================================
+EXACT ALTERNATING-TURN STAGE-2 SUITE (OpenMP 4 threads)
+========================================================================
+  z=a5 (24 (E,l_tag) scans): 100% reached miss=0, EXACT MAX ALTERNATING PLIES = 28
+  z=h5 (24 (E,l_tag) scans): 100% reached miss=0, EXACT MAX ALTERNATING PLIES = 28
+    NOTE z=f6 e=50 lt=2 reached=96670/96678 max_ply=33
+    NOTE z=f6 e=51 lt=2 reached=155635/155647 max_ply=37
+    NOTE z=f6 e=56 lt=1 reached=1650678/1650726 max_ply=45
+    NOTE z=f6 e=56 lt=2 reached=1650686/1650726 max_ply=44
+    NOTE z=f6 e=57 lt=1 reached=2654679/2654751 max_ply=48
+    NOTE z=f6 e=57 lt=2 reached=2654691/2654751 max_ply=48
+    NOTE z=f6 e=48 lt=2 reached=1714904/1715274 max_ply=44
+    NOTE z=f6 e=49 lt=2 reached=2754180/2754741 max_ply=48
+  z=f6 (48 (E,l_tag) FULL 6-piece scans): miss=8, E=0 MAX PLIES = 44, E!=0 MAX PLIES = 48
+    NOTE z=f5 e=50 lt=2 reached=2662740/2663298 max_ply=41
+    NOTE z=f5 e=51 lt=2 reached=4271598/4272444 max_ply=45
+    NOTE z=f5 e=56 lt=1 reached=1650678/1650726 max_ply=41
+    NOTE z=f5 e=56 lt=2 reached=1650686/1650726 max_ply=40
+    NOTE z=f5 e=57 lt=1 reached=2654679/2654751 max_ply=44
+    NOTE z=f5 e=57 lt=2 reached=2654691/2654751 max_ply=44
+    NOTE z=f5 e=48 lt=2 reached=1714904/1715274 max_ply=41
+    NOTE z=f5 e=58 lt=1 reached=2564820/2564892 max_ply=41
+    NOTE z=f5 e=58 lt=2 reached=2564832/2564892 max_ply=41
+    NOTE z=f5 e=49 lt=2 reached=2754180/2754741 max_ply=45
+    NOTE z=f5 e=59 lt=1 reached=4119975/4120083 max_ply=45
+    NOTE z=f5 e=59 lt=2 reached=4119993/4120083 max_ply=45
+  z=f5 (48 (E,l_tag) FULL 6-piece scans): miss=12, E=0 MAX PLIES = 41, E!=0 MAX PLIES = 45
+    NOTE z=c6 e=50 lt=2 reached=2754180/2754741 max_ply=48
+    NOTE z=c6 e=51 lt=2 reached=155635/155647 max_ply=37
+    NOTE z=c6 e=56 lt=1 reached=1650678/1650726 max_ply=44
+    NOTE z=c6 e=56 lt=2 reached=1650686/1650726 max_ply=44
+    NOTE z=c6 e=58 lt=1 reached=2654679/2654751 max_ply=48
+    NOTE z=c6 e=48 lt=2 reached=1714904/1715274 max_ply=44
+    NOTE z=c6 e=49 lt=2 reached=96670/96678 max_ply=33
+    NOTE z=c6 e=58 lt=2 reached=2654691/2654751 max_ply=48
+  z=c6 (48 (E,l_tag) FULL 6-piece scans): miss=8, E=0 MAX PLIES = 44, E!=0 MAX PLIES = 48
+    NOTE z=c5 e=50 lt=2 reached=2754180/2754741 max_ply=45
+    NOTE z=c5 e=51 lt=2 reached=4271598/4272444 max_ply=45
+    NOTE z=c5 e=56 lt=1 reached=1650678/1650726 max_ply=40
+    NOTE z=c5 e=56 lt=2 reached=1650686/1650726 max_ply=40
+    NOTE z=c5 e=57 lt=1 reached=2564820/2564892 max_ply=41
+    NOTE z=c5 e=57 lt=2 reached=2564832/2564892 max_ply=41
+    NOTE z=c5 e=48 lt=2 reached=1714904/1715274 max_ply=41
+    NOTE z=c5 e=58 lt=1 reached=2654679/2654751 max_ply=44
+    NOTE z=c5 e=58 lt=2 reached=2654691/2654751 max_ply=44
+    NOTE z=c5 e=49 lt=2 reached=2662740/2663298 max_ply=41
+    NOTE z=c5 e=59 lt=1 reached=4119975/4120083 max_ply=45
+    NOTE z=c5 e=59 lt=2 reached=4119993/4120083 max_ply=45
+  z=c5 (48 (E,l_tag) FULL 6-piece scans): miss=12, E=0 MAX PLIES = 41, E!=0 MAX PLIES = 45
+=== exact_stage2_verify_zero_miss ===
+VERIFYING unr_with_legal_wait == 0 FOR ALL f3+h3 MASKS OF f6, f5, c6, c5:
+  z=f6 (all 16 f3+h3 masks x 2 l_tags = 32 scans): max_ply=48, unr_with_legal_wait=0 (unr_zero_wait=1171)
+  z=f5 (all 16 f3+h3 masks x 2 l_tags = 32 scans): max_ply=45, unr_with_legal_wait=0 (unr_zero_wait=2885)
+  z=c6 (all 16 f3+h3 masks x 2 l_tags = 32 scans): max_ply=48, unr_with_legal_wait=0 (unr_zero_wait=1171)
+  z=c5 (all 16 f3+h3 masks x 2 l_tags = 32 scans): max_ply=45, unr_with_legal_wait=0 (unr_zero_wait=2885)
+=== exact_stage2_complete ===
+========================================================================
+STEP-2B EXACT 5-PIECE ALTERNATING-TURN BFS ACROSS ALL 8 BISHOP BOUNDARIES
+========================================================================
+  z=b6 (48 scans): E=0 MAX PLIES=36, E!=0 MAX PLIES=40 | unr_with_legal_wait=0 (unr_zero_wait=0)
+  z=b5 (48 scans): E=0 MAX PLIES=36, E!=0 MAX PLIES=40 | unr_with_legal_wait=0 (unr_zero_wait=0)
+  z=d6 (96 scans): E=0 MAX PLIES=36, E!=0 MAX PLIES=40 | unr_with_legal_wait=0 (unr_zero_wait=399)
+  z=d5 (96 scans): E=0 MAX PLIES=36, E!=0 MAX PLIES=40 | unr_with_legal_wait=0 (unr_zero_wait=343)
+  z=e6 (96 scans): E=0 MAX PLIES=36, E!=0 MAX PLIES=40 | unr_with_legal_wait=0 (unr_zero_wait=1936)
+  z=e5 (96 scans): E=0 MAX PLIES=36, E!=0 MAX PLIES=44 | unr_with_legal_wait=0 (unr_zero_wait=1916)
+  z=g6 (96 scans): E=0 MAX PLIES=44, E!=0 MAX PLIES=48 | unr_with_legal_wait=0 (unr_zero_wait=1457)
+  z=g5 (96 scans): E=0 MAX PLIES=44, E!=0 MAX PLIES=48 | unr_with_legal_wait=0 (unr_zero_wait=978)
+=== repair_3396_clean breakdown ===
+next_c1 105
+cont_c1 622

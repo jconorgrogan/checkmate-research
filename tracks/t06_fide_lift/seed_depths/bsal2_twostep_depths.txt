@@ -1,0 +1,72 @@
+bsal2 0 b 1 0 paired_h1=2242952 miss_h1=0 max_c_h0=10 max_c_h1=8 max_pre=26
+bsal2 0 b 1 1 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 b 1 2 paired_h1=1121476 miss_h1=0 max_c_h0=10 max_c_h1=8 max_pre=24
+bsal2 0 b 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 b 2 1 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 b 2 2 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 b 1 0 paired_h1=2242952 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 b 1 1 paired_h1=1121476 miss_h1=0 max_c_h0=10 max_c_h1=10 max_pre=24
+bsal2 1 b 1 2 paired_h1=1121476 miss_h1=0 max_c_h0=10 max_c_h1=9 max_pre=24
+bsal2 1 b 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 b 2 1 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 b 2 2 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 c 1 0 paired_h1=2242952 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 c 1 1 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 c 1 2 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 c 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 c 2 1 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 c 2 2 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 c 1 0 paired_h1=2242952 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 c 1 1 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 c 1 2 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 c 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 c 2 1 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 c 2 2 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 d 1 0 paired_h1=2378376 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 d 1 1 paired_h1=1189188 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 d 1 2 paired_h1=1189188 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 d 2 0 paired_h1=2103296 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 d 2 1 paired_h1=1051648 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 d 2 2 paired_h1=1051648 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 d 1 0 paired_h1=2378376 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 d 1 1 paired_h1=1189188 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 d 1 2 paired_h1=1189188 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 d 2 0 paired_h1=2103296 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 d 2 1 paired_h1=1051648 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 d 2 2 paired_h1=1051648 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 e 1 0 paired_h1=2242952 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 e 1 1 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 e 1 2 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=6 max_pre=24
+bsal2 0 e 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 e 2 1 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 e 2 2 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=6 max_pre=24
+bsal2 1 e 1 0 paired_h1=2242952 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 e 1 1 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 e 1 2 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 e 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 1 e 2 1 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 1 e 2 2 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 g 1 0 paired_h1=2242952 miss_h1=0 max_c_h0=10 max_c_h1=8 max_pre=26
+bsal2 0 g 1 1 paired_h1=1121476 miss_h1=0 max_c_h0=10 max_c_h1=8 max_pre=24
+bsal2 0 g 1 2 paired_h1=1121476 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 g 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=26
+bsal2 0 g 2 1 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+bsal2 0 g 2 2 paired_h1=990020 miss_h1=0 max_c_h0=8 max_c_h1=8 max_pre=24
+twostep 0 a 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 a 2 1 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 a 2 2 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 a 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 a 2 1 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 a 2 2 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 f 2 0 paired_h1=2103296 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 f 2 1 paired_h1=1051648 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 f 2 2 paired_h1=1051648 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 f 2 0 paired_h1=2103296 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 f 2 1 paired_h1=1051648 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 f 2 2 paired_h1=1051648 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 h 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 h 2 1 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 0 h 2 2 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 h 2 0 paired_h1=1980040 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 h 2 1 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2
+twostep 1 h 2 2 paired_h1=990020 miss_h1=0 max_c_h0=2 max_c_h1=2

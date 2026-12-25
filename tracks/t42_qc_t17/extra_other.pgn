@@ -1,0 +1,30 @@
+[Event "SA-42 Extra: E1_Castle_OO_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. f4 e6 2. f5 Ke7 3. Nf3 Kf6 4. Ne5 Kg5 5. b3 Kf4 6. Bb2 Na6 7. e4 Nb8 8. Nc4 Na6 9. d4 Nb8 10. g4 Na6 11. h4 Nb8 12. Qd3 Na6 13. Qh3 Nb8 14. Bd3 Na6 15. O-O# 1-0
+
+[Event "SA-42 Extra: E2_Castle_OOO_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. d4 e6 2. d5 Ke7 3. Nc3 Kd6 4. Na4 Ke5 5. e4 Kd6 6. Qe2 Ke5 7. b3 Kd4 8. c4 Na6 9. Bg5 Nb8 10. Bh4 Na6 11. f4 Nb8 12. Qf3 Na6 13. O-O-O# 1-0
+
+[Event "SA-42 Extra: E10_Same_file_W_B_xray_cover"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 b5 2. a5 b4 3. a6 b3 4. Ra4 d5 5. Rb4 Kd7 6. g3 Kc6 7. Bh3 Kd6 8. c4 Ke5 9. c5 f6 10. Rb6 Bb7 11. Na3 Nh6 12. Nc2 Ng8 13. Re6# 1-0
+

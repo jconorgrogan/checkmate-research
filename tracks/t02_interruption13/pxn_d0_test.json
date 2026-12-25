@@ -1,0 +1,54 @@
+{
+ "d0_solved": 153,
+ "d0_total": 161,
+ "d0_failed": [
+  [
+   "f6g5+g2h3",
+   "KQkq",
+   false,
+   "r1bqkb1r/1pppp1pN/p6p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ],
+  [
+   "f6g5+g2h3",
+   "Kkq",
+   false,
+   "r1bqkb1r/1pppp1pN/p6p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ],
+  [
+   "f6g5+g2h3",
+   "Qkq",
+   false,
+   "r1bqkb1r/1pppp1pN/p6p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ],
+  [
+   "f6g5+g2h3",
+   "kq",
+   false,
+   "r1bqkb1r/1pppp1pN/p6p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ],
+  [
+   "f6g5+g2h3",
+   "KQkq",
+   false,
+   "r1bqkb1r/ppppp1pN/7p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ],
+  [
+   "f6g5+g2h3",
+   "Kkq",
+   false,
+   "r1bqkb1r/ppppp1pN/7p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ],
+  [
+   "f6g5+g2h3",
+   "Qkq",
+   false,
+   "r1bqkb1r/ppppp1pN/7p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ],
+  [
+   "f6g5+g2h3",
+   "kq",
+   false,
+   "r1bqkb1r/ppppp1pN/7p/6p1/8/7P/PPPPPP1P/R1BQKBnR"
+  ]
+ ]
+}

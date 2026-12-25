@@ -1,0 +1,110 @@
+[Event "SA-42 Audit: KILL_A1_WK_on_g1_e2g2h2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Nh3 e6 2. f3 Ne7 3. Kf2 Nec6 4. Kg1 Be7 5. Ng5 O-O 6. Na3 Kh8 7. Nb1 f6 8. Na3 Rg8 9. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_A2_WQ_on_g1_e2g2h2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Nh3 e6 2. f3 Ne7 3. d3 Nec6 4. Qd2 Be7 5. Qe3 O-O 6. Qf2 Kh8 7. Qg1 f6 8. Ng5 Rg8 9. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_A3_WBd_on_g1_e2g2h2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Nh3 e6 2. f3 Ne7 3. d3 Nec6 4. Be3 Be7 5. Bf2 O-O 6. Bg1 Kh8 7. Ng5 f6 8. Na3 Rg8 9. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_A4_BQ_on_g1_e2g2h2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Nh3 e6 2. f3 Qh4+ 3. Nf2 Ne7 4. d3 Nec6 5. Qd2 Be7 6. Kd1 O-O 7. Nh3 Qf2 8. Ng5 Qg1 9. Na3 Kh8 10. Nb1 f6 11. Na3 Rg8 12. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_A5_BBd_on_g1_e2g2h2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Nh3 e6 2. f3 Bc5 3. d3 Bf2+ 4. Kd2 Bg1 5. Ng5 Ne7 6. Na3 O-O 7. Nb1 Kh8 8. Na3 f6 9. Nb1 Rg8 10. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_B1_WK_on_b1_a2b2d2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Na3 e6 2. c3 Ne7 3. e3 Nec6 4. Ke2 Be7 5. Kd3 O-O 6. Kc2 Kh8 7. Kb1 f6 8. Nh3 Rg8 9. Ng5 Na6 10. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_B2_WBl_on_b1_a2b2d2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Na3 e6 2. c3 Ne7 3. e3 Nec6 4. Be2 Be7 5. Bf3 O-O 6. Be4 Kh8 7. Bc2 f6 8. Bb1 Rg8 9. Nh3 Na6 10. Ng5 Nab8 11. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_B3_WQ_on_b1_a2b2d2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Na3 e6 2. c3 Ne7 3. Qc2 Nec6 4. Qb1 Be7 5. Nh3 O-O 6. Ng5 Kh8 7. Nc2 f6 8. Na3 Rg8 9. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_C1_BK_mated_on_g8_e7g7h7_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. e4 Nh6 2. d4 f6 3. Nf3 Nf5 4. Nc3 Nd6 5. Bd3 Nb5 6. O-O Kf7 7. Re1 Kg8 8. Ng5 Na6 9. Qh5 Nb8 10. Qf7# 1-0
+
+[Event "SA-42 Audit: KILL_D1_WQ_on_b8_a7b7d7_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. e4 Na6 2. d4 c6 3. Nf3 Nc7 4. Bc4 Nb5 5. Bf4 e6 6. Qd3 Ne7 7. Qb3 Ng6 8. Qb4 Be7 9. Qa5 O-O 10. Qc7 Kh8 11. Qb8 Rg8 12. Ng5 f6 13. Nf7# 1-0
+
+[Event "SA-42 Audit: KILL_D2_WBd_on_b8_a7b7d7_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. e4 Na6 2. d4 c6 3. Nf3 Nc7 4. Bf4 Nb5 5. Bc4 e6 6. O-O Ne7 7. Be5 Ng6 8. Bc7 Be7 9. Bb8 O-O 10. Ng5 Kh8 11. Nc3 f6 12. Nb1 Rg8 13. Nf7# 1-0
+

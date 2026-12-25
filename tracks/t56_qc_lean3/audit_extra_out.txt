@@ -1,0 +1,589 @@
+@Checkmate.ChessRules.Walk.clockBound_iff_clocks : ∀ {R : Checkmate.ChessRules} {M₁ M₂ c₀ : Nat} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂),
+  Checkmate.ChessRules.Walk.ClockBound M₁ M₂ c₀ w ↔
+    (∀ (c : Nat), c ∈ Checkmate.ChessRules.Walk.nonFinalClocks c₀ w → c ≤ M₁) ∧
+      Checkmate.ChessRules.Walk.endClock c₀ w ≤ M₂
+@Checkmate.ChessRules.Walk.clockBound_iff_maxNonFinal_and_end : ∀ {R : Checkmate.ChessRules} {M₁ M₂ c₀ : Nat}
+  {s₁ s₂ : R.State} (w : R.Walk s₁ s₂),
+  Checkmate.ChessRules.Walk.ClockBound M₁ M₂ c₀ w ↔
+    Checkmate.ChessRules.Walk.maxNonFinalClock c₀ w ≤ M₁ ∧ Checkmate.ChessRules.Walk.endClock c₀ w ≤ M₂
+@Checkmate.ChessRules.Walk.fide75_iff_explicit : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State} (w : R.Walk s₁ s₂),
+  Checkmate.ChessRules.Walk.ClockBound 149 150 0 w ↔
+    Checkmate.ChessRules.Walk.maxNonFinalClock 0 w ≤ 149 ∧ Checkmate.ChessRules.Walk.endClock 0 w ≤ 150
+@Checkmate.ChessRules.Walk.mate_precedence_at_ply_150 : {R : Checkmate.ChessRules} →
+  {starter : Checkmate.Color} →
+    {s_end : R.State} →
+      (w : R.Walk (R.startFor starter) s_end) →
+        R.isMate s_end →
+          Checkmate.ChessRules.Walk.maxNonFinalClock 0 w ≤ 149 →
+            Checkmate.ChessRules.Walk.endClock 0 w = 150 → w.FiveFoldOk → R.FIDEMateGame starter s_end
+@Checkmate.ChessRules.Walk.nonFinal_150_violates_fide75 : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂) {c : Nat},
+  c ∈ Checkmate.ChessRules.Walk.nonFinalClocks 0 w → 150 ≤ c → ¬Checkmate.ChessRules.Walk.ClockBound 149 150 0 w
+@Checkmate.ChessRules.Walk.repCount_le_maxRep : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State} (w : R.Walk s₁ s₂)
+  (x : R.State), w.repCount x ≤ w.maxRep
+@Checkmate.ChessRules.Walk.fiveFoldOk_iff_maxRep_lt_five : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), w.FiveFoldOk ↔ w.maxRep < 5
+@Checkmate.ChessRules.Walk.nodup_iff_maxRep_eq_one : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State} (w : R.Walk s₁ s₂),
+  w.states.Nodup ↔ w.maxRep = 1
+@Checkmate.ChessRules.Walk.flatten_resetSegments : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State} (w : R.Walk s₁ s₂),
+  w.resetSegments.flatten = w.states
+@Checkmate.ChessRules.Walk.disjoint_states_across_reset : ∀ {R : Checkmate.ChessRules} {s₀ s₁ s₂ s₃ : R.State}
+  (w₁ : R.Walk s₀ s₁) (m : R.Move),
+  R.LegalStep s₁ m s₂ → ∀ (w₂ : R.Walk s₂ s₃), R.isReset m = true → ∀ {x : R.State}, x ∈ w₁.states → ¬x ∈ w₂.states
+@Checkmate.ChessRules.Walk.nodup_iff_all_resetSegments_nodup : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), w.states.Nodup ↔ ∀ (seg : List R.State), seg ∈ w.resetSegments → seg.Nodup
+@Checkmate.ChessRules.Walk.eraseAllLoops_maxNonFinalClock_le : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂) (c₀ : Nat),
+  Checkmate.ChessRules.Walk.maxNonFinalClock c₀ w.eraseAllLoops.fst ≤ Checkmate.ChessRules.Walk.maxNonFinalClock c₀ w
+@Checkmate.ChessRules.Walk.eraseAllLoops_maxClock_le : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State} (w : R.Walk s₁ s₂)
+  (c₀ : Nat), Checkmate.ChessRules.Walk.maxClock c₀ w.eraseAllLoops.fst ≤ Checkmate.ChessRules.Walk.maxClock c₀ w
+@Checkmate.ChessRules.Walk.eraseAllLoops_maxRep_and_segments : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂),
+  have w' := w.eraseAllLoops.fst;
+  w'.maxRep = 1 ∧ w'.FiveFoldOk ∧ ∀ (seg : List R.State), seg ∈ w'.resetSegments → seg.Nodup
+@Checkmate.ChessRules.Walk.eraseAllLoops_strictly_shorter_of_dup : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), ¬w.states.Nodup → w.eraseAllLoops.fst.length < w.length
+@Checkmate.ChessRules.Walk.eraseAllLoops_fide_mate_game : ∀ {R : Checkmate.ChessRules} {starter : Checkmate.Color}
+  {s_end : R.State} (w : R.Walk (R.startFor starter) s_end),
+  R.isMate s_end →
+    Checkmate.ChessRules.Walk.ClockBound 149 150 0 w →
+      ∃ G,
+        G.walk.states.Nodup ∧
+          (∀ (seg : List R.State), seg ∈ G.walk.resetSegments → seg.Nodup) ∧
+            G.walk.maxRep = 1 ∧
+              G.walk.length ≤ w.length ∧
+                Checkmate.ChessRules.Walk.maxNonFinalClock 0 G.walk ≤ Checkmate.ChessRules.Walk.maxNonFinalClock 0 w ∧
+                  Checkmate.ChessRules.Walk.endClock 0 G.walk ≤ Checkmate.ChessRules.Walk.endClock 0 w ∧
+                    Checkmate.ChessRules.Walk.maxClock 0 G.walk ≤ Checkmate.ChessRules.Walk.maxClock 0 w
+@Checkmate.ChessRules.Walk.suffixLoopErase_properties : ∀ {R : Checkmate.ChessRules} {s₀ s s_end : R.State}
+  (p : R.Walk s₀ s) (q : R.Walk s s_end) (c₀ : Nat),
+  have w := p.suffixLoopErase q;
+  w.length ≤ (p.append q).length ∧
+    Checkmate.ChessRules.Walk.endClock c₀ w ≤ Checkmate.ChessRules.Walk.endClock c₀ (p.append q) ∧
+      Checkmate.ChessRules.Walk.maxNonFinalClock c₀ w ≤ Checkmate.ChessRules.Walk.maxNonFinalClock c₀ (p.append q) ∧
+        (∀ (M₁ M₂ : Nat),
+            Checkmate.ChessRules.Walk.ClockBound M₁ M₂ c₀ (p.append q) →
+              Checkmate.ChessRules.Walk.ClockBound M₁ M₂ c₀ w) ∧
+          (∀ (x : R.State), w.repCount x ≤ p.repCount x + 1) ∧ w.maxRep ≤ p.maxRep + 1
+@Checkmate.ChessRules.Walk.suffixLoopErase_fiveFoldOk : ∀ {R : Checkmate.ChessRules} {s₀ s s_end : R.State}
+  (p : R.Walk s₀ s) (q : R.Walk s s_end), p.maxRep ≤ 3 → (p.suffixLoopErase q).FiveFoldOk
+Checkmate.ChessRules.fide_suffix_loop_erasure_splicing : ∀ (R : Checkmate.ChessRules) {starter : Checkmate.Color}
+  {s s_end t : R.State} {origPrefix : R.Walk (R.startFor starter) s} {suf : R.Walk s s_end},
+  Checkmate.ChessRules.Walk.ClockBound 149 150 0 (origPrefix.append suf) →
+    R.isMate s_end →
+      ∀ (altPrefix : R.Walk (R.startFor starter.flip) t),
+        Checkmate.ChessRules.Walk.ClockBound 149 149 0 altPrefix →
+          altPrefix.maxRep ≤ 3 →
+            t.placement = s.placement →
+              t.turn = s.turn →
+                suf.usedRights ≤ t.rights →
+                  suf.EpCompat t →
+                    R.ClockAdequate (Checkmate.ChessRules.Walk.endClock 0 origPrefix)
+                        (Checkmate.ChessRules.Walk.endClock 0 altPrefix) suf →
+                      ∃ s_twin G,
+                        s_twin.placement = R.mirrorPlacement s_end.placement ∧
+                          G.walk.maxRep ≤ altPrefix.maxRep + 1 ∧ G.walk.length ≤ altPrefix.length + suf.length
+Checkmate.ChessRules.fide_suffix_loop_erasure_exactRights_splicing : ∀ (R : Checkmate.ChessRules)
+  {starter : Checkmate.Color} {s s_end t : R.State} {origPrefix : R.Walk (R.startFor starter) s} {suf : R.Walk s s_end},
+  Checkmate.ChessRules.Walk.ClockBound 149 150 0 (origPrefix.append suf) →
+    R.isMate s_end →
+      ∀ (altPrefix : R.Walk (R.startFor starter.flip) t),
+        Checkmate.ChessRules.Walk.ClockBound 149 149 0 altPrefix →
+          altPrefix.maxRep ≤ 3 →
+            t.placement = s.placement →
+              t.turn = s.turn →
+                t.rights = suf.usedRights.union s_end.rights →
+                  suf.EpCompat t →
+                    R.ClockAdequate (Checkmate.ChessRules.Walk.endClock 0 origPrefix)
+                        (Checkmate.ChessRules.Walk.endClock 0 altPrefix) suf →
+                      ∃ G, G.walk.maxRep ≤ altPrefix.maxRep + 1
+Checkmate.ChessRules.fide_global_loop_erasure_splicing_complete : ∀ (R : Checkmate.ChessRules)
+  {starter : Checkmate.Color} {s s_end t : R.State} {origPrefix : R.Walk (R.startFor starter) s} {suf : R.Walk s s_end},
+  Checkmate.ChessRules.Walk.ClockBound 149 150 0 (origPrefix.append suf) →
+    R.isMate s_end →
+      ∀ (altPrefix : R.Walk (R.startFor starter.flip) t),
+        Checkmate.ChessRules.Walk.ClockBound 149 149 0 altPrefix →
+          t.placement = s.placement →
+            t.turn = s.turn →
+              suf.usedRights ≤ t.rights →
+                suf.EpCompat t →
+                  R.ClockAdequate (Checkmate.ChessRules.Walk.endClock 0 origPrefix)
+                      (Checkmate.ChessRules.Walk.endClock 0 altPrefix) suf →
+                    ∃ s_twin G,
+                      s_twin.placement = R.mirrorPlacement s_end.placement ∧
+                        G.walk.states.Nodup ∧
+                          (∀ (seg : List R.State), seg ∈ G.walk.resetSegments → seg.Nodup) ∧
+                            G.walk.maxRep = 1 ∧
+                              Checkmate.ChessRules.Walk.maxNonFinalClock 0 G.walk ≤ 149 ∧
+                                Checkmate.ChessRules.Walk.endClock 0 G.walk ≤ 150 ∧
+                                  G.walk.length ≤ altPrefix.length + suf.length
+Checkmate.verbatim_splice_fivefold_counterexample : have orig := Checkmate.demoOrigPrefix✝.append Checkmate.demoSuf✝;
+have verbatim := Checkmate.demoAltPrefix✝.append Checkmate.demoSuf✝;
+have sufErased := Checkmate.demoAltPrefix✝.suffixLoopErase Checkmate.demoSuf✝;
+have globErased := verbatim.eraseAllLoops.fst;
+Checkmate.ChessRules.Walk.ClockBound 149 150 0 orig ∧
+  orig.maxRep = 4 ∧
+    orig.FiveFoldOk ∧
+      Checkmate.ChessRules.Walk.ClockBound 149 149 0 Checkmate.demoAltPrefix✝ ∧
+        Checkmate.ChessRules.Walk.endClock 0 Checkmate.demoAltPrefix✝ =
+            Checkmate.ChessRules.Walk.endClock 0 Checkmate.demoOrigPrefix✝ ∧
+          Checkmate.demoAltPrefix✝.maxRep = 1 ∧
+            verbatim.repCount (Checkmate.ds✝ Checkmate.DemoPlace.hubB Checkmate.Color.black) = 5 ∧
+              ¬verbatim.FiveFoldOk ∧
+                Checkmate.ChessRules.Walk.ClockBound 149 150 0 sufErased ∧
+                  sufErased.maxRep = 2 ∧
+                    sufErased.FiveFoldOk ∧
+                      Checkmate.ChessRules.Walk.ClockBound 149 150 0 globErased ∧
+                        globErased.maxRep = 1 ∧ globErased.FiveFoldOk
+Checkmate.ply150_mate_precedence_witness : (∃ s_end G,
+    Checkmate.ChessRules.Walk.endClock 0 G.walk = 150 ∧
+      Checkmate.ChessRules.Walk.maxNonFinalClock 0 G.walk ≤ 149 ∧ G.walk.maxRep = 1) ∧
+  ∃ s_bad w_bad, ¬Checkmate.ChessRules.Walk.ClockBound 149 150 0 w_bad
+Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeAtt_of_drawExit : ∀ (G : Checkmate.InvariantDefense.SafetyGame)
+  {T : Nat} {s : G.CState}, G.IsDrawExit T s → G.InfiniteHorizonSafeAtt T s
+Checkmate.InvariantDefense.SafetyGame.safeFromAtt_mono_horizon : ∀ (G : Checkmate.InvariantDefense.SafetyGame)
+  {T k₁ k₂ : Nat}, k₁ ≤ k₂ → ∀ {s : G.CState}, G.SafeFromAtt T k₂ s → G.SafeFromAtt T k₁ s
+Checkmate.InvariantDefense.SafetyGame.safeFromAtt_mono_threshold : ∀ (G : Checkmate.InvariantDefense.SafetyGame)
+  {T₁ T₂ : Nat}, T₁ ≤ T₂ → ∀ (k : Nat) {s : G.CState}, G.SafeFromAtt T₁ k s → G.SafeFromAtt T₂ k s
+Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeAtt_mono_threshold : ∀
+  (G : Checkmate.InvariantDefense.SafetyGame) {T₁ T₂ : Nat},
+  T₁ ≤ T₂ → ∀ {s : G.CState}, G.InfiniteHorizonSafeAtt T₁ s → G.InfiniteHorizonSafeAtt T₂ s
+Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeDef_mono_threshold : ∀
+  (G : Checkmate.InvariantDefense.SafetyGame) {T₁ T₂ : Nat},
+  T₁ ≤ T₂ → ∀ {s : G.CState}, G.InfiniteHorizonSafeDef T₁ s → G.InfiniteHorizonSafeDef T₂ s
+Checkmate.InvariantDefense.SafetyGame.strategy_sound_imp_safeFromAtt : ∀ (G : Checkmate.InvariantDefense.SafetyGame)
+  {T : Nat} {σ : G.ConcretePolicy} (k : Nat) {s : G.CState}, ¬G.AttackerWinsAgainst T σ k s → G.SafeFromAtt T k s
+Checkmate.InvariantDefense.SafetyGame.strategy_infinite_sound_imp_safe : ∀ (G : Checkmate.InvariantDefense.SafetyGame)
+  {T : Nat} {σ : G.ConcretePolicy} {s : G.CState},
+  (∀ (k : Nat), ¬G.AttackerWinsAgainst T σ k s) → G.InfiniteHorizonSafeAtt T s
+Checkmate.InvariantDefense.SafetyGame.concreteInvariant_infinite_horizon : ∀ (G : Checkmate.InvariantDefense.SafetyGame)
+  {T : Nat} (inv : G.ConcreteInvariant T) (k : Nat) {s : G.CState}, inv.I s → G.SafeFromAtt T k s
+Checkmate.InvariantDefense.SafetyGame.concretePolicyInvariant_strategy_sound : ∀
+  (G : Checkmate.InvariantDefense.SafetyGame) {T : Nat} (inv : G.ConcretePolicyInvariant T) (k : Nat) {s : G.CState},
+  inv.I s → ¬G.AttackerWinsAgainst T inv.σ k s
+@Checkmate.InvariantDefense.abstract_coarsening_strengthens_adversary : ∀ {G : Checkmate.InvariantDefense.SafetyGame}
+  (D : Checkmate.InvariantDefense.AbstractDomain G) {a a' : D.AState},
+  (∀ (c : G.CState), D.γ a c → D.γ a' c) →
+    ∀ {P : G.CState → Prop}, (∀ (c : G.CState), D.γ a' c → P c) → ∀ (c : G.CState), D.γ a c → P c
+@Checkmate.InvariantDefense.abstractBFS_infinite_horizon : ∀ {G : Checkmate.InvariantDefense.SafetyGame}
+  {D : Checkmate.InvariantDefense.AbstractDomain G} {T : Nat} (bfs : Checkmate.InvariantDefense.ClosedAbstractBFS G D T)
+  {a : D.AState}, a ∈ bfs.states → ∀ {c : G.CState}, D.γ a c → G.InfiniteHorizonSafeAtt T c
+@Checkmate.InvariantDefense.abstractBFS_stateful_strategy_sound : ∀ {G : Checkmate.InvariantDefense.SafetyGame}
+  {D : Checkmate.InvariantDefense.AbstractDomain G} {T : Nat} (bfs : Checkmate.InvariantDefense.ClosedAbstractBFS G D T)
+  (k : Nat) {a : D.AState} {c : G.CState},
+  a ∈ bfs.states → D.γ a c → ¬Checkmate.InvariantDefense.AttackerWinsAgainstBFS bfs k a c
+@Checkmate.InvariantDefense.opening_plus_abstractBFS_infinite_horizon_att : ∀
+  {G : Checkmate.InvariantDefense.SafetyGame} {D : Checkmate.InvariantDefense.AbstractDomain G} {T : Nat}
+  (bfs : Checkmate.InvariantDefense.ClosedAbstractBFS G D T) (d : Nat) {s : G.CState},
+  Checkmate.InvariantDefense.ValidOpeningAtt G D T bfs d s → G.InfiniteHorizonSafeAtt T s
+@Checkmate.InvariantDefense.opening_plus_abstractBFS_infinite_horizon_def : ∀
+  {G : Checkmate.InvariantDefense.SafetyGame} {D : Checkmate.InvariantDefense.AbstractDomain G} {T : Nat}
+  (bfs : Checkmate.InvariantDefense.ClosedAbstractBFS G D T) {d : Nat} {s : G.CState},
+  Checkmate.InvariantDefense.ValidOpeningDef G D T bfs d s → G.InfiniteHorizonSafeDef T s
+@Checkmate.InvariantDefense.mirror_transfer_safeFromAtt : ∀ {G_white G_black : Checkmate.InvariantDefense.SafetyGame}
+  (sym : Checkmate.InvariantDefense.DefenseSymmetry G_white G_black) {T : Nat} (k : Nat) {s : G_black.CState},
+  G_white.SafeFromAtt T k (sym.J s) → G_black.SafeFromAtt T k s
+@Checkmate.InvariantDefense.both_colors_defense_of_mirror : ∀ {G_white G_black : Checkmate.InvariantDefense.SafetyGame}
+  (sym : Checkmate.InvariantDefense.DefenseSymmetry G_white G_black)
+  {D : Checkmate.InvariantDefense.AbstractDomain G_white} {T : Nat}
+  (bfs : Checkmate.InvariantDefense.ClosedAbstractBFS G_white D T) {d₁ d₂ : Nat} {startW : G_white.CState}
+  {startB : G_black.CState},
+  Checkmate.InvariantDefense.ValidOpeningDef G_white D T bfs d₁ startW →
+    Checkmate.InvariantDefense.ValidOpeningAtt G_white D T bfs d₂ (sym.J startB) →
+      G_white.InfiniteHorizonSafeDef T startW ∧ G_black.InfiniteHorizonSafeAtt T startB
+@Checkmate.InvariantDefense.threeCaptures_both_colors_infinite_horizon : ∀
+  {G_white G_black : Checkmate.InvariantDefense.SafetyGame}
+  (sym : Checkmate.InvariantDefense.DefenseSymmetry G_white G_black)
+  {D : Checkmate.InvariantDefense.AbstractDomain G_white}
+  (bfs : Checkmate.InvariantDefense.ClosedAbstractBFS G_white D 29) {d₁ d₂ : Nat} {startW : G_white.CState}
+  {startB : G_black.CState},
+  Checkmate.InvariantDefense.ValidOpeningDef G_white D 29 bfs d₁ startW →
+    Checkmate.InvariantDefense.ValidOpeningAtt G_white D 29 bfs d₂ (sym.J startB) →
+      G_white.InfiniteHorizonSafeDef 29 startW ∧ G_black.InfiniteHorizonSafeAtt 29 startB
+@Checkmate.InvariantDefense.fourCaptures_both_colors_and_implies_threeCaptures : ∀
+  {G_white G_black : Checkmate.InvariantDefense.SafetyGame}
+  (sym : Checkmate.InvariantDefense.DefenseSymmetry G_white G_black)
+  {D : Checkmate.InvariantDefense.AbstractDomain G_white}
+  (bfs : Checkmate.InvariantDefense.ClosedAbstractBFS G_white D 28) {d₁ d₂ : Nat} {startW : G_white.CState}
+  {startB : G_black.CState},
+  Checkmate.InvariantDefense.ValidOpeningDef G_white D 28 bfs d₁ startW →
+    Checkmate.InvariantDefense.ValidOpeningAtt G_white D 28 bfs d₂ (sym.J startB) →
+      (G_white.InfiniteHorizonSafeDef 28 startW ∧ G_black.InfiniteHorizonSafeAtt 28 startB) ∧
+        G_white.InfiniteHorizonSafeDef 29 startW ∧ G_black.InfiniteHorizonSafeAtt 29 startB
+Checkmate.InvariantDefense.toySafety_infinite_horizon_demo : Checkmate.InvariantDefense.toySafetyGame.InfiniteHorizonSafeDef
+  29 { men := 32, phase := 0 }
+@Checkmate.ChessRules.Walk.isNoCastle_iff_forall_moves : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), w.IsNoCastle ↔ ∀ (m : R.Move), m ∈ w.moves → R.usedRights m = Checkmate.Rights.empty
+@Checkmate.ChessRules.Walk.walk_executesCastle_iff_usedRights_ne_empty : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), w.ExecutesCastle ↔ w.usedRights ≠ Checkmate.Rights.empty
+@Checkmate.ChessRules.Walk.walk_not_executesCastle_iff_isNoCastle : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), ¬w.ExecutesCastle ↔ w.IsNoCastle
+@Checkmate.ChessRules.Walk.walk_executesCastle_iff_castleCount_pos : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), w.ExecutesCastle ↔ 0 < w.castleCount
+@Checkmate.ChessRules.Walk.walk_executesCastle_iff_hasCastlingSplit : ∀ {R : Checkmate.ChessRules} {s₁ s₂ : R.State}
+  (w : R.Walk s₁ s₂), w.ExecutesCastle ↔ w.HasCastlingSplit
+Checkmate.noCastle_descent_imp_all_n_p_equality : ∀ (R : Checkmate.ChessRules),
+  R.MirrorPreservesNoCastle →
+    ∀ (spec : R.NoCastleDescentSpec Checkmate.Color.white) (k₀ : Nat × Nat),
+      spec.Layer k₀ R.startWhite →
+        ∀ (F : Checkmate.FiniteType R.Placement) (winner : R.Placement → Checkmate.Color)
+          (hJ_winner : ∀ (x : R.Placement), winner (R.mirrorPlacement x) = (winner x).flip)
+          (pieces pawns : R.Placement → Nat),
+          (∀ (x : R.Placement), pieces (R.mirrorPlacement x) = pieces x) →
+            (∀ (x : R.Placement), pawns (R.mirrorPlacement x) = pawns x) →
+              ∀ (noCastleReach : R.Placement → Bool),
+                (∀ (x : R.Placement), noCastleReach x = true ↔ R.NoCastleMateReachable Checkmate.Color.white x) →
+                  have M₀ :=
+                    { finite := F, winner := winner, J := R.mirrorPlacement, J_invol := ⋯, J_winner := hJ_winner,
+                      reachable := noCastleReach };
+                  M₀.UniversalPairing ∧
+                    ∀ (n p : Nat),
+                      have S := M₀.restrictStratum fun x => pieces x == n && pawns x == p;
+                      S.W = S.B ∧ S.U = 0 ∧ S.V = 0
+Checkmate.sa19_imp_all_n_p_equality : ∀ (R : Checkmate.ChessRules),
+  R.MirrorPreservesNoCastle →
+    ∀ (S9 : Checkmate.SA19ClosureSpec R Checkmate.Color.white) (F : Checkmate.FiniteType R.Placement)
+      (winner : R.Placement → Checkmate.Color)
+      (hJ_winner : ∀ (x : R.Placement), winner (R.mirrorPlacement x) = (winner x).flip)
+      (pieces pawns : R.Placement → Nat),
+      (∀ (x : R.Placement), pieces (R.mirrorPlacement x) = pieces x) →
+        (∀ (x : R.Placement), pawns (R.mirrorPlacement x) = pawns x) →
+          ∀ (noCastleReach : R.Placement → Bool),
+            (∀ (x : R.Placement), noCastleReach x = true ↔ R.NoCastleMateReachable Checkmate.Color.white x) →
+              have M₀ :=
+                { finite := F, winner := winner, J := R.mirrorPlacement, J_invol := ⋯, J_winner := hJ_winner,
+                  reachable := noCastleReach };
+              M₀.UniversalPairing ∧
+                ∀ (n p : Nat),
+                  have S := M₀.restrictStratum fun x => pieces x == n && pawns x == p;
+                  S.W = S.B ∧ S.U = 0 ∧ S.V = 0
+Checkmate.global_castling_necessity_from_stratified_noCastle : ∀ (R : Checkmate.ChessRules)
+  (F : Checkmate.FiniteType R.Placement) (winner : R.Placement → Checkmate.Color)
+  (hJ_winner : ∀ (x : R.Placement), winner (R.mirrorPlacement x) = (winner x).flip) (pieces pawns : R.Placement → Nat)
+  (noCastleReach : R.Placement → Bool),
+  (∀ (x : R.Placement), noCastleReach x = true ↔ R.NoCastleMateReachable Checkmate.Color.white x) →
+    (have M₀ :=
+        { finite := F, winner := winner, J := R.mirrorPlacement, J_invol := ⋯, J_winner := hJ_winner,
+          reachable := noCastleReach };
+      ∀ (n p : Nat),
+        have S := M₀.restrictStratum fun x => pieces x == n && pawns x == p;
+        S.U = 0 ∧ S.V = 0) →
+      ∀ {s_end : R.State} (w : R.Walk R.startWhite s_end),
+        R.isMate s_end →
+          ¬R.MoveGraphMateReachable Checkmate.Color.white (R.mirrorPlacement s_end.placement) →
+            w.ExecutesCastle ∧ 0 < w.castleCount ∧ w.HasCastlingSplit
+Checkmate.noCastle_descent_path_castling_necessity : ∀ (R : Checkmate.ChessRules),
+  R.MirrorPreservesNoCastle →
+    ∀ {starter : Checkmate.Color} (spec : R.NoCastleDescentSpec starter) (k₀ : Nat × Nat),
+      spec.Layer k₀ (R.startFor starter) →
+        ∀ {s_end : R.State} (w : R.Walk (R.startFor starter) s_end),
+          R.isMate s_end →
+            ¬R.MoveGraphMateReachable starter (R.mirrorPlacement s_end.placement) →
+              w.ExecutesCastle ∧
+                0 < w.castleCount ∧ w.HasCastlingSplit ∧ R.CastlingForcedPlacement starter s_end.placement
+Checkmate.sa19_path_castling_necessity : ∀ (R : Checkmate.ChessRules),
+  R.MirrorPreservesNoCastle →
+    ∀ {starter : Checkmate.Color} (S9 : Checkmate.SA19ClosureSpec R starter) {s_end : R.State}
+      (w : R.Walk (R.startFor starter) s_end),
+      R.isMate s_end →
+        ¬R.MoveGraphMateReachable starter (R.mirrorPlacement s_end.placement) →
+          w.ExecutesCastle ∧ 0 < w.castleCount ∧ w.HasCastlingSplit ∧ R.CastlingForcedPlacement starter s_end.placement
+Checkmate.fide_path_castling_necessity : ∀ (R : Checkmate.ChessRules),
+  R.MirrorPreservesNoCastle →
+    ∀ {starter : Checkmate.Color} (spec : R.NoCastleDescentSpec starter) (k₀ : Nat × Nat),
+      spec.Layer k₀ (R.startFor starter) →
+        ∀ {s_end : R.State} (G : R.FIDEMateGame starter s_end),
+          ¬R.MoveGraphMateReachable starter (R.mirrorPlacement s_end.placement) →
+            G.walk.ExecutesCastle ∧ 0 < G.walk.castleCount ∧ G.walk.HasCastlingSplit
+@Checkmate.CoupledMateSystem.full_W_B_decompose : ∀ {α : Type} (C : Checkmate.CoupledMateSystem α),
+  C.fullSystem.W = C.noCastleSystem.W + C.castlingForcedSystem.W ∧
+    C.fullSystem.B = C.noCastleSystem.B + C.castlingForcedSystem.B
+@Checkmate.CoupledMateSystem.asymmetry_reduces_to_castlingForced : ∀ {α : Type} (C : Checkmate.CoupledMateSystem α),
+  C.noCastleSystem.ColorEquality →
+    ↑C.fullSystem.W - ↑C.fullSystem.B = ↑C.castlingForcedSystem.W - ↑C.castlingForcedSystem.B ∧
+      (C.fullSystem.ColorEquality ↔ C.castlingForcedSystem.ColorEquality)
+@Checkmate.CoupledMateSystem.unmatched_implies_castlingForced : ∀ {α : Type} (C : Checkmate.CoupledMateSystem α),
+  C.noCastleSystem.UniversalPairing →
+    ∀ {x : α}, C.reachFull x = true → C.reachFull (C.J x) = false → C.castlingForcedSystem.reachable x = true
+@Checkmate.CoupledMateSystem.full_universalPairing_iff_castlingForced_paired : ∀ {α : Type}
+  (C : Checkmate.CoupledMateSystem α),
+  C.noCastleSystem.UniversalPairing →
+    (C.fullSystem.UniversalPairing ↔ ∀ (x : α), C.castlingForcedSystem.reachable x = true → C.reachFull (C.J x) = true)
+@Checkmate.CoupledMateSystem.stratum_asymmetry_reduces_to_castlingForced : ∀ {α : Type}
+  (C : Checkmate.CoupledMateSystem α),
+  C.noCastleSystem.UniversalPairing →
+    ∀ (pieces pawns : α → Nat),
+      (∀ (x : α), pieces (C.J x) = pieces x) →
+        (∀ (x : α), pawns (C.J x) = pawns x) →
+          ∀ (n p : Nat),
+            have Cs := C.restrictStratum fun x => pieces x == n && pawns x == p;
+            Cs.noCastleSystem.W = Cs.noCastleSystem.B ∧
+              ↑Cs.fullSystem.W - ↑Cs.fullSystem.B = ↑Cs.castlingForcedSystem.W - ↑Cs.castlingForcedSystem.B ∧
+                ((∀ (x : α), Cs.castlingForcedSystem.reachable x = false) →
+                  Cs.fullSystem.UniversalPairing ∧ Cs.fullSystem.W = Cs.fullSystem.B)
+Checkmate.castlingForced_nonempty_compatible_with_universalPairing : Checkmate.witnessForcedOOMatePaired.noCastleSystem.UniversalPairing ∧
+  Checkmate.witnessForcedOOMatePaired.castlingForcedSystem.W = 1 ∧
+    Checkmate.witnessForcedOOMatePaired.castlingForcedSystem.B = 1 ∧
+      Checkmate.witnessForcedOOMatePaired.fullSystem.UniversalPairing
+Checkmate.noCastle_pairing_not_sufficient_for_full_colorEquality : Checkmate.witnessNoCastlePairedFullUnbalanced.noCastleSystem.UniversalPairing ∧
+  Checkmate.witnessNoCastlePairedFullUnbalanced.noCastleSystem.ColorEquality ∧
+    ¬Checkmate.witnessNoCastlePairedFullUnbalanced.fullSystem.ColorEquality
+Checkmate.Partition30p13p.File.abcd_efgh_partition : ∀ (fl : Checkmate.Partition30p13p.File),
+  (fl.isABCD = true ↔ fl.isEFGH = false) ∧ (fl.isABCD = true ∨ fl.isEFGH = true)
+Checkmate.Partition30p13p.File.abcd_efgh_disjoint : ∀ (fl : Checkmate.Partition30p13p.File),
+  ¬(fl.isABCD = true ∧ fl.isEFGH = true)
+Checkmate.Partition30p13p.Shape13.allValid_length : Checkmate.Partition30p13p.Shape13.allValid.length = 168
+Checkmate.Partition30p13p.Shape13.allValid_nodup : Checkmate.Partition30p13p.Shape13.allValid.Nodup
+Checkmate.Partition30p13p.Shape13.mem_allValid_iff : ∀ (s : Checkmate.Partition30p13p.Shape13),
+  s ∈ Checkmate.Partition30p13p.Shape13.allValid ↔ s.isValid = true
+Checkmate.Partition30p13p.homeClassA_count : (List.filter Checkmate.Partition30p13p.isHomeClassA
+      Checkmate.Partition30p13p.Shape13.allValid).length =
+  23
+Checkmate.Partition30p13p.homeClassB_count : (List.filter Checkmate.Partition30p13p.isHomeClassB
+      Checkmate.Partition30p13p.Shape13.allValid).length =
+  4
+Checkmate.Partition30p13p.homeClassA_disjoint_B : ∀ (s : Checkmate.Partition30p13p.Shape13),
+  s ∈ Checkmate.Partition30p13p.Shape13.allValid →
+    ¬(Checkmate.Partition30p13p.isHomeClassA s = true ∧ Checkmate.Partition30p13p.isHomeClassB s = true)
+Checkmate.Partition30p13p.homeShapes_derived_count : (List.filter Checkmate.Partition30p13p.isHomeShape
+      Checkmate.Partition30p13p.Shape13.allValid).length =
+  27
+Checkmate.Partition30p13p.all54_valid_and_nodup : Checkmate.Partition30p13p.all54Shapes.length = 54 ∧
+  Checkmate.Partition30p13p.all54Shapes.Nodup ∧
+    ∀ (s : Checkmate.Partition30p13p.Shape13), s ∈ Checkmate.Partition30p13p.all54Shapes → s.isValid = true
+Checkmate.Partition30p13p.all54_entries_consistent : ∀ (e : Checkmate.Partition30p13p.ShapeEntry),
+  e ∈ Checkmate.Partition30p13p.all54Entries →
+    (e.source = Checkmate.Partition30p13p.ShapeSource.homeOnly ↔
+        Checkmate.Partition30p13p.isHomeShape e.shape = true ∧ e.abcdBranches = 0 ∧ e.efghBranches = 0) ∧
+      (e.source = Checkmate.Partition30p13p.ShapeSource.homeAndInt ↔
+          Checkmate.Partition30p13p.isHomeShape e.shape = true ∧ (0 < e.abcdBranches ∨ 0 < e.efghBranches)) ∧
+        (e.source = Checkmate.Partition30p13p.ShapeSource.intOnly ↔
+            Checkmate.Partition30p13p.isHomeShape e.shape = false ∧ (0 < e.abcdBranches ∨ 0 < e.efghBranches)) ∧
+          (0 < e.abcdBranches → e.shape.triple.isABCD = true ∧ e.efghBranches = 0) ∧
+            (0 < e.efghBranches → e.shape.triple.isEFGH = true ∧ e.abcdBranches = 0)
+Checkmate.Partition30p13p.homeShapes54_eq_derived : Checkmate.Partition30p13p.homeShapes54.length = 27 ∧
+  Checkmate.Partition30p13p.homeShapes54.Nodup ∧
+    ∀ (s : Checkmate.Partition30p13p.Shape13),
+      s ∈ Checkmate.Partition30p13p.Shape13.allValid →
+        (Checkmate.Partition30p13p.isHomeShape s = true ↔ s ∈ Checkmate.Partition30p13p.homeShapes54)
+Checkmate.Partition30p13p.interruption_shape_partition : Checkmate.Partition30p13p.abcdShapes.length = 25 ∧
+  Checkmate.Partition30p13p.efghShapes.length = 20 ∧
+    Checkmate.Partition30p13p.intShapes.length = 45 ∧
+      Checkmate.Partition30p13p.intShapes.Nodup ∧
+        (∀ (s : Checkmate.Partition30p13p.Shape13), s ∈ Checkmate.Partition30p13p.abcdShapes → s.triple.isABCD = true) ∧
+          (∀ (s : Checkmate.Partition30p13p.Shape13),
+              s ∈ Checkmate.Partition30p13p.efghShapes → s.triple.isEFGH = true) ∧
+            ∀ (s : Checkmate.Partition30p13p.Shape13),
+              ¬(s ∈ Checkmate.Partition30p13p.abcdShapes ∧ s ∈ Checkmate.Partition30p13p.efghShapes)
+Checkmate.Partition30p13p.interruption_branch_partition : Checkmate.Partition30p13p.sumNat
+      (List.map (fun x => x.abcdBranches) Checkmate.Partition30p13p.all54Entries) =
+    2159 ∧
+  Checkmate.Partition30p13p.sumNat (List.map (fun x => x.efghBranches) Checkmate.Partition30p13p.all54Entries) = 2032 ∧
+    Checkmate.Partition30p13p.sumNat
+          (List.map (fun e => e.abcdBranches + e.efghBranches) Checkmate.Partition30p13p.all54Entries) =
+        4191 ∧
+      Checkmate.Partition30p13p.sumNat
+            (List.map (fun x => x.abcdBranches) Checkmate.Partition30p13p.homeAndAbcdEntries) =
+          376 ∧
+        Checkmate.Partition30p13p.sumNat
+              (List.map (fun x => x.abcdBranches) Checkmate.Partition30p13p.abcdOnlyEntries) =
+            1783 ∧
+          Checkmate.Partition30p13p.sumNat
+                (List.map (fun x => x.efghBranches) Checkmate.Partition30p13p.homeAndEfghEntries) =
+              1370 ∧
+            Checkmate.Partition30p13p.sumNat
+                (List.map (fun x => x.efghBranches) Checkmate.Partition30p13p.efghOnlyEntries) =
+              662
+Checkmate.Partition30p13p.fiftyFour_shape_exact_decompositions : Checkmate.Partition30p13p.homeOnlyShapes.length = 9 ∧
+  Checkmate.Partition30p13p.homeAndAbcdShapes.length = 6 ∧
+    Checkmate.Partition30p13p.homeAndEfghShapes.length = 12 ∧
+      Checkmate.Partition30p13p.abcdOnlyShapes.length = 19 ∧
+        Checkmate.Partition30p13p.efghOnlyShapes.length = 8 ∧
+          Checkmate.Partition30p13p.intOnlyShapes.length = 27 ∧
+            Checkmate.Partition30p13p.homeOnlyShapes.length + Checkmate.Partition30p13p.homeAndAbcdShapes.length +
+                      Checkmate.Partition30p13p.homeAndEfghShapes.length +
+                    Checkmate.Partition30p13p.abcdOnlyShapes.length +
+                  Checkmate.Partition30p13p.efghOnlyShapes.length =
+                54 ∧
+              Checkmate.Partition30p13p.homeShapes54.length + Checkmate.Partition30p13p.intShapes.length -
+                    (Checkmate.Partition30p13p.homeAndAbcdShapes.length +
+                      Checkmate.Partition30p13p.homeAndEfghShapes.length) =
+                  54 ∧
+                (∀ (s : Checkmate.Partition30p13p.Shape13),
+                    s ∈ Checkmate.Partition30p13p.all54Shapes →
+                      (s ∈ Checkmate.Partition30p13p.intShapes ∨ s ∈ Checkmate.Partition30p13p.homeOnlyShapes) ∧
+                        ¬(s ∈ Checkmate.Partition30p13p.intShapes ∧ s ∈ Checkmate.Partition30p13p.homeOnlyShapes)) ∧
+                  (∀ (s : Checkmate.Partition30p13p.Shape13),
+                      s ∈ Checkmate.Partition30p13p.all54Shapes →
+                        (s ∈ Checkmate.Partition30p13p.homeShapes54 ∨ s ∈ Checkmate.Partition30p13p.intOnlyShapes) ∧
+                          ¬(s ∈ Checkmate.Partition30p13p.homeShapes54 ∧ s ∈ Checkmate.Partition30p13p.intOnlyShapes)) ∧
+                    (∀ (s : Checkmate.Partition30p13p.Shape13),
+                        s ∈ Checkmate.Partition30p13p.intShapes → s ∈ Checkmate.Partition30p13p.all54Shapes) ∧
+                      ∀ (s : Checkmate.Partition30p13p.Shape13),
+                        s ∈ Checkmate.Partition30p13p.homeShapes54 → s ∈ Checkmate.Partition30p13p.all54Shapes
+Checkmate.Partition30p13p.layout_ceiling_accounting : 2 * 20 * 15 ^ 5 = 30375000 ∧
+  (∀ (e : Checkmate.Partition30p13p.ShapeEntry), e ∈ Checkmate.Partition30p13p.homeEntries → e.ceiling = 30375000) ∧
+    Checkmate.Partition30p13p.sumNat (List.map (fun x => x.ceiling) Checkmate.Partition30p13p.homeEntries) = 820125000 ∧
+      Checkmate.Partition30p13p.sumNat (List.map (fun x => x.ceiling) Checkmate.Partition30p13p.abcdOnlyEntries) =
+          482940000 ∧
+        Checkmate.Partition30p13p.sumNat (List.map (fun x => x.ceiling) Checkmate.Partition30p13p.efghOnlyEntries) =
+            195525000 ∧
+          Checkmate.Partition30p13p.sumNat (List.map (fun x => x.ceiling) Checkmate.Partition30p13p.intOnlyEntries) =
+              678465000 ∧
+            Checkmate.Partition30p13p.sumNat (List.map (fun x => x.ceiling) Checkmate.Partition30p13p.all54Entries) =
+                1498590000 ∧
+              820125000 + 482940000 + 195525000 = 1498590000
+Checkmate.Partition30p13p.flagship_abd_exact : have abd :=
+  { triple := Checkmate.Partition30p13p.File.a, e1 := Checkmate.Partition30p13p.File.b,
+    e2 := Checkmate.Partition30p13p.File.d };
+abd.isValid = true ∧
+  Checkmate.Partition30p13p.isHomeShape abd = false ∧
+    abd ∈ Checkmate.Partition30p13p.abcdOnlyShapes ∧
+      ¬abd ∈ Checkmate.Partition30p13p.homeShapes54 ∧
+        ¬abd ∈ Checkmate.Partition30p13p.efghShapes ∧
+          Checkmate.Partition30p13p.mkE✝ Checkmate.Partition30p13p.File.a Checkmate.Partition30p13p.File.b
+              Checkmate.Partition30p13p.File.d Checkmate.Partition30p13p.ShapeSource.intOnly 18900000 20 0 ∈
+            Checkmate.Partition30p13p.all54Entries
+@Checkmate.Partition30p13p.quadrant_partition_exhaustive_disjoint : ∀ {H : Type}
+  (U : Checkmate.Partition30p13p.Upstream30p13pReduction H) (h : H),
+  ∃ q,
+    Checkmate.Partition30p13p.classifyQuadrant U h = q ∧
+      ∀ (q' : Checkmate.Partition30p13p.Quadrant30p13p), Checkmate.Partition30p13p.classifyQuadrant U h = q' → q' = q
+@Checkmate.Partition30p13p.every_30p13p_history_in_54_shapes : ∀ {H : Type}
+  (U : Checkmate.Partition30p13p.Upstream30p13pReduction H) (h : H), U.shape h ∈ Checkmate.Partition30p13p.all54Shapes
+@Checkmate.Partition30p13p.quadrant_shape_membership : ∀ {H : Type}
+  (U : Checkmate.Partition30p13p.Upstream30p13pReduction H) (h : H),
+  (Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q1_IntABCD →
+      U.shape h ∈ Checkmate.Partition30p13p.abcdShapes) ∧
+    (Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q2_IntEFGH →
+        U.shape h ∈ Checkmate.Partition30p13p.efghShapes) ∧
+      (Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q3_HomePreD →
+          U.shape h ∈ Checkmate.Partition30p13p.homeShapes54) ∧
+        (Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q4_HomePostD →
+          U.shape h ∈ Checkmate.Partition30p13p.homeShapes54)
+@Checkmate.Partition30p13p.exclusive_shape_quadrant_forcing : ∀ {H : Type}
+  (U : Checkmate.Partition30p13p.Upstream30p13pReduction H) (h : H),
+  (U.shape h ∈ Checkmate.Partition30p13p.abcdOnlyShapes →
+      Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q1_IntABCD) ∧
+    (U.shape h ∈ Checkmate.Partition30p13p.efghOnlyShapes →
+        Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q2_IntEFGH) ∧
+      (U.shape h ∈ Checkmate.Partition30p13p.homeOnlyShapes →
+        Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q3_HomePreD ∨
+          Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q4_HomePostD)
+@Checkmate.Partition30p13p.four_quadrant_closure_imp_full_30p13p_closure : ∀ {H : Type}
+  (U : Checkmate.Partition30p13p.Upstream30p13pReduction H) (Paired : H → Prop),
+  (∀ (h : H),
+      Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q1_IntABCD → Paired h) →
+    (∀ (h : H),
+        Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q2_IntEFGH →
+          Paired h) →
+      (∀ (h : H),
+          Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q3_HomePreD →
+            Paired h) →
+        (∀ (h : H),
+            Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q4_HomePostD →
+              Paired h) →
+          ∀ (h : H), Paired h
+@Checkmate.Partition30p13p.partial_quadrant_eliminations : ∀ {H : Type}
+  (U : Checkmate.Partition30p13p.Upstream30p13pReduction H) (Paired : H → Prop),
+  ((∀ (h : H),
+        Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q1_IntABCD →
+          Paired h) →
+      ∀ (h : H), U.shape h ∈ Checkmate.Partition30p13p.abcdOnlyShapes → Paired h) ∧
+    ((∀ (h : H),
+          Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q2_IntEFGH →
+            Paired h) →
+        ∀ (h : H), U.shape h ∈ Checkmate.Partition30p13p.efghOnlyShapes → Paired h) ∧
+      ((∀ (h : H),
+          Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q1_IntABCD →
+            Paired h) →
+        (∀ (h : H),
+            Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q2_IntEFGH →
+              Paired h) →
+          ∀ (h : H),
+            ¬Paired h →
+              (Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q3_HomePreD ∨
+                  Checkmate.Partition30p13p.classifyQuadrant U h =
+                    Checkmate.Partition30p13p.Quadrant30p13p.Q4_HomePostD) ∧
+                U.shape h ∈ Checkmate.Partition30p13p.homeShapes54)
+@Checkmate.Partition30p13p.four_quadrant_closure_imp_30p13p_colorEquality : ∀ {α H : Type} (M : Checkmate.MateSystem α)
+  (U : Checkmate.Partition30p13p.Upstream30p13pReduction H) (Paired : H → Prop),
+  (∀ (x : α), M.reachable x = true → M.reachable (M.J x) = true ∨ ∃ h, Paired h → M.reachable (M.J x) = true) →
+    (∀ (h : H),
+        Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q1_IntABCD →
+          Paired h) →
+      (∀ (h : H),
+          Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q2_IntEFGH →
+            Paired h) →
+        (∀ (h : H),
+            Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q3_HomePreD →
+              Paired h) →
+          (∀ (h : H),
+              Checkmate.Partition30p13p.classifyQuadrant U h = Checkmate.Partition30p13p.Quadrant30p13p.Q4_HomePostD →
+                Paired h) →
+            M.UniversalPairing ∧ M.ColorEquality ∧ M.EvenTotal
+Checkmate.Partition30p13p.q3_q4_exact_ledger_identities : 146 + 4 + 4 + 32 + 4 + 12 + 2 + 4 = 208 ∧
+  6338624 + 18 = 6338642 ∧
+    28038 + 178 = 28216 ∧
+      3582 + 38230 + 1157 + 41606 + 356 = 84931 ∧
+        2341 + 5198 + 14287 + 2828 = 24654 ∧
+          38230 + 5198 = 43428 ∧
+            37919 + 5150 = 43069 ∧
+              43069 + 359 = 43428 ∧ 27506 + 374 + 5150 = 33030 ∧ 180 + 436 = 616 ∧ 9423 + 33030 + 616 = 43069
+'Checkmate.listMax_nil' does not depend on any axioms
+'Checkmate.listMax_cons' does not depend on any axioms
+'Checkmate.le_listMax_of_mem' depends on axioms: [propext]
+'Checkmate.listMax_le_iff' depends on axioms: [propext, Quot.sound]
+'Checkmate.listMax_append' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.clocks_eq_nonFinalClocks_append_endClock' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.maxClock_eq_max_nonFinal_end' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.nonFinalClocks_append' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.maxNonFinalClock_append' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.maxNonFinalClock_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.maxClock_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.maxNonFinalClock_mirror' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.castStart_maxNonFinalClock' does not depend on any axioms
+'Checkmate.ChessRules.Walk.castStart_endClock_fide' does not depend on any axioms
+'Checkmate.ChessRules.Walk.castStart_length' does not depend on any axioms
+'Checkmate.ChessRules.Walk.castStart_states' does not depend on any axioms
+'Checkmate.ChessRules.Walk.length_mirror' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.maxRep_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.maxRep_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.nodup_iff_maxRep_le_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.maxRep_mirror' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.Walk.castStart_maxRep' does not depend on any axioms
+'Checkmate.ChessRules.Walk.resetSegments_ne_nil' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.progress_bounds_of_mem_states' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.resetSegments_all_nonempty' depends on axioms: [propext, Quot.sound]
+'Checkmate.ChessRules.Walk.maxNonFinalClock_le_cons' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.splitAtMem_maxNonFinalClock_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.ChessRules.FIDEMateGame.mirror_length' depends on axioms: [propext]
+'Checkmate.ChessRules.FIDEMateGame.mirror_maxRep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.DemoPlace.mirror_invol' does not depend on any axioms
+'Checkmate.DemoMove.mirror_invol' does not depend on any axioms
+'Checkmate.ChainPlace.mirror_invol' does not depend on any axioms
+'Checkmate.ChainMove.mirror_invol' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.not_isDefeat_of_drawExit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.InvariantDefense.SafetyGame.not_isDefeat_of_defStep' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.drawExit_att_closed' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.drawExit_def_closed' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.drawExit_mono' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.isDefeat_anti' does not depend on any axioms
+'Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeDef_of_drawExit' does not depend on any axioms
+'Checkmate.ChessRules.isCastlingMoveB_eq_true_iff' depends on axioms: [propext]
+'Checkmate.ChessRules.Walk.moves_append' depends on axioms: [propext]
+'Checkmate.Partition30p13p.length_flatMap_eq_sum' depends on axioms: [propext]
+'Checkmate.Partition30p13p.filter_flatMap' depends on axioms: [propext]
+'Checkmate.Partition30p13p.nodup_flatMap_of_disjoint' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.File.eqB_eq_true_iff' does not depend on any axioms
+'Checkmate.Partition30p13p.File.all_complete' does not depend on any axioms
+'Checkmate.Partition30p13p.File.all_nodup' does not depend on any axioms
+'Checkmate.Partition30p13p.Shape13.eqB_eq_true_iff' depends on axioms: [propext]
+'Checkmate.Partition30p13p.Shape13.memB_eq_true_iff' depends on axioms: [propext]
+'Checkmate.Partition30p13p.Shape13.nodup_of_nodupB' depends on axioms: [propext]
+'Checkmate.Partition30p13p.Shape13.allEmptyPairs_nodup' depends on axioms: [propext]
+'Checkmate.Partition30p13p.Shape13.allValid_all_valid' depends on axioms: [propext, Quot.sound]
+'Checkmate.Partition30p13p.Shape13.mem_allEmptyPairs_iff' depends on axioms: [propext]

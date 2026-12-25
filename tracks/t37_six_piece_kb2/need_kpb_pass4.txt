@@ -1,0 +1,11 @@
+r0:BL,Pa,Pb,bD|CORNER:a1 29
+r0:BD,Pg,Ph,bL|CORNER:h1 25
+r0:BD,Pg,Ph,bL,n|CORNER:h1 5
+r0:Pa,Pa,Pb,Pc 2
+r0:N,Pg,Ph,Ph,n 2
+r0:Pg,Pg,bD,pg|PASS:g:6:S:W 1
+r0:Pb,Pb,bL,pb|PASS:b:6:S:W 1
+r0:BL,Pg,Ph,Ph,n 1
+r0:BL,Pa,Pb,bD,n|CORNER:a1 1
+r0:BL,N,Pa,n,pb|CORNER:a8 1
+r0:BD,Pa,Pa,Pb,n 1

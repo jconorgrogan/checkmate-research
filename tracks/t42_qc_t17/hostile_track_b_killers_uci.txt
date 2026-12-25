@@ -1,0 +1,10 @@
+KILL_A1_WK_on_g1_e2g2h2_home|rnbq2rk/ppppbNpp/2n1pp2/8/8/N4P2/PPPPP1PP/R1BQ1BKR b - - 3 9|g1h3 e7e6 f2f3 g8e7 e1f2 e7c6 f2g1 f8e7 h3g5 e8g8 b1a3 g8h8 a3b1 f7f6 b1a3 f8g8 g5f7
+KILL_A2_WQ_on_g1_e2g2h2_home|rnbq2rk/ppppbNpp/2n1pp2/8/8/3P1P2/PPP1P1PP/RNB1KBQR b KQ - 3 9|g1h3 e7e6 f2f3 g8e7 d2d3 e7c6 d1d2 f8e7 d2e3 e8g8 e3f2 g8h8 f2g1 f7f6 h3g5 f8g8 g5f7
+KILL_A3_WBd_on_g1_e2g2h2_home|rnbq2rk/ppppbNpp/2n1pp2/8/8/N2P1P2/PPP1P1PP/R2QKBBR b KQ - 3 9|g1h3 e7e6 f2f3 g8e7 d2d3 e7c6 c1e3 f8e7 e3f2 e8g8 f2g1 g8h8 h3g5 f7f6 b1a3 f8g8 g5f7
+KILL_A4_BQ_on_g1_e2g2h2_home|rnb3rk/ppppbNpp/2n1pp2/8/8/N2P1P2/PPPQP1PP/R1BK1BqR b - - 3 12|g1h3 e7e6 f2f3 d8h4 h3f2 g8e7 d2d3 e7c6 d1d2 f8e7 e1d1 e8g8 f2h3 h4f2 h3g5 f2g1 b1a3 g8h8 a3b1 f7f6 b1a3 f8g8 g5f7
+KILL_A5_BBd_on_g1_e2g2h2_home|rnbq2rk/ppppnNpp/4pp2/8/8/3P1P2/PPPKP1PP/RNBQ1BbR b - - 3 10|g1h3 e7e6 f2f3 f8c5 d2d3 c5f2 e1d2 f2g1 h3g5 g8e7 b1a3 e8g8 a3b1 g8h8 b1a3 f7f6 a3b1 f8g8 g5f7
+KILL_B1_WK_on_b1_a2b2d2_home|r1bq2rk/ppppbNpp/n1n1pp2/8/8/N1P1P3/PP1P1PPP/RKBQ1B1R b - - 5 10|b1a3 e7e6 c2c3 g8e7 e2e3 e7c6 e1e2 f8e7 e2d3 e8g8 d3c2 g8h8 c2b1 f7f6 g1h3 f8g8 h3g5 b8a6 g5f7
+KILL_B2_WBl_on_b1_a2b2d2_home|rnbq2rk/ppppbNpp/2n1pp2/8/8/N1P1P3/PP1P1PPP/RBBQK2R b KQ - 7 11|b1a3 e7e6 c2c3 g8e7 e2e3 e7c6 f1e2 f8e7 e2f3 e8g8 f3e4 g8h8 e4c2 f7f6 c2b1 f8g8 g1h3 b8a6 h3g5 a6b8 g5f7
+KILL_B3_WQ_on_b1_a2b2d2_home|rnbq2rk/ppppbNpp/2n1pp2/8/8/N1P5/PP1PPPPP/RQB1KB1R b KQ - 3 9|b1a3 e7e6 c2c3 g8e7 d1c2 e7c6 c2b1 f8e7 g1h3 e8g8 h3g5 g8h8 a3c2 f7f6 c2a3 f8g8 g5f7
+KILL_D1_WQ_on_b8_a7b7d7_home|rQbq2rk/pp1pbNpp/2p1ppn1/1n6/2BPPB2/8/PPP2PPP/RN2K2R b KQ - 1 13|e2e4 b8a6 d2d4 c7c6 g1f3 a6c7 f1c4 c7b5 c1f4 e7e6 d1d3 g8e7 d3b3 e7g6 b3b4 f8e7 b4a5 e8g8 a5c7 g8h8 c7b8 f8g8 f3g5 f7f6 g5f7
+KILL_D2_WBd_on_b8_a7b7d7_home|rBbq2rk/pp1pbNpp/2p1ppn1/1n6/2BPP3/8/PPP2PPP/RN1Q1RK1 b - - 3 13|e2e4 b8a6 d2d4 c7c6 g1f3 a6c7 c1f4 c7b5 f1c4 e7e6 e1g1 g8e7 f4e5 e7g6 e5c7 f8e7 c7b8 e8g8 f3g5 g8h8 b1c3 f7f6 c3b1 f8g8 g5f7

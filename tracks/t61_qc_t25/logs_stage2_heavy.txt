@@ -1,0 +1,16 @@
+=== exact_stage2_trapped ===
+================================================================================
+EXACT ALTERNATING-TURN STAGE-2 BFS FOR TRAPPED-KNIGHT PURE (E=0) b6 & g6
+================================================================================
+z=b6 trap=BN@a8 (E=0): 1p=4745080 | W0 max=48 miss=0(wait=0) | B0 max=48 miss=1658(wait=0) (2.3s)
+z=b6 trap=WN@a8 (E=0): 1p=71600868 | W0 max=57 miss=26646(wait=0) | B0 max=56 miss=4692648(wait=0) (25.5s)
+z=g6 trap=BN@h8 (E=0): 1p=4727800 | W0 max=45 miss=0(wait=0) | B0 max=47 miss=1908(wait=0) (2.4s)
+z=g6 trap=WN@h8 (E=0): 1p=71064648 | W0 max=56 miss=46474(wait=0) | B0 max=55 miss=5201864(wait=0) (25.6s)
+=== exact_stage2_alt_bdeg ===
+====================================================================================
+LITERAL ALTERNATING-TURN ALL-7-PIECE STAGE-2 EXACT BFS FOR PURE (E=0) b6,g6,d6,e6
+====================================================================================
+z=b6 LITERAL ALT-TURN 7-PIECE (E=0): 1p=98238616 | W0: reach=98238616 max_plies=57 miss=0 (with_wait=0) | B0: reach=98173650 max_plies=59 miss=64966 (with_wait=0) (44.3s)
+z=g6 LITERAL ALT-TURN 7-PIECE (E=0): 1p=97545592 | W0: reach=97545592 max_plies=56 miss=0 (with_wait=0) | B0: reach=97474204 max_plies=56 miss=71388 (with_wait=0) (44.5s)
+z=d6 LITERAL ALT-TURN 7-PIECE (E=0): 1p=102987296 | W0: reach=102987296 max_plies=45 miss=0 (with_wait=0) | B0: reach=102920672 max_plies=47 miss=66624 (with_wait=0) (41.0s)
+z=e6 LITERAL ALT-TURN 7-PIECE (E=0): 1p=102276992 | W0: reach=102276992 max_plies=45 miss=0 (with_wait=0) | B0: reach=102203696 max_plies=47 miss=73296 (with_wait=0) (43.6s)

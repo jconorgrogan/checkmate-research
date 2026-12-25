@@ -1,0 +1,47 @@
+# Build artifacts & compiled binaries
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.out.dSYM/
+*.dSYM/
+build/
+bins/
+r2_bins/
+
+# Lean 4 build cache
+lean-checkmate/.lake/
+.lake/
+
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Compressed archives & large intermediate scratch
+*.tgz
+*.tar.gz
+*.zip
+*.zst
+*.lock
+*.log
+*.err
+pre.bin
+
+# Secrets, tokens & cloud compute configs (NEVER commit)
+*colab*
+*token*
+*secret*
+*cred*
+*oauth*
+.env
+.env.*
+*.pem
+*.key
+
+# OS artifacts
+.DS_Store
+Thumbs.db

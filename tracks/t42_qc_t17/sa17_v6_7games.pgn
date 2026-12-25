@@ -1,0 +1,70 @@
+[Event "SA-42 Round-2: H1_WQ_b1_double_check_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. e3 e6 2. g3 Ke7 3. Bg2 Kf6 4. Bd5 Kg5 5. Bb3 Kf5 6. c4 Ke4 7. Na3 Nf6 8. Qc2+ Ke5 9. Qb1 Ng8 10. Nc2 Ke4 11. Nh3 Kd3 12. O-O d5 13. Re1 d4 14. Ng5 e5 15. Nh3 e4 16. Nb4# 1-0
+
+[Event "SA-42 Round-2: H2_WBl_b1_double_check_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. c3 e6 2. e3 Ke7 3. g3 Kf6 4. Bg2 Kg5 5. Bd5 Kf5 6. Bb3 Ke4 7. Na3 Ke5 8. Bc2 Nf6 9. Bb1 Ng8 10. Qa4 Nf6 11. Qb3 Ng8 12. Nc2 Ke4 13. Nh3 Kd3 14. O-O d5 15. Re1 d4 16. Ng5 e5 17. Nh3 e4 18. Nb4# 1-0
+
+[Event "SA-42 Round-2: H3_WQ_g1_double_check_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. d3 d6 2. b3 Kd7 3. Bb2 Kc6 4. Be5 Kb5 5. Bg3 Kc5 6. f4 Nf6 7. Na3 Ng8 8. Qd2 Nf6 9. O-O-O Ng8 10. Nh3 Nf6 11. Qe3+ Kc6 12. Qf2 Kd5 13. Qg1 Ng8 14. Nf2 Kd4 15. Kb1 Ke3 16. Ka1 d5 17. Kb1 d4 18. Ka1 e5 19. Kb1 e4 20. Ng4# 1-0
+
+[Event "SA-42 Round-2: H4_WBd_g1_double_check_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. f3 d6 2. d3 Kd7 3. b3 Kc6 4. Bb2 Kb5 5. Be5 Kc5 6. Bg3 Nf6 7. Nh3 Ng8 8. Bf2+ Kc6 9. Bg1 Kd5 10. Na3 Nf6 11. Qd2 Ng8 12. O-O-O Nf6 13. Qe3 Ng8 14. Qf4 Nf6 15. Qg3 Ng8 16. Nf2 Kd4 17. Kb1 Ke3 18. Ka1 d5 19. Kb1 d4 20. Ka1 e5 21. Kb1 e4 22. Ng4# 1-0
+
+[Event "SA-42 Round-2: H5_WQ_b8_double_check_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. d4 c6 2. Qd3 Na6 3. Qf5 f6 4. Qe5 Kf7 5. Qb8 Ke6 6. Na3 Nh6 7. Nb5 Nf7 8. Nc7+ Kd6 9. c4 Rg8 10. f4 Rh8 11. f5 Rg8 12. Nb5# 1-0
+
+[Event "SA-42 Round-2: H6_3corners_WK_b1_BQ_g1_BK_g8"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. c3 c6 2. f3 f6 3. Na3 Qa5 4. Nh3 Qh5 5. Kf2 Qh4+ 6. Ke3 Qg3 7. Kd3 Qf2 8. Kc2 Qg1 9. Kb1 Nh6 10. Qa4 Kf7 11. Qh4 Kg8 12. Qh5 Na6 13. Ng5 Nf5 14. Qf7# 1-0
+
+[Event "SA-42 Round-2: H7_WK_b1_same_file_BK_b5"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. c3 e6 2. f3 Ke7 3. Kf2 Kd6 4. Na3 Kc5 5. Nc2 Kb5 6. Ne1 a5 7. Ke3 b6 8. Kd3 c5 9. Kc2 Ba6 10. Kb1 Qc7 11. g3 Qc6 12. Bh3 Ne7 13. e3 Rg8 14. Qc2 Rh8 15. Qb3# 1-0
+

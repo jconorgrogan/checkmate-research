@@ -1,0 +1,1000 @@
+[Event "SA-42 Hostile Track A Stress: hostile_clk_0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. b3 Rg8 26. Bb2 Rf8 27. Ba3 d6 28. Qc4 Qb5 29. Bc5 Qb4 30. Bd4 Bd7 31. Re4 Bc6 32. Be5 Bb5 33. Bg3 Ne5 34. Bg6 Rf4 35. Qc5 Bc4 36. Rd4 Bd5 37. Rc4 Be4 38. Qd4 Bf5 39. Rc5 Bg4 40. Bf5 Bh5 41. Rg1 Qb5 42. Rf1 Neg6 43. Qe5 Rd4 44. Rg1 Rd5 45. Qd4 Rg8 46. Qb4 Rf8 47. Qa3 Rg8 48. Qa2 Qb4 49. Rf1 Qc3 50. Rc4 Rd4 51. Bg4 Bf4 52. Rc5 Rf8 53. Rb5 Rg8 54. Rb6 Rf8 55. Ra6 Rg8 56. Ra8 Rf8 57. Rd8 Rg8 58. Rd7 Rf8 59. Ng5 Rg8 60. Ne4 Rf8 61. Nc5 Rg8 62. Na6 Rf8 63. Nb8 Rg8 64. Nc6 Rf8 65. Nd8 Bg5 66. Rg1 Ne5 67. Rf1 Nhg6 68. Rg1 Nf4 69. Rf1 Nd5 70. Rg1 Bf4 71. Rf1 Ng6 72. Rg1 Nb6 73. Rf1 Nc8 74. Rg1 Rd5 75. Rf1 Bg5 76. Be5 Rg8 77. Bd4 Rf8 78. Bc5 Bf4 79. Rg1 Rd4 80. Ba7 Rg8 81. Bb8 Be5 82. Rf1 Nf4 83. Rg1 Nd5 84. Rf1 Bf4 85. Rg1 Ndb6 86. Rf1 Na8 87. Rg1 Be5 88. Rf1 Rd5 89. Rg1 Bd4 90. Rf1 Bc5 91. Rg1 Rd4 92. Rf1 Ba7 93. Rg1 Bg6 94. Rf1 Bf5 95. Rg1 Be4 96. Rf1 Bd5 97. Rg1 Bc4 98. Rf1 Bb5 99. Rg1 f6 100. Rf1 Ba6 101. Bf5 Rf8 102. Be4 Rg8 103. Bd5 Rf8 104. Bc4 Rg8 105. Bb5 Rf8 106. Bc6 Rd5 107. Rg1 Rb5 108. Rf1 Rb6 109. Ra1 Rg8 110. Nhf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_1"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 g6 33. Qf4 Qg5 34. Bf5 Qg4 35. Be4 Bg7 36. Rd4 Bh6 37. Bd5 Bg5 38. Bb3 Nd5 39. Bb6 Rc4 40. Qf5 Bf4 41. Re4 Be5 42. Rf4 Bd4 43. Qe4 Bc5 44. Rf5 Bb4 45. Bc5 Ba5 46. Rb1 Qg5 47. Rc1 Ndb6 48. Qd5 Re4 49. Rb1 Re5 50. Rf4 Rc8 51. Re4 Rb8 52. Re3 Qg4 53. Qd4 Re4 54. Bb4 Nd5 55. Rc1 Nab6 56. Rb1 Nc4 57. Rc1 Ne5 58. Rb1 Bc4 59. Rc1 Nb6 60. Rb1 Ned7 61. Rc1 Nc5 62. Rb1 Ne6 63. Rc1 Nd8 64. Nb5 Rc8 65. Qe5 Rb8 66. Nd4 Rc8 67. Nf5 Rb8 68. Qd4 Rc8 69. Ng7 Rb8 70. Ne8 Rc8 71. Qe5 Rb8 72. Qg5 Rc8 73. Qh6 Rb8 74. Qf8 Nd5 75. Rb1 Nf6 76. Rc1 Ng8 77. Bc5 Rc8 78. Bd4 Rb8 79. Be5 Rc8 80. Bh8 Bd5 81. Rb1 Re5 82. Rc1 Be4 83. Rb1 Bf5 84. Rc1 Re4 85. Rb1 Bd7 86. Rc1 Bb6 87. Rb1 Bc5 88. Rc1 Bd4 89. Rb1 Be5 90. Rc1 Bg7 91. Rb1 Re5 92. Bd5 Rb8 93. Be4 Rc8 94. Bf5 Re4 95. Be6 Re5 96. Rc1 Rf5 97. Rb1 Rf6 98. Rc1 Qg5 99. Rb1 Qd5 100. Rc1 Qd4 101. Rb1 Qf4 102. Rc1 c6 103. Rg1 Rb8 104. Nac7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qd4 Rg8 27. Qe4 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. d3 Qc5 31. Qb4 Bc4 32. Qb5 Bd5 33. Bd2 Re5 34. Bc3 Be4 35. Bb4 Bg6 36. Ne4 Bg3 37. Rf5 Qc4 38. Bc5 Rd5 39. Bd4 Rc5 40. Be5 Qd5 41. Bf4 Rc4 42. Bg5 Bf4 43. Bh4 Rf8 44. Qb4 Rg8 45. Neg3 Qe4 46. Rd5 Rf8 47. Rd4 Qd5 48. Rg1 Qb5 49. Rf1 Qa6 50. Rg1 Qa7 51. Rf1 Rc5 52. Qb5 Rg8 53. Rd5 Bg5 54. Bf5 Rc4 55. Rg1 Rb4 56. Rf1 Rb3 57. Rg1 Ra3 58. Rf1 Ra1 59. Rg1 Re1 60. Rf1 Re2 61. Rg1 Ng4 62. Rf1 Ne5 63. Rg1 Nc4 64. Rf1 Na3 65. Rg1 Nb1 66. Rf1 Nc3 67. Rg1 Nd1 68. Rd4 Rf8 69. Rb4 Rg8 70. Rb3 Rf8 71. Ra3 Rg8 72. Ra1 Rf8 73. Rc1 Rg8 74. Qb4 Rf8 75. Qa3 Rg8 76. Qa1 Rf8 77. Bg4 Be4 78. Rf1 Bd5 79. Rg1 Bc4 80. Bf5 Ba2 81. Ne4 Rg8 82. Bg3 Rf8 83. Bf4 Rg8 84. Neg3 Rf8 85. Be5 Rg8 86. Bd4 Rf8 87. Bc5 Rg8 88. Bb4 Rf8 89. Ba3 Bf4 90. Rf1 Be5 91. Rg1 Bd4 92. Rf1 Bc5 93. Rg1 Bb4 94. Rf1 Bc3 95. Be4 Rg8 96. Bd5 Rf8 97. Bc4 Rg8 98. Bb3 Rf8 99. Nf4 Rg8 100. Ngh5 Rf8 101. f3 Rc8 102. Rg1 Nhf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_3"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 g6 29. Rb1 Bg7 30. Rc1 Bh6 31. e3 Qf5 32. Qg4 Bf4 33. Qg5 Be5 34. Be2 Rd5 35. Bf3 Bd4 36. Bg4 Bb6 37. Nd4 Bb3 38. Rc5 Qf4 39. Bf5 Re5 40. Be4 Rf5 41. Bd5 Qe5 42. Bc4 Rf4 43. Bb5 Bc4 44. Ba4 Rb8 45. Qg4 Rc8 46. Ndb3 Qd4 47. Re5 Rb8 48. Re4 Rc8 49. Bc5 Rf5 50. Rb1 Qd5 51. Bd4 Rb8 52. Be5 Rc8 53. Bf4 Rb8 54. Bg5 Qd4 55. Rc1 Rf4 56. Bh6 Rc8 57. Bf8 Rf5 58. Qg5 Qd5 59. Re5 Bb5 60. Rb1 Qe4 61. Rc1 Qg4 62. Rb1 Qe2 63. Rc1 Qd2 64. Rb1 Rf4 65. Rc1 Rg4 66. Rb1 Rg3 67. Rc1 Rh3 68. Rb1 Rh1 69. Rc1 Re1 70. Rb1 Re2 71. Re4 Rb8 72. Rg4 Rc8 73. Rg3 Rb8 74. Rh3 Rc8 75. Rhh1 Rb8 76. Rhe1 Bd4 77. Rbc1 Be5 78. Rb1 Bf4 79. Rbc1 Bh2 80. Rb1 Bg1 81. Rbc1 Nc5 82. Rb1 Ne4 83. Rbc1 Ng3 84. Rb1 Nh1 85. Nd4 Rc8 86. Bb3 Rb8 87. Bc4 Rc8 88. Ndb3 Rb8 89. Bd5 Rc8 90. Be4 Rb8 91. Bf5 Rc8 92. Bg4 Rb8 93. Bh3 Bc4 94. Rbc1 Bd5 95. Rb1 Be4 96. Rbc1 Bf5 97. Rb1 Bg4 98. Rbc1 Bf3 99. Qg4 Rc8 100. Qd4 Rb8 101. Nc5 Rc8 102. Nab3 Rb8 103. c3 Rc8 104. Na6 Rb8 105. Nbc5 Rc8 106. Ne4 Rb8 107. Ng5 Rc8 108. Nb4 Rb8 109. Nd5 Rc8 110. Qc4 Re8 111. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_4"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Qc4 Rg8 26. Qd4 Rf8 27. Qe4 Rg8 28. d3 Rf8 29. Bd2 Rg8 30. Bc3 Rf8 31. Bb4 Rg8 32. Ba3 d6 33. Qc4 Qb5 34. Bc5 Qb4 35. Bd4 Bd7 36. Re4 Bc6 37. Be5 Bb5 38. Bg3 Ne5 39. Bg6 Rf4 40. Qc5 Bc4 41. Rd4 Bd5 42. Rc4 Be4 43. Qd4 Bf5 44. Rc5 Bg4 45. Bf5 Bh5 46. Rg1 Qb5 47. Rf1 Neg6 48. Qe5 Rd4 49. Rg1 Rd5 50. Qd4 Rf8 51. Qb4 Rg8 52. Qa3 Rf8 53. Qa1 Rg8 54. Qc1 Rd4 55. Bg4 Nf4 56. Rf1 Bg6 57. Rg1 Be4 58. Rf1 Bd5 59. Rg1 Bc4 60. Rf1 Nfg6 61. Rg1 Rd5 62. Bf5 Ba2 63. Rf1 Bb1 64. Rg1 Bf4 65. Rc4 Be5 66. Rf1 Bd4 67. Rg1 Bc5 68. Rf1 Bb4 69. Rc5 Bc3 70. Rc4 Qb4 71. Rg1 Rd4 72. Bg4 Ne5 73. Rf1 Nhg6 74. Rg1 Nf4 75. Rf1 Nd5 76. Rg1 Ng6 77. Rf1 Nb6 78. Rg1 Nc8 79. Ng5 Rf8 80. Ne4 Rg8 81. Nc5 Rf8 82. Na6 Rg8 83. Nb8 Nf4 84. Rf1 Nd5 85. Rg1 Ndb6 86. Rf1 Na8 87. Rg1 Rd5 88. Be5 Rf8 89. Bd4 Rg8 90. Bc5 Rd4 91. Ba7 Rf8 92. Bf5 Rg8 93. Rc5 Rf8 94. Be4 Rg8 95. Bd5 Rf8 96. Bc4 Rg8 97. Bb5 Rf8 98. Rc4 Rg8 99. Bc6 Rd5 100. Rf1 Rg5 101. Rc5 Rf8 102. Rf5 Qb5 103. Rg1 Qe5 104. Rf1 f6 105. Rg1 Rg4 106. Rf1 Re4 107. Rg1 Rc4 108. Rf1 Qg3 109. Re5 Rg8 110. Re4 Rf8 111. Re1 Rg8 112. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_5"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. g3 Rb8 28. Bg2 Rc8 29. Bh3 e6 30. Qf4 Qg5 31. Bf5 Qg4 32. Be4 Be7 33. Rd4 Bf6 34. Bd5 Bg5 35. Bb3 Nd5 36. Bb6 Rc4 37. Qf5 Bf4 38. Re4 Be5 39. Rf4 Bd4 40. Qe4 Bc5 41. Rf5 Bb4 42. Bc5 Ba5 43. Rb1 Qg5 44. Rc1 Ndb6 45. Qd5 Re4 46. Rb1 Re5 47. Rf4 Qg4 48. Qd4 Re4 49. Bb4 Bc4 50. Rf5 Rb8 51. Rg5 Rc8 52. Rg6 Rb8 53. Rh6 Rc8 54. Rh8 Rb8 55. Re8 Rc8 56. Re7 Bd5 57. Nc4 Rb8 58. Ne5 Bc4 59. Ng6 Rc8 60. Nf8 Re5 61. Rc1 Bb5 62. Bd5 Rb8 63. Be4 Rc8 64. Bf5 Bc4 65. Rb1 Re4 66. Bh7 Rb8 67. Bg8 Re5 68. Rc1 Rg5 69. Rb1 Rg6 70. Rc1 Rh6 71. Rb1 Rh8 72. Rc1 Bd5 73. Rb1 Be4 74. Rc1 Bf5 75. Rb1 Bh7 76. Bc5 Rc8 77. Qd5 Rb8 78. Bd4 Rc8 79. Be5 Rb8 80. Bf4 Rc8 81. Bg5 Rb8 82. Qd4 Rc8 83. Bh6 Nd5 84. Rc1 Bb6 85. Rb1 Bc5 86. Rc1 Ndb6 87. Qd5 Bd4 88. Rb1 Be5 89. Rc1 Bf4 90. Rb1 Bg5 91. Qd4 Bf6 92. Rc1 Qg5 93. Rb1 Qd5 94. Rc1 Qe5 95. Rb1 Nd5 96. Rc1 Nab6 97. Rb1 Nc4 98. Rc1 Na3 99. Rb1 Nb5 100. Rc1 Nb6 101. Rb1 c6 102. Rc1 Na4 103. Rb1 Nc5 104. Qd5 Nd4 105. Rc1 Rb8 106. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_6"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 b6 27. Rg1 Bb7 28. Rf1 Ba6 29. b3 Qc5 30. Qb4 Bc4 31. Qb5 Bd5 32. Bb2 Re5 33. Ba3 Be4 34. Bb4 Bg6 35. Ne4 Bg3 36. Rf5 Qc4 37. Bc5 Rd5 38. Bd4 Rc5 39. Be5 Qd5 40. Bf4 Rc4 41. Bg5 Bf4 42. Bh4 Rg8 43. Qb4 Rf8 44. Neg3 Qe4 45. Rd5 Rg8 46. Rd4 Rc5 47. Rg1 Qe5 48. Rf1 Be4 49. Rg1 Bd5 50. Rf1 Bc4 51. Rg1 Bb5 52. Rf1 Qe4 53. Rg1 Rc4 54. Rf1 Ba6 55. Rg1 Bc8 56. Rf1 Rc5 57. Rg1 Rf5 58. Rf1 Rf6 59. Qb5 Qe5 60. Rd5 Bg5 61. Bf5 Ng4 62. Rg1 Qd4 63. Rf1 Ne5 64. Rg1 Nc4 65. Rf1 Qe5 66. Rg1 Nb2 67. Rf1 Nd1 68. Rg1 Bf4 69. Rf1 Qe4 70. Rg1 Be5 71. Rf1 Bd4 72. Rg1 Bc5 73. Rf1 Bb4 74. Rg1 Qe5 75. Rf1 Ba3 76. Rg1 Bc1 77. Ne4 Rf8 78. Bg3 Rg8 79. Bf4 Rf8 80. Neg3 Qe4 81. Be5 Rg8 82. Bd4 Qe5 83. Ba1 Rf8 84. Be4 Rg8 85. Rd4 Rf8 86. Bd5 Rg8 87. Bc4 Rf8 88. Rd5 Rg8 89. Be2 Rf8 90. Rd4 Rg8 91. Rg4 Rf8 92. Qb4 Rg8 93. Qe4 Rf8 94. Qf4 Qe4 95. Rf1 Qd4 96. Nf5 Rg8 97. Nh4 Rf8 98. Qh6 Rg8 99. Nf4 Rf8 100. Rg5 Rg8 101. f3 Rf8 102. Rh5 Rg8 103. Rg1 Nhf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_7"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Rb1 g6 30. Rc1 Bg7 31. Rb1 Bh6 32. e3 Qf5 33. Qg4 Bf4 34. Qg5 Be5 35. Be2 Rd5 36. Bf3 Bd4 37. Bg4 Bb6 38. Nd4 Bb3 39. Rc5 Qf4 40. Bf5 Re5 41. Be4 Rf5 42. Bd5 Qe5 43. Bc4 Rf4 44. Bb5 Bc4 45. Ba4 Rc8 46. Qg4 Rb8 47. Ndb3 Qd4 48. Re5 Rc8 49. Re4 Rf5 50. Qg5 Qd5 51. Re5 Bb5 52. Bc5 Qe4 53. Rc1 Qg4 54. Rb1 Qh3 55. Rc1 Qh1 56. Rb1 Qe1 57. Re4 Rb8 58. Bb4 Bd4 59. Rc1 Be5 60. Rb1 Bf4 61. Bc5 Rc8 62. Re5 Bh2 63. Rc1 Bg1 64. Bd4 Nc5 65. Rb1 Ne4 66. Bc5 Ng3 67. Rc1 Nh1 68. Rb1 Bc4 69. Rc1 Rf4 70. Rb1 Bd5 71. Rc1 Be4 72. Rb1 Bf5 73. Rc1 Bg4 74. Rb1 Rf5 75. Rc1 Bh3 76. Rb1 Rf4 77. Nd4 Rb8 78. Bb3 Rc8 79. Bc4 Rb8 80. Ndb3 Rc8 81. Bd5 Rb8 82. Be4 Rc8 83. Bf5 Rb8 84. Bg4 Rf5 85. Bf3 Rc8 86. Bd4 Rb8 87. Re4 Rc8 88. Be5 Rb8 89. Bf4 Rc8 90. Re5 Rb8 91. Bg3 Rc8 92. Re4 Rb8 93. Rb4 Rf4 94. Rc1 Rc4 95. Qg4 Rc8 96. Qd4 Rb8 97. Nc5 Rc8 98. Nab3 Rb8 99. Qd5 Rc8 100. Nd4 Rb8 101. Ncb3 Rc8 102. Na5 Rc5 103. Nc4 Rb8 104. c3 Rc8 105. Ne5 Rb8 106. Ng4 Rc8 107. Nb3 Rb8 108. Na5 Rc8 109. Nc4 Rb8 110. Nce5 Rc8 111. Rb6 Ra5 112. Qc5 Rh8 113. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_8"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. b3 Rf8 27. Bb2 Rg8 28. Ba3 b6 29. Qc4 Qb5 30. Bc5 Qb4 31. Bd4 Bb7 32. Re4 Ba6 33. Be5 Bb5 34. Bg3 Ne5 35. Bg6 Rf4 36. Qc5 Bc4 37. Rd4 Bd5 38. Rc4 Be4 39. Qd4 Bf5 40. Rc5 Bg4 41. Bf5 Bh5 42. Rf1 Qb5 43. Rg1 Neg6 44. Qe5 Rd4 45. Rf1 Rd5 46. Rc4 Rf8 47. Rf4 Rg8 48. Rf3 Rd4 49. Rg1 Rd3 50. Rf1 Qb4 51. Qe4 Rf8 52. Bg4 Bf4 53. Rg1 Be5 54. Rf1 Nf4 55. Rg1 Nd5 56. Rf1 Bf4 57. Rg1 Ne7 58. Rf1 Nef5 59. Rg1 Nd6 60. Rf1 Ne8 61. Rg1 Bg5 62. Rf1 Ng6 63. Rg1 Nf4 64. Rf1 Nd5 65. Rg1 Bf4 66. Rf1 Ne7 67. Rg1 Nc8 68. Qd5 Rg8 69. Qb7 Rf8 70. Qb8 Qb5 71. Rf1 Qa6 72. Rg1 Qa7 73. Rf1 Bg5 74. Be5 Rg8 75. Bd4 Rf8 76. Bc5 Rg8 77. Bb4 Bg6 78. Rg1 Be4 79. Rf1 Bd5 80. Rg1 Bc4 81. Rf1 Bb5 82. Rg1 Bh4 83. Rf1 Bg3 84. Bh5 Rf8 85. Bg6 Rg8 86. Nf4 Rf8 87. Nh5 f6 88. Rb1 Rg8 89. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_9"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 g6 33. Qf4 Qg5 34. Bf5 Qg4 35. Be4 Bg7 36. Rd4 Bh6 37. Bd5 Bg5 38. Bb3 Nd5 39. Bb6 Rc4 40. Qf5 Bf4 41. Re4 Be5 42. Rf4 Bd4 43. Qe4 Bc5 44. Rf5 Bb4 45. Bc5 Ba5 46. Rb1 Qg5 47. Rc1 Ndb6 48. Qd5 Re4 49. Rb1 Re5 50. Rc1 Qg4 51. Rb1 Qe4 52. Rc1 Qg2 53. Rb1 Qg1 54. Qe4 Rc8 55. Qg4 Rb8 56. Qh3 Rc8 57. Qh2 Bc4 58. Rf4 Bd5 59. Rc1 Be4 60. Rb1 Bf5 61. Rc1 Bg4 62. Rf5 Bf3 63. Rf4 Re4 64. Bb4 Nc4 65. Rb1 Ne5 66. Rc1 Nd7 67. Rb1 Ndc5 68. Rc1 Ne6 69. Rb1 Nd8 70. Rc1 Re5 71. Bd5 Rb8 72. Be4 Rc8 73. Bf5 Re4 74. Bd7 Rb8 75. Be8 Rc8 76. Bc5 Rb8 77. Rf5 Rc8 78. Bd4 Rb8 79. Be5 Rc8 80. Bf4 Rb8 81. Bg5 Rc8 82. Rf4 Rb8 83. Bh6 Rc8 84. Bf8 Rb8 85. Nb5 Rc8 86. Nd4 Rb8 87. Nf5 Rc8 88. Nh6 Rb8 89. Ng8 Bb6 90. Rb1 Bc5 91. Rc1 Bd4 92. Rb1 Be5 93. Rc1 Bg7 94. Rb1 Nb6 95. Rc1 Nd5 96. Rb1 Nf6 97. Rc1 Nh7 98. Rb1 Re5 99. Rc1 Re6 100. Rf5 Rc8 101. Rf6 c6 102. Rf1 Rb8 103. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_10"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Rg8 27. Rg1 d6 28. Rf1 Bd7 29. Rg1 Bc6 30. Rf1 Bb5 31. Rg1 Ba6 32. d3 Qc5 33. Qb4 Bc4 34. Qb5 Bd5 35. Bd2 Re5 36. Bc3 Be4 37. Bb4 Bg6 38. Ne4 Bg3 39. Rf5 Qc4 40. Bc5 Rd5 41. Bd4 Rc5 42. Be5 Qd5 43. Bf4 Rc4 44. Bg5 Bf4 45. Bh4 Rf8 46. Qb4 Rg8 47. Neg3 Qe4 48. Rd5 Rf8 49. Rb5 Rg8 50. Rb6 Rf8 51. Ra6 Rg8 52. Ra8 Rf8 53. Rd8 Rg8 54. Rd7 Rf8 55. Nf5 Rg8 56. Nd4 Rf8 57. Nb5 Rg8 58. Na7 Rf8 59. Nc8 Be5 60. Rf1 Bd4 61. Rg1 Bc5 62. Rf1 Ba7 63. Rg1 Bb8 64. Rf1 Rc5 65. Qb5 Qe5 66. Bf5 Rc4 67. Rg1 Rb4 68. Rf1 Rb3 69. Rg1 Ra3 70. Rf1 Ra1 71. Rg1 Rd1 72. Rf1 Rd2 73. Rg1 Ng4 74. Rf1 Qd4 75. Rg1 Ne5 76. Rf1 Nc4 77. Rg1 Qe5 78. Rf1 Na3 79. Rg1 Nb1 80. Rf1 Nc3 81. Rg1 Nd1 82. Rf1 Qd4 83. Rg1 Qc4 84. Rf1 Qa2 85. Rg1 Qb1 86. Bg4 Rg8 87. Ng3 Rf8 88. Nf5 Rg8 89. Nd4 Rf8 90. Bf5 Rg8 91. Nb3 Rf8 92. Na1 Rg8 93. Be4 Rf8 94. Bd5 Rg8 95. Bc4 Rf8 96. Ba2 Rg8 97. Bg3 Rf8 98. Bf4 Rg8 99. Be5 Rf8 100. Bd4 Rg8 101. Bc5 Rf8 102. f3 Rg8 103. Bb4 Rf8 104. Bc3 Be4 105. Rf1 Bd5 106. Rg1 Bc4 107. Rf1 Bb3 108. Qb4 Rg8 109. Qe4 Rf8 110. Qf5 Rd8 111. Rg1 Nhf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_11"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 g6 29. Rb1 Bg7 30. Rc1 Bh6 31. e3 Qf5 32. Qg4 Bf4 33. Qg5 Be5 34. Be2 Rd5 35. Bf3 Bd4 36. Bg4 Bb6 37. Nd4 Bb3 38. Rc5 Qf4 39. Bf5 Re5 40. Be4 Rf5 41. Bd5 Qe5 42. Bc4 Rf4 43. Bb5 Bc4 44. Ba4 Rb8 45. Qg4 Rc8 46. Ndb3 Qd4 47. Re5 Rb8 48. Re4 Qe5 49. Rb1 Qg5 50. Rc1 Qh6 51. Rb1 Qf8 52. Qg5 Rc8 53. Qe5 Rb8 54. Qg7 Rc8 55. Qg8 Rf5 56. Re5 Bb5 57. Bc5 Rf4 58. Rc1 Rg4 59. Rb1 Rg3 60. Rc1 Rh3 61. Rb1 Rh1 62. Rc1 Rd1 63. Rb1 Rd2 64. Rc1 Bc4 65. Rb1 Bd5 66. Rc1 Be4 67. Rb1 Bf5 68. Rc1 Bg4 69. Rb1 Be2 70. Re4 Rb8 71. Rg4 Rc8 72. Rg3 Rb8 73. Rh3 Rc8 74. Rhh1 Rb8 75. Rhe1 Rc8 76. Bd4 Nc5 77. Rbc1 Ne4 78. Bc5 Ng3 79. Rb1 Nf1 80. Bb4 Bd4 81. Rbc1 Be5 82. Rb1 Bf4 83. Bc5 Bh2 84. Rbc1 Bg1 85. Nd4 Rb8 86. Bb3 Rc8 87. Bc4 Rb8 88. Ndb3 Rc8 89. Bd5 Rb8 90. Be4 Rc8 91. Bf5 Rb8 92. Bg4 Rc8 93. Bh3 Rb8 94. Bd4 Rc8 95. Be5 Rb8 96. Bf4 Rc8 97. Bg3 Rb8 98. Nc5 Rc8 99. Nab3 Rb8 100. Na4 Rc8 101. Nbc5 Rb8 102. Na6 Rc8 103. c3 Rd8 104. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_12"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Qc4 Rg8 26. Qd4 Rf8 27. Qe4 Rg8 28. b3 Rf8 29. Bb2 Rg8 30. Ba3 d6 31. Qc4 Qb5 32. Bc5 Qb4 33. Bd4 Bd7 34. Re4 Bc6 35. Be5 Bb5 36. Bg3 Ne5 37. Bg6 Rf4 38. Qc5 Bc4 39. Rd4 Bd5 40. Rc4 Be4 41. Qd4 Bf5 42. Rc5 Bg4 43. Bf5 Bh5 44. Rg1 Qb5 45. Rf1 Neg6 46. Qe5 Rd4 47. Rg1 Rd5 48. Rc4 Qb4 49. Qe4 Rd4 50. Bg4 Bf4 51. Rc5 Ne5 52. Rf1 Bg6 53. Rg1 Bf5 54. Rf1 Neg6 55. Qe5 Be4 56. Rg1 Bd5 57. Rf1 Bc4 58. Rg1 Bb5 59. Qe4 Rf8 60. Rc4 Bd7 61. Rc5 Rg8 62. Rb5 Rf8 63. Rb6 Rg8 64. Ra6 Rf8 65. Ra8 Rg8 66. Re8 Rf8 67. Qd5 Rg8 68. Qb5 Rf8 69. Qa6 Rg8 70. Qa8 Rf8 71. Qd8 Be5 72. Nf4 Rg8 73. Nd5 Bf4 74. Nb6 Rf8 75. Nc8 Rd5 76. Rf1 Rb5 77. Rg1 Rb6 78. Rf1 Ra6 79. Rg1 Ra8 80. Rf1 Rb8 81. Rg1 Bg5 82. Be5 Rg8 83. Bd4 Rf8 84. Bc5 Bf4 85. Ba7 Rg8 86. Bf5 Rf8 87. Be4 Rg8 88. Bd5 Rf8 89. Bc4 Rg8 90. Bb5 Rf8 91. Ba6 Be5 92. Rf1 Bd4 93. Rg1 Bc5 94. Rf1 Bb6 95. Rg1 Qb5 96. Rf1 Qe5 97. Rg1 Nf4 98. Rf1 Nhg6 99. Rg1 Nh3 100. Rf1 Ngf4 101. Rg1 Nd5 102. Rf1 f6 103. Rg1 Nhf4 104. Rf1 Ng6 105. Rg1 Nh4 106. Rf1 Nf5 107. Rg1 Qf4 108. Rf1 Rg8 109. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_13"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. g3 Rb8 28. Bg2 Rc8 29. Bh3 e6 30. Qf4 Qg5 31. Bf5 Qg4 32. Be4 Be7 33. Rd4 Bf6 34. Bd5 Bg5 35. Bb3 Nd5 36. Bb6 Rc4 37. Qf5 Bf4 38. Re4 Be5 39. Rf4 Bd4 40. Qe4 Bc5 41. Rf5 Bb4 42. Bc5 Ba5 43. Rb1 Qg5 44. Rc1 Ndb6 45. Qd5 Re4 46. Rb1 Re5 47. Rf4 Rb8 48. Qd4 Rc8 49. Bd5 Rb8 50. Be4 Rc8 51. Bf5 Rb8 52. Bg4 Rc8 53. Qd5 Rb8 54. Rf5 Rc8 55. Bh3 Rb8 56. Bf1 Rc8 57. Rf4 Qg4 58. Qd4 Re4 59. Bb4 Bc4 60. Rf5 Nd5 61. Rc1 Bb6 62. Rb1 Bc5 63. Rc1 Ndb6 64. Qd5 Bd4 65. Rb1 Be5 66. Rc1 Bf4 67. Rb1 Bg5 68. Qd4 Rb8 69. Rf4 Be7 70. Qe5 Rc8 71. Qg5 Rb8 72. Qh6 Rc8 73. Qh8 Rb8 74. Qe8 Bd5 75. Nc4 Rc8 76. Ne5 Bc4 77. Ng6 Rb8 78. Nf8 Nd5 79. Rc1 Nf6 80. Rb1 Ng8 81. Rc1 Bb5 82. Rb1 Nb6 83. Rc1 Nc4 84. Rb1 Ne5 85. Rc1 Bc4 86. Rb1 Ng6 87. Rc1 Nh8 88. Bc5 Rc8 89. Rf5 Rb8 90. Bd4 Rc8 91. Be5 Rb8 92. Bf4 Rc8 93. Bg5 Rb8 94. Rf4 Rc8 95. Bh6 Bd5 96. Rb1 Re5 97. Rc1 Be4 98. Rb1 Bf5 99. Rc1 Re4 100. Rb1 Bg6 101. Rc1 c6 102. Rb1 Re5 103. Rc1 Rb5 104. Rf5 Rb8 105. Rc5 Qg5 106. Rb1 Qd5 107. Rc1 Qb3 108. Rc4 Rc5 109. Rb1 Qb5 110. Ra4 Rc8 111. Ra3 Rb8 112. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_14"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qd4 Rg8 27. Qe4 d6 28. Rg1 Bd7 29. Rf1 Bc6 30. Rg1 Bb5 31. Rf1 Ba6 32. b3 Qc5 33. Qb4 Bc4 34. Qb5 Bd5 35. Bb2 Re5 36. Ba3 Be4 37. Bb4 Bg6 38. Ne4 Bg3 39. Rf5 Qc4 40. Bc5 Rd5 41. Bd4 Rc5 42. Be5 Qd5 43. Bf4 Rc4 44. Bg5 Bf4 45. Bh4 Rf8 46. Qb4 Rg8 47. Neg3 Qe4 48. Rd5 Rf8 49. Rb5 Rg8 50. Rb6 Rf8 51. Ra6 Rg8 52. Ra8 Rf8 53. Rd8 Rg8 54. Rd7 Rc5 55. Rg1 Rb5 56. Rf1 Rb6 57. Rg1 Ra6 58. Rf1 Ra7 59. Qb5 Qe5 60. Rg1 Bg5 61. Bf5 Rf8 62. Bg4 Be4 63. Rf1 Bd5 64. Rg1 Bc4 65. Bf5 Be2 66. Rf1 Bd1 67. Be4 Nf5 68. Rg1 Nd4 69. Bf5 Ne2 70. Rf1 Nc1 71. Rg1 Bf4 72. Rf1 Qe4 73. Rg1 Be5 74. Rf1 Bd4 75. Rg1 Qe5 76. Rf1 Ba1 77. Be4 Rg8 78. Bd5 Rf8 79. Bc4 Rg8 80. Be2 Rf8 81. Ne4 Rg8 82. Bg3 Rf8 83. Bf4 Rg8 84. Neg3 Qe4 85. Be5 Rf8 86. Bd4 Qe5 87. Bb2 Rg8 88. Qb4 Rf8 89. Qe4 Qc5 90. Nf5 Rg8 91. Nhg3 Rf8 92. Nh4 Rg8 93. Ngf5 Rf8 94. Nh6 Rg8 95. Ng4 Rf8 96. Ne5 Rg8 97. Nc4 Rf8 98. Nf5 Rg8 99. Ng3 Rf8 100. Qf4 Rg8 101. Qg5 Rf8 102. f3 Rfa8 103. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_15"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Qf5 29. Rb1 Qe5 30. Rc1 Qd5 31. Rb1 e6 32. Rc1 Be7 33. Rb1 Bf6 34. Rc1 Bg5 35. Rb1 Bh6 36. g3 Qf5 37. Qg4 Bf4 38. Qg5 Be5 39. Bg2 Rd5 40. Bh3 Bd4 41. Bg4 Bb6 42. Nd4 Bb3 43. Rc5 Qf4 44. Bf5 Re5 45. Be4 Rf5 46. Bd5 Qe5 47. Bc4 Rf4 48. Bb5 Bc4 49. Ba4 Rb8 50. Qg4 Rc8 51. Ndb3 Qd4 52. Re5 Rb8 53. Re4 Rf5 54. Rc1 Rg5 55. Rb1 Rg6 56. Rc1 Rh6 57. Rb1 Rhh8 58. Rc1 Rhd8 59. Rb1 Rd7 60. Qg5 Qd5 61. Re5 Bb5 62. Bc5 Nb4 63. Rc1 Qe4 64. Rb1 Nd5 65. Rc1 Nf4 66. Rb1 Qd5 67. Rc1 Ng2 68. Rb1 Ne1 69. Nd4 Rc8 70. Bb3 Rb8 71. Bc4 Rc8 72. Ndb3 Qd4 73. Bd5 Rb8 74. Be4 Rc8 75. Bf5 Rb8 76. Bg4 Qd5 77. Bh3 Rc8 78. Bf1 Bc4 79. Rc1 Qd4 80. Rb1 Bd5 81. Rc1 Be4 82. Rb1 Qd5 83. Rc1 Bh1 84. Bd4 Rb8 85. Re4 Rc8 86. Be5 Rb8 87. Bf4 Rc8 88. Re5 Rb8 89. Bd2 Rc8 90. Re4 Bd4 91. Rb1 Be5 92. Rc1 Bf4 93. Re5 Be3 94. Re4 Rb8 95. Rb4 Rc8 96. Qg4 Qf5 97. Nc5 Rb8 98. Na6 Rc8 99. Ra4 Rb8 100. Nb4 Rc8 101. Nd5 Rb8 102. Nf4 Rc8 103. Nc4 Rb8 104. Ra5 Rc8 105. c3 Rg8 106. Rb1 Nac2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_16"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Qc4 Rg8 26. Qd4 Rf8 27. Qe4 Rg8 28. d3 Rf8 29. Bd2 Rg8 30. Bc3 Rf8 31. Bb4 Rg8 32. Ba3 d6 33. Qc4 Qb5 34. Bc5 Qb4 35. Bd4 Bd7 36. Re4 Bc6 37. Be5 Bb5 38. Bg3 Ne5 39. Bg6 Rf4 40. Qc5 Bc4 41. Rd4 Bd5 42. Rc4 Be4 43. Qd4 Bf5 44. Rc5 Bg4 45. Bf5 Bh5 46. Rg1 Qb5 47. Rf1 Neg6 48. Qe5 Rd4 49. Rg1 Rd5 50. Be4 Rd4 51. Bd5 Rf8 52. Bc4 Rd5 53. Ba2 Rg8 54. Bb1 Rf8 55. Rc4 Qb4 56. Qe4 Rd4 57. Rf1 Bf4 58. Rc5 Ne5 59. Rg1 Bg6 60. Rf1 Bf5 61. Rg1 Neg6 62. Qe5 Be4 63. Rf1 Bd5 64. Rg1 Bc4 65. Rf1 Bb5 66. Qe4 Rg8 67. Rc4 Bd7 68. Rg1 Be5 69. Nf4 Rf8 70. Nd5 Bf4 71. Nb6 Rg8 72. Nc8 Be5 73. Rf1 Rd5 74. Rg1 Bd4 75. Rf1 Bc5 76. Rg1 Rd4 77. Rf1 Ba7 78. Rg1 Bb8 79. Qd5 Rf8 80. Qb5 Rg8 81. Qa6 Rf8 82. Qa8 Rd5 83. Be5 Rg8 84. Bd4 Rf8 85. Bc5 Rd4 86. Ba7 Rd5 87. Rf1 Rg5 88. Rc5 Rg8 89. Rf5 Qb5 90. Rg1 Qe5 91. Rf1 Qe4 92. Re5 Rf8 93. Rb5 Qe5 94. Rg1 Qc5 95. Rf1 Nf5 96. Rg1 Nd4 97. Rf1 Nh4 98. Rg1 Nhf5 99. Rf1 Rh5 100. Rg1 Rh3 101. Rf1 f6 102. Rc1 Rg8 103. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_17"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 e6 33. Qf4 Qg5 34. Bf5 Qg4 35. Be4 Be7 36. Rd4 Bf6 37. Bd5 Bg5 38. Bb3 Nd5 39. Bb6 Rc4 40. Qf5 Bf4 41. Re4 Be5 42. Rf4 Bd4 43. Qe4 Bc5 44. Rf5 Bb4 45. Bc5 Ba5 46. Rb1 Qg5 47. Rc1 Ndb6 48. Qd5 Re4 49. Rb1 Re5 50. Rc1 Qg4 51. Rb1 Qh3 52. Rc1 Qf1 53. Rf4 Rc8 54. Qd4 Re4 55. Bb4 Bc4 56. Qe5 Rb8 57. Qg5 Rc8 58. Qe7 Rb8 59. Qd7 Rc8 60. Rf5 Rb8 61. Rg5 Rc8 62. Rg6 Rb8 63. Rh6 Rc8 64. Rh8 Rb8 65. Rd8 Re5 66. Rb1 Rg5 67. Rc1 Rg6 68. Rb1 Rh6 69. Rc1 Rh8 70. Rb1 Re8 71. Rc1 Nd5 72. Rb1 Nf6 73. Rc1 Ng8 74. Rb1 Bb5 75. Rc1 Nb6 76. Rb1 Nc4 77. Rc1 Ne5 78. Rb1 Bc4 79. Rc1 Ng6 80. Rb1 Nh8 81. Rc1 Bd5 82. Rb1 Be4 83. Rc1 Bf5 84. Ba4 Rc8 85. Bb5 Rb8 86. Bc5 Bb4 87. Bd4 Rc8 88. Nc4 Ba3 89. Na5 c6 90. Re1 Rb8 91. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_18"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 d6 27. Rg1 Bd7 28. Rf1 Bc6 29. Rg1 Bb5 30. Rf1 Ba6 31. b3 Qc5 32. Qb4 Bc4 33. Qb5 Bd5 34. Bb2 Re5 35. Ba3 Be4 36. Bb4 Bg6 37. Ne4 Bg3 38. Rf5 Qc4 39. Bc5 Rd5 40. Bd4 Rc5 41. Be5 Qd5 42. Bf4 Rc4 43. Bg5 Bf4 44. Bh4 Rg8 45. Qb4 Rf8 46. Neg3 Qe4 47. Rd5 Rg8 48. Rd4 Rc5 49. Rg1 Rb5 50. Rf1 Rb6 51. Rg1 Ra6 52. Rf1 Raa8 53. Rg1 Rae8 54. Rf1 Re7 55. Rd5 Qd4 56. Ne4 Rf8 57. Nhg3 Rg8 58. Nf5 Rf8 59. Neg3 Qe4 60. Nd4 Rg8 61. Nb5 Rf8 62. Rd4 Rg8 63. Na7 Rf8 64. Nc6 Rg8 65. Nd8 Rf8 66. Qb5 Rg8 67. Qa6 Rf8 68. Qa8 Rg8 69. Qc8 Be5 70. Rd5 Bd4 71. Rg1 Bc5 72. Rd4 Ba7 73. Rf1 Bb8 74. Rd5 Rf8 75. Rb5 Rg8 76. Rb6 Rf8 77. Ra6 Rg8 78. Ra7 Qe5 79. Bf5 Ng4 80. Rg1 Qd4 81. Rf1 Ne5 82. Be4 Bf5 83. Rg1 Ng6 84. Rf1 Ngf4 85. Rg1 Bg6 86. Bf5 Qe5 87. Rf1 Nd3 88. Rg1 Ne1 89. Bg4 Be4 90. Rf1 Bd5 91. Rg1 Bc4 92. Bf5 Be2 93. Rf1 Bd1 94. Ne4 Rf8 95. Bg3 Rg8 96. Bf4 Rf8 97. Ng3 Qe4 98. Be5 Rg8 99. Bd4 Rf8 100. Bc5 Rg8 101. Bb4 Qe5 102. Ba3 Rf8 103. f3 Rg8 104. Bc1 Qd4 105. Rg1 Qb2 106. Rf1 Qb1 107. Ne4 Rf8 108. Nc3 Rg8 109. Na2 Rf8 110. Nb4 Rg8 111. Nd3 Rf8 112. Nb2 Rg8 113. Be4 Rf8 114. Bd5 Rg8 115. Bc4 Rf8 116. Bd3 Rfe8 117. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_19"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Qf5 29. Rb1 Qe5 30. Rc1 Qd5 31. Rb1 g6 32. Rc1 Bg7 33. Rb1 Bh6 34. e3 Qf5 35. Qg4 Bf4 36. Qg5 Be5 37. Be2 Rd5 38. Bf3 Bd4 39. Bg4 Bb6 40. Nd4 Bb3 41. Rc5 Qf4 42. Bf5 Re5 43. Be4 Rf5 44. Bd5 Qe5 45. Bc4 Rf4 46. Bb5 Bc4 47. Ba4 Rb8 48. Qg4 Rc8 49. Ndb3 Qd4 50. Re5 Rb8 51. Re4 Rc8 52. Nc5 Rb8 53. Re5 Rc8 54. Ne4 Rb8 55. Ng5 Rc8 56. Re4 Rb8 57. Ne6 Rc8 58. Nd8 Rf5 59. Rc1 Qd5 60. Rb1 Bd4 61. Rc1 Be5 62. Rb1 Bf4 63. Rc1 Bg5 64. Rb1 Qd4 65. Rc1 Rf4 66. Rb1 Bh6 67. Rc1 Bf8 68. Rb1 Rf5 69. Qg5 Qd5 70. Re5 Bb5 71. Bc5 Rf4 72. Rc1 Rg4 73. Rb1 Rg3 74. Rc1 Rh3 75. Rb1 Rh1 76. Rc1 Rd1 77. Rb1 Rd2 78. Rc1 Bc4 79. Rb1 Qd4 80. Rc1 Bd5 81. Rb1 Be4 82. Rc1 Bf5 83. Rb1 Bg4 84. Rc1 Qd5 85. Rb1 Be2 86. Re4 Rb8 87. Rg4 Rc8 88. Rg3 Rb8 89. Rh3 Rc8 90. Rhh1 Rb8 91. Rhe1 Rc8 92. Bd4 Nc5 93. Rbc1 Ne4 94. Bc5 Ng3 95. Rb1 Nf1 96. Bb4 Rb8 97. Nb3 Rc8 98. Nd4 Rb8 99. Bc5 Rc8 100. Nf3 Rb8 101. Ng1 Qe4 102. Rbc1 Qg4 103. Rb1 Qh3 104. Rbc1 Qh1 105. Bb3 Rc8 106. c3 Rb8 107. Bc4 Rc8 108. Bd5 Rb8 109. Be4 Rc8 110. Bf5 Rb8 111. Bg4 Rc8 112. Bh3 Rb8 113. Bd4 Rc8 114. Be5 Rb8 115. Bf4 Rc8 116. Bg3 Rb8 117. Qg4 Rc8 118. Qd4 Rb8 119. Qc5 Rc8 120. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_20"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. d3 Rg8 26. Bd2 Rf8 27. Bc3 Rg8 28. Bb4 Rf8 29. Ba3 b6 30. Qc4 Qb5 31. Bc5 Qb4 32. Bd4 Bb7 33. Re4 Ba6 34. Be5 Bb5 35. Bg3 Ne5 36. Bg6 Rf4 37. Qc5 Bc4 38. Rd4 Bd5 39. Rc4 Be4 40. Qd4 Bf5 41. Rc5 Bg4 42. Bf5 Bh5 43. Rg1 Qb5 44. Rf1 Neg6 45. Qe5 Rd4 46. Rg1 Rd5 47. Rc4 Rg8 48. Rb4 Rf8 49. Rb3 Rg8 50. Ra3 Rf8 51. Raa1 Rg8 52. Rae1 Rf8 53. Re2 Rd4 54. Rf1 Rb4 55. Rg1 Rb3 56. Rf1 Ra3 57. Rg1 Ra1 58. Rf1 Re1 59. Rg1 Qb4 60. Rf1 Qa3 61. Rg1 Qa1 62. Rf1 Qc1 63. Qe4 Rg8 64. Bg4 Bf4 65. Qd5 Rf8 66. Qc5 Rg8 67. Qe7 Rf8 68. Qe8 Be5 69. Rg1 Bd4 70. Rf1 Bc5 71. Rg1 Be7 72. Rf1 Bd8 73. Rg1 Ne5 74. Rf1 Bg6 75. Rg1 Bf5 76. Rf1 Neg6 77. Rg1 Be4 78. Rf1 Bd5 79. Rg1 Bc4 80. Rf1 Bb5 81. Rg1 Ba6 82. Rf1 Bc8 83. Bf5 Rg8 84. Be4 Rf8 85. Bd5 Rg8 86. Ba8 Rf8 87. Ng5 Rg8 88. Ne4 Rf8 89. Bf4 Rg8 90. Ng3 Rf8 91. Ngf5 Rg8 92. Bg3 Rf8 93. Nd6 Rg8 94. Nb5 Rf8 95. Na7 Rg8 96. Be5 Rf8 97. Bd4 Rg8 98. Bc5 Rf8 99. Bd6 Nf4 100. Rg1 Nhg6 101. Rf1 f6 102. Rg1 Ne5 103. Rf1 Nfg6 104. Rg1 Nh4 105. Rf1 Nf5 106. Rg1 Nd4 107. Rf1 Nb5 108. Rg1 Ng6 109. Rf1 Nf4 110. Rg1 Rg8 111. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_21"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Rb1 Rb8 28. g3 Rc8 29. Bg2 Rb8 30. Bh3 e6 31. Qf4 Qg5 32. Bf5 Qg4 33. Be4 Be7 34. Rd4 Bf6 35. Bd5 Bg5 36. Bb3 Nd5 37. Bb6 Rc4 38. Qf5 Bf4 39. Re4 Be5 40. Rf4 Bd4 41. Qe4 Bc5 42. Rf5 Bb4 43. Bc5 Ba5 44. Rc1 Qg5 45. Rb1 Ndb6 46. Qd5 Re4 47. Rc1 Re5 48. Bb4 Nc4 49. Rb1 Bb6 50. Rc1 Bd4 51. Rb1 Ncb6 52. Bc5 Bc3 53. Rf4 Qg4 54. Qd4 Re4 55. Bb4 Bc4 56. Qe5 Rc8 57. Qg5 Rb8 58. Qe7 Rc8 59. Qd7 Rb8 60. Bc5 Rc8 61. Rf5 Rb8 62. Bd4 Rc8 63. Be5 Rb8 64. Bf4 Rc8 65. Bg5 Rb8 66. Rf4 Rc8 67. Be7 Rb8 68. Rf5 Rc8 69. Rg5 Rb8 70. Rg6 Rc8 71. Rh6 Rb8 72. Rh8 Rc8 73. Re8 Rb8 74. Nb5 Rc8 75. Nd4 Rb8 76. Nf5 Rc8 77. Nh6 Rb8 78. Ng8 Re5 79. Rc1 Rg5 80. Rb1 Rg6 81. Rc1 Rh6 82. Rb1 Rh8 83. Rc1 Bd5 84. Rb1 Be4 85. Rc1 Bf5 86. Rb1 Bh7 87. Bd5 Rc8 88. Be4 Rb8 89. Bf5 Rc8 90. Bg6 Qg5 91. Rc1 Qd5 92. Rb1 Qc5 93. Rc1 Nd5 94. Rb1 Nab6 95. Rc1 Nc4 96. Rb1 Ndb6 97. Rc1 Na4 98. Rb1 Qd5 99. Rc1 c6 100. Rh1 Rb8 101. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_22"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 b6 27. Rg1 Bb7 28. Rf1 Ba6 29. d3 Qc5 30. Qb4 Bc4 31. Qb5 Bd5 32. Bd2 Re5 33. Bc3 Be4 34. Bb4 Bg6 35. Ne4 Bg3 36. Rf5 Qc4 37. Bc5 Rd5 38. Bd4 Rc5 39. Be5 Qd5 40. Bf4 Rc4 41. Bg5 Bf4 42. Bh4 Rg8 43. Qb4 Rf8 44. Neg3 Qe4 45. Rd5 Rg8 46. Rd4 Rc5 47. Qb5 Qe5 48. Rd5 Bg5 49. Ne4 Rf8 50. Nhg3 Rg8 51. Nf5 Rf8 52. Nd4 Rg8 53. Bf5 Rf8 54. Ng3 Rg8 55. Nde2 Bf4 56. Rg1 Rc4 57. Rf1 Qe4 58. Rg1 Be5 59. Rf1 Bd4 60. Rg1 Bc5 61. Rf1 Bb4 62. Rg1 Qe5 63. Rf1 Rc5 64. Rg1 Bd2 65. Rf1 Qd4 66. Rg1 Qb4 67. Rf1 Qa3 68. Rg1 Qa1 69. Rf1 Qd1 70. Be4 Nf5 71. Rg1 Nd4 72. Bf5 Nb3 73. Rf1 Nc1 74. Be4 Rf8 75. Rd4 Rg8 76. Bd5 Rf8 77. Bc4 Rg8 78. Rd5 Rf8 79. Ba2 Rc4 80. Ne4 Rg8 81. Bg3 Rf8 82. Bf4 Rg8 83. N4g3 Rf8 84. Be5 Rg8 85. Bd4 Rf8 86. Bc5 Rg8 87. Bb4 Rc5 88. Ba3 Rf8 89. Ne4 Rg8 90. N4c3 Rf8 91. Rd4 Be4 92. Rg1 Bd5 93. Rf1 Bc4 94. Rd5 Bb3 95. Rd4 Rg8 96. Rg4 Rc4 97. Rg1 Rf4 98. Qb4 Rf8 99. f3 Rg8 100. Qe4 Rf8 101. Qe5 Re4 102. Rf1 Rb4 103. Re4 Rg8 104. Rc4 Rf8 105. Qg5 Rb8 106. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_23"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Qf4 Rc8 30. Qe4 Rb8 31. Qd4 g6 32. Rb1 Bg7 33. Rc1 Bh6 34. e3 Qf5 35. Qg4 Bf4 36. Qg5 Be5 37. Be2 Rd5 38. Bf3 Bd4 39. Bg4 Bb6 40. Nd4 Bb3 41. Rc5 Qf4 42. Bf5 Re5 43. Be4 Rf5 44. Bd5 Qe5 45. Bc4 Rf4 46. Bb5 Bc4 47. Ba4 Rc8 48. Qg4 Rb8 49. Ndb3 Qd4 50. Re5 Rc8 51. Re4 Bb5 52. Nc5 Rb8 53. Bb3 Rc8 54. Bd5 Rb8 55. Ncb3 Bc4 56. Bc6 Rf5 57. Qg5 Qd5 58. Re5 Bb5 59. Bc5 Rf4 60. Rb1 Rg4 61. Rc1 Rg3 62. Rb1 Rh3 63. Rc1 Rh1 64. Rb1 Re1 65. Rc1 Re2 66. Bd4 Nc5 67. Rb1 Ne4 68. Bc5 Ng3 69. Rc1 Nf1 70. Re4 Rc8 71. Bb4 Bd4 72. Rb1 Be5 73. Rc1 Bf4 74. Bc5 Rb8 75. Re5 Bh2 76. Rb1 Bg1 77. Re4 Rc8 78. Rg4 Rb8 79. Rg3 Rc8 80. Rh3 Rb8 81. Rh1 Bc4 82. Rc1 Qd4 83. Rb1 Bd5 84. Rc1 Be4 85. Rb1 Bf5 86. Rc1 Bg4 87. Rb1 Qd5 88. Rc1 Bh3 89. Bd4 Rc8 90. Be5 Rb8 91. Bf4 Rc8 92. Bg3 Rb8 93. Qg4 Rc8 94. Qd4 Qc5 95. Qd5 Rb8 96. Qf5 Rc8 97. Nd4 Rb8 98. Nab3 Qb5 99. Nc5 Rc8 100. Na4 Rb8 101. Nb3 Rc8 102. c3 Rf8 103. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_24"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. b3 Rf8 27. Bb2 Rg8 28. Ba3 b6 29. Qc4 Qb5 30. Bc5 Qb4 31. Bd4 Bb7 32. Re4 Ba6 33. Be5 Bb5 34. Bg3 Ne5 35. Bg6 Rf4 36. Qc5 Bc4 37. Rd4 Bd5 38. Rc4 Be4 39. Qd4 Bf5 40. Rc5 Bg4 41. Bf5 Bh5 42. Rf1 Qb5 43. Rg1 Neg6 44. Qe5 Rd4 45. Rf1 Rd5 46. Rc4 Rf8 47. Rf4 Rg8 48. Rf3 Qb4 49. Qe4 Rd4 50. Bg4 Bf4 51. Rg1 Rd5 52. Rf1 Bg5 53. Be5 Rf8 54. Bd4 Rg8 55. Bc5 Bf4 56. Rg1 Rd4 57. Be7 Rf8 58. Bf5 Rg8 59. Qe5 Rf8 60. Be4 Rg8 61. Bd5 Rf8 62. Qe4 Rg8 63. Bb7 Rf8 64. Ng5 Rg8 65. Qd5 Rf8 66. Ne4 Be5 67. Ng3 Rg8 68. Ngf5 Bf4 69. Qe4 Rf8 70. Nd6 Rg8 71. Nb5 Rf8 72. Na7 Be5 73. Rf1 Rd5 74. Rg1 Bd4 75. Rf1 Bc5 76. Rg1 Rd4 77. Rf1 Bd6 78. Rg1 Ne5 79. Rf1 Bg6 80. Rg1 Bf5 81. Rf1 Neg6 82. Qe5 Be4 83. Rg1 Bd5 84. Rf1 Bc4 85. Rg1 Bb5 86. Qe4 Bc6 87. Rf1 Rd5 88. Rg1 Rg5 89. Rf1 Qb5 90. Rg1 Qe5 91. Rf1 Nf4 92. Rg1 Nhg6 93. Rf1 Nh3 94. Rg1 Ngf4 95. Rf1 Nd5 96. Rg1 Nb4 97. Rf1 Qg3 98. Qg6 f6 99. Rd1 Rg8 100. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_25"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. g3 Rb8 28. Bg2 Rc8 29. Bh3 g6 30. Qf4 Qg5 31. Bf5 Qg4 32. Be4 Bg7 33. Rd4 Bh6 34. Bd5 Bg5 35. Bb3 Nd5 36. Bb6 Rc4 37. Qf5 Bf4 38. Re4 Be5 39. Rf4 Bd4 40. Qe4 Bc5 41. Rf5 Bb4 42. Bc5 Ba5 43. Rb1 Qg5 44. Rc1 Ndb6 45. Qd5 Re4 46. Rb1 Re5 47. Rf4 Rb8 48. Qd4 Rc8 49. Bd5 Rb8 50. Be4 Rc8 51. Bf5 Rb8 52. Bg4 Rc8 53. Qd5 Rb8 54. Rf5 Rc8 55. Bh3 Rb8 56. Bf1 Rc8 57. Rf4 Qg4 58. Qd4 Re4 59. Bb4 Bc4 60. Nb5 Rb8 61. Qe5 Rc8 62. Nd4 Bd5 63. Nb3 Rb8 64. Nbc5 Bc4 65. Qd4 Rc8 66. Ne6 Rb8 67. Nd8 Rc8 68. Qe5 Rb8 69. Qg7 Rc8 70. Qg8 Nd5 71. Rc1 Bb6 72. Rb1 Bc5 73. Rc1 Ndb6 74. Rb1 Bd4 75. Rc1 Be5 76. Rb1 Bh8 77. Rc1 Bd5 78. Rb1 Re5 79. Rc1 Be4 80. Rb1 Bf5 81. Rc1 Re4 82. Rb1 Bd7 83. Bc5 Rb8 84. Bd4 Rc8 85. Be5 Rb8 86. Bg7 Re5 87. Rc1 Rb5 88. Rf5 Rc8 89. Rc5 Qg5 90. Rb1 Qd5 91. Rc1 Nc4 92. Rb1 Nab6 93. Rc1 Na3 94. Rb1 Nbc4 95. Rc1 Ne5 96. Rb1 Qb3 97. Rc1 Rb4 98. Rb1 Rd4 99. Rc1 Nac4 100. Rb1 Qa3 101. Rc1 c6 102. Rb5 Rb8 103. Rb3 Rc8 104. Rd1 Rb8 105. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_26"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 d6 27. Rg1 Bd7 28. Rf1 Bc6 29. Rg1 Bb5 30. Rf1 Ba6 31. d3 Qc5 32. Qb4 Bc4 33. Qb5 Bd5 34. Bd2 Re5 35. Bc3 Be4 36. Bb4 Bg6 37. Ne4 Bg3 38. Rf5 Qc4 39. Bc5 Rd5 40. Bd4 Rc5 41. Be5 Qd5 42. Bf4 Rc4 43. Bg5 Bf4 44. Bh4 Rg8 45. Qb4 Rf8 46. Neg3 Qe4 47. Rd5 Rg8 48. Rd4 Rc5 49. Rg1 Rb5 50. Rf1 Rb6 51. Rg1 Ra6 52. Rf1 Raa8 53. Rg1 Rae8 54. Rf1 Re7 55. Rd5 Rf8 56. Rb5 Rg8 57. Rb6 Rf8 58. Ra6 Rg8 59. Ra8 Rf8 60. Rd8 Rg8 61. Rd7 Rf8 62. Nf5 Rg8 63. Nd4 Rf8 64. Nb5 Rg8 65. Na7 Rf8 66. Nc8 Rg8 67. Nb6 Rf8 68. Nd5 Rg8 69. Ndf6 Rf8 70. Ne8 Rg8 71. Qb5 Qe5 72. Rg1 Bg5 73. Bf5 Qd4 74. Rf1 Qb4 75. Rg1 Qa3 76. Rf1 Qa1 77. Rg1 Qd1 78. Bg4 Rf8 79. Ng3 Rg8 80. Nf5 Rf8 81. Nd4 Rg8 82. Bf5 Rf8 83. Nb3 Rg8 84. Nc1 Rf8 85. Qb4 Rg8 86. Qa3 Rf8 87. Qa1 Bf4 88. Rf1 Be5 89. Rg1 Bd4 90. Rf1 Bc5 91. Rg1 Bb4 92. Rf1 Bh5 93. Rg1 Ng4 94. Rf1 Ne5 95. Rg1 Ng6 96. Rf1 Ngf4 97. Rg1 Nd5 98. Bg3 Rg8 99. Be5 Rf8 100. Bd4 Rg8 101. Bg4 Bg6 102. Rf1 Bf5 103. f3 Rf8 104. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_27"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 g6 29. Rb1 Bg7 30. Rc1 Bh6 31. e3 Qf5 32. Qg4 Bf4 33. Qg5 Be5 34. Be2 Rd5 35. Bf3 Bd4 36. Bg4 Bb6 37. Nd4 Bb3 38. Rc5 Qf4 39. Bf5 Re5 40. Be4 Rf5 41. Bd5 Qe5 42. Bc4 Rf4 43. Bb5 Bc4 44. Ba4 Rb8 45. Qg4 Rc8 46. Ndb3 Qd4 47. Re5 Rb8 48. Re4 Rc8 49. Nc5 Rb8 50. Re5 Rc8 51. Ne4 Rb8 52. Ng5 Rc8 53. Re4 Rb8 54. Ne6 Rc8 55. Nd8 Rb8 56. Qg5 Rc8 57. Qe5 Rb8 58. Qg7 Rc8 59. Qg8 Qe5 60. Rb1 Qg5 61. Rc1 Qh6 62. Rb1 Qh7 63. Rc1 Rf5 64. Re5 Bb5 65. Bc5 Rf4 66. Bb3 Rb8 67. Bc4 Rc8 68. Bd5 Rb8 69. Be4 Rc8 70. Bf5 Rb8 71. Bg4 Rf5 72. Be2 Rf4 73. Rb1 Rg4 74. Rc1 Rg3 75. Rb1 Rh3 76. Rc1 Rh1 77. Rb1 Re1 78. Bb4 Rc8 79. Nb3 Rb8 80. Nc5 Rc8 81. Ne4 Rb8 82. Bc5 Rc8 83. Ng3 Rb8 84. Nf1 Rc8 85. Re4 Rb8 86. Bb4 Bd4 87. Rc1 Be5 88. Rb1 Bf4 89. Bc5 Rc8 90. Re5 Bh2 91. Rc1 Bg1 92. Bd4 Nc5 93. Rb1 Ne4 94. Bc5 Ng3 95. Rc1 Nh1 96. Re4 Rb8 97. Rg4 Rc8 98. Rg3 Rb8 99. Rh3 Bc4 100. Rb1 Bd5 101. Rc1 Be4 102. Rb1 Bf5 103. c3 Bg4 104. Rc1 Bf3 105. Bd4 Rc8 106. Be5 Rb8 107. Bf4 Rc8 108. Bg3 Rb8 109. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_28"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qd5 25. Rg1 Qe5 26. d3 Rg8 27. Bd2 Rf8 28. Bc3 Rg8 29. Bb4 Rf8 30. Ba3 d6 31. Qc4 Qb5 32. Bc5 Qb4 33. Bd4 Bd7 34. Re4 Bc6 35. Be5 Bb5 36. Bg3 Ne5 37. Bg6 Rf4 38. Qc5 Bc4 39. Rd4 Bd5 40. Rc4 Be4 41. Qd4 Bf5 42. Rc5 Bg4 43. Bf5 Bh5 44. Rf1 Qb5 45. Rg1 Neg6 46. Qe5 Rd4 47. Rf1 Rd5 48. Rc4 Rg8 49. Rb4 Rf8 50. Rb3 Rg8 51. Ra3 Rf8 52. Raa1 Rg8 53. Rad1 Rf8 54. Rd2 Bf4 55. Qe4 Be5 56. Rg1 Bd4 57. Rf1 Bc5 58. Rg1 Bb4 59. Qe5 Bc3 60. Rf1 Qb4 61. Qe4 Rd4 62. Bg4 Rg8 63. Qd5 Rf8 64. Qb5 Rg8 65. Qd7 Rf8 66. Qe7 Rg8 67. Bf5 Rf8 68. Be4 Rg8 69. Bd5 Rf8 70. Bc4 Rg8 71. Bb5 Rf8 72. Bd7 Rd5 73. Rg1 Rb5 74. Rf1 Rb6 75. Rg1 Ra6 76. Rf1 Raa8 77. Rg1 Rae8 78. Nf4 Rg8 79. Nd5 Rgf8 80. Nb6 Rg8 81. Nc8 Rgf8 82. Be5 Rg8 83. Bd4 Rgf8 84. Bc5 Rg8 85. Ba7 Rgf8 86. Bb8 Ne5 87. Rf1 Nhg6 88. Rg1 Nf4 89. Rf1 Nd5 90. Rg1 Ng6 91. Rf1 Nb6 92. Rg1 Na8 93. Rf1 Ne5 94. Rg1 Bg6 95. Rf1 Bf5 96. Rg1 Ng6 97. Rf1 Be4 98. Rg1 Bd5 99. Rf1 Bc4 100. Rg1 Bb5 101. Rf1 Bc6 102. Rg1 f6 103. Rf1 Nf4 104. Rg1 Nd5 105. Rf1 Ndb6 106. Rg1 Qb5 107. Rf1 Qe5 108. Rg1 Qf5 109. Rf1 Qg4 110. Ra1 Rg8 111. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_29"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. e3 Rc8 31. Be2 Rb8 32. Bf3 Rc8 33. Bg4 Rb8 34. Bh3 g6 35. Qf4 Qg5 36. Bf5 Qg4 37. Be4 Bg7 38. Rd4 Bh6 39. Bd5 Bg5 40. Bb3 Nd5 41. Bb6 Rc4 42. Qf5 Bf4 43. Re4 Be5 44. Rf4 Bd4 45. Qe4 Bc5 46. Rf5 Bb4 47. Bc5 Ba5 48. Rb1 Qg5 49. Rc1 Ndb6 50. Qd5 Re4 51. Rb1 Re5 52. Rf4 Rc8 53. Rg4 Rb8 54. Rg3 Rc8 55. Rh3 Rb8 56. Rhh1 Rc8 57. Rhe1 Rb8 58. Re2 Re4 59. Rc1 Rg4 60. Rb1 Rg3 61. Rc1 Rh3 62. Rb1 Rh1 63. Rc1 Bc4 64. Qd4 Bd5 65. Rb1 Be4 66. Rc1 Bf5 67. Rb1 Bg4 68. Qd5 Bf3 69. Rc1 Qg4 70. Qd4 Rc8 71. Bb4 Rb8 72. Nb5 Rc8 73. Qe5 Rb8 74. Nd4 Rc8 75. Bc4 Rb8 76. Nb3 Rc8 77. Nbc5 Rb8 78. Bb3 Rc8 79. Qd4 Rb8 80. Ne6 Rc8 81. Nd8 Rb8 82. Qe5 Rc8 83. Qg7 Rb8 84. Qg8 Rc8 85. Bc5 Rb8 86. Bd4 Rc8 87. Be5 Rb8 88. Bh8 Nd5 89. Rb1 Bb6 90. Rc1 Bc5 91. Rb1 Ndb6 92. Rc1 Bd4 93. Rb1 Be5 94. Rc1 Bg7 95. Rb1 Qg5 96. Rc1 Qh6 97. Rb1 Qh7 98. Bd5 Rc8 99. Be4 Rb8 100. Bf5 Rc8 101. Be6 Nd5 102. Rc1 Nab6 103. Rb1 Nc4 104. Rc1 Ne5 105. Rb1 Nb6 106. Rc1 c6 107. Rb1 Na4 108. Rc1 Nc5 109. Rg1 Rb8 110. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_30"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 b6 27. Rg1 Bb7 28. Rf1 Ba6 29. b3 Qc5 30. Qb4 Bc4 31. Qb5 Bd5 32. Bb2 Re5 33. Ba3 Be4 34. Bb4 Bg6 35. Ne4 Bg3 36. Rf5 Qc4 37. Bc5 Rd5 38. Bd4 Rc5 39. Be5 Qd5 40. Bf4 Rc4 41. Bg5 Bf4 42. Bh4 Rg8 43. Qb4 Rf8 44. Neg3 Qe4 45. Rd5 Rg8 46. Rd4 Rc5 47. Rg1 Rd5 48. Rf1 Rd6 49. Bf5 Qe5 50. Be4 Rf8 51. Bd5 Rg8 52. Bc4 Rf8 53. Bb5 Qe4 54. Bc6 Rg8 55. Qb5 Qe5 56. Rd5 Bg5 57. Rg1 Ng4 58. Rf1 Qd4 59. Rg1 Ne5 60. Rf1 Nc4 61. Rg1 Qe5 62. Rf1 Nb2 63. Rg1 Nd1 64. Ne4 Rf8 65. Bg3 Rg8 66. Bf4 Rf8 67. Neg3 Qe4 68. Be5 Rg8 69. Bd4 Rf8 70. Bc5 Rg8 71. Bb4 Qe5 72. Ba3 Rf8 73. Bc1 Bf4 74. Rf1 Qe4 75. Rg1 Be5 76. Rf1 Bd4 77. Rg1 Qe5 78. Rf1 Ba1 79. Rg1 Qd4 80. Rf1 Qb4 81. Rg1 Qa3 82. Rf1 Qa2 83. Rd4 Be4 84. Rg1 Bd5 85. Rf1 Bc4 86. Rd5 Bd3 87. Rd4 Rg8 88. Rc4 Rf8 89. Rc3 Rg8 90. Qb4 Rf8 91. Qe4 Rg8 92. Nf4 Rf8 93. Nd5 Rg8 94. Nb4 Rf8 95. Nf5 Rg8 96. Nh6 Rf8 97. f3 Rc8 98. Rg1 Nhf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_31"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Qf5 29. Rb1 Qe5 30. Rc1 Qd5 31. Rb1 e6 32. Rc1 Be7 33. Rb1 Bf6 34. Rc1 Bg5 35. Rb1 Bh6 36. g3 Qf5 37. Qg4 Bf4 38. Qg5 Be5 39. Bg2 Rd5 40. Bh3 Bd4 41. Bg4 Bb6 42. Nd4 Bb3 43. Rc5 Qf4 44. Bf5 Re5 45. Be4 Rf5 46. Bd5 Qe5 47. Bc4 Rf4 48. Bb5 Bc4 49. Ba4 Rb8 50. Qg4 Rc8 51. Ndb3 Qd4 52. Re5 Rb8 53. Re4 Qe5 54. Rc1 Qg5 55. Rb1 Qh6 56. Rc1 Qh8 57. Rb1 Qf8 58. Rc1 Bd5 59. Re5 Be4 60. Rb1 Bf5 61. Re4 Bh7 62. Rc1 Bg8 63. Bc5 Rf5 64. Bd4 Rc8 65. Be5 Rb8 66. Bf4 Rc8 67. Bg5 Rf4 68. Bf6 Rf5 69. Qg5 Rb8 70. Re5 Rc8 71. Nd4 Rb8 72. Nab3 Rc8 73. Nc5 Rb8 74. Ne4 Rc8 75. Nb3 Rb8 76. Ned2 Rc8 77. Nc4 Rb8 78. Ne3 Rc8 79. Nd1 Rb8 80. Re4 Bd4 81. Rb1 Be5 82. Rc1 Bf4 83. Re5 Bd2 84. Rb1 Be1 85. Nd4 Rc8 86. Nf3 Rb8 87. Ng1 Rc8 88. Bb3 Rb8 89. Bc4 Rc8 90. Bd5 Rb8 91. Be4 Rc8 92. Bg2 Nb4 93. Rc1 Nd5 94. Rb1 Nb6 95. Rc1 Nbc4 96. Rb1 Ne3 97. Rc1 Ng4 98. Rb1 Nh2 99. Re4 Rb8 100. Rb4 Rf4 101. Rc1 Rc4 102. Qg4 Rc8 103. Qd4 Rb8 104. Qd5 Rc8 105. Qf5 Rc5 106. Rd4 Rb8 107. Re4 Rc8 108. c3 Ra5 109. Rb1 Ra6 110. Rc1 Re8 111. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_32"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. d3 Rg8 26. Bd2 Rf8 27. Bc3 Rg8 28. Bb4 Rf8 29. Ba3 b6 30. Qc4 Qb5 31. Bc5 Qb4 32. Bd4 Bb7 33. Re4 Ba6 34. Be5 Bb5 35. Bg3 Ne5 36. Bg6 Rf4 37. Qc5 Bc4 38. Rd4 Bd5 39. Rc4 Be4 40. Qd4 Bf5 41. Rc5 Bg4 42. Bf5 Bh5 43. Rg1 Qb5 44. Rf1 Neg6 45. Qe5 Rd4 46. Rg1 Rb4 47. Rf1 Rb3 48. Rg1 Ra3 49. Rf1 Ra1 50. Rg1 Re1 51. Rf1 Re2 52. Rc4 Rg8 53. Rb4 Rf8 54. Rb3 Rg8 55. Ra3 Rf8 56. Raa1 Rg8 57. Rad1 Rf8 58. Rd2 Rg8 59. Be4 Rf8 60. Bd5 Rg8 61. Bc4 Rf8 62. Ba2 Rg8 63. Bb1 Qb4 64. Qe4 Bf4 65. Rg1 Bg5 66. Be5 Rf8 67. Bd4 Rg8 68. Bc5 Bf4 69. Be7 Rf8 70. Bd8 Be5 71. Nf4 Rg8 72. Nd5 Bf4 73. Ne7 Rf8 74. Nc8 Ne5 75. Rf1 Bg6 76. Rg1 Bf5 77. Rf1 Neg6 78. Qe5 Be4 79. Rg1 Bd5 80. Qe4 Ba8 81. Rf1 Be5 82. Rg1 Bd4 83. Rf1 Bc5 84. Rg1 Bd6 85. Rf1 Qb5 86. Rg1 Qe5 87. Rf1 Nf4 88. Rg1 Nhg6 89. Rf1 Nh5 90. Rg1 Ngf4 91. Rf1 Nh3 92. Rg1 Ng5 93. Qf4 Ne4 94. Rf1 Nc5 95. Rg1 Qf5 96. Rf1 Qg4 97. Qg3 Nf4 98. Rg1 Nh3 99. Rf1 f6 100. Rg1 Ng5 101. Rf1 Nge4 102. Re1 Rg8 103. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_33"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. g3 Rb8 28. Bg2 Rc8 29. Bh3 g6 30. Qf4 Qg5 31. Bf5 Qg4 32. Be4 Bg7 33. Rd4 Bh6 34. Bd5 Bg5 35. Bb3 Nd5 36. Bb6 Rc4 37. Qf5 Bf4 38. Re4 Be5 39. Rf4 Bd4 40. Qe4 Bc5 41. Rf5 Bb4 42. Bc5 Ba5 43. Rb1 Qg5 44. Rc1 Ndb6 45. Qd5 Re4 46. Rb1 Re5 47. Rf4 Rb8 48. Qd4 Rc8 49. Bd5 Rb8 50. Be4 Rc8 51. Bf5 Rb8 52. Bg4 Rc8 53. Qd5 Rb8 54. Rf5 Rc8 55. Bh3 Rb8 56. Bf1 Rc8 57. Rf4 Rb8 58. Re4 Rc8 59. Re3 Qg4 60. Qd4 Re4 61. Bb4 Bc4 62. Nb5 Rb8 63. Qe5 Rc8 64. Nd4 Bd5 65. Nb3 Rb8 66. Nbc5 Bc4 67. Qd4 Rc8 68. Ne6 Rb8 69. Nd8 Nd5 70. Rc1 Bb6 71. Rb1 Bc5 72. Rc1 Ndb6 73. Qd5 Bd4 74. Rb1 Be5 75. Rc1 Bf4 76. Rb1 Bg5 77. Qd4 Bh6 78. Rc1 Bf8 79. Bc5 Rc8 80. Qd5 Rb8 81. Bd4 Rc8 82. Be5 Rb8 83. Qd4 Rc8 84. Bg7 Bd5 85. Rb1 Re5 86. Rc1 Be4 87. Rb1 Bf5 88. Rc1 Re4 89. Rb1 Be6 90. Rc1 Re5 91. Rb1 Rb5 92. Rc1 Qg5 93. Rb1 Qd5 94. Qc4 Qd4 95. Rc1 Qf4 96. Rb1 Rd5 97. Rc1 Rd4 98. Rb1 Re4 99. Qd5 Nc4 100. Rc1 Nab6 101. Rb1 c6 102. Rc1 Na5 103. Rb1 Nbc4 104. Rc1 Rb8 105. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_34"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Rg8 27. Rg1 d6 28. Rf1 Bd7 29. Rg1 Bc6 30. Rf1 Bb5 31. Rg1 Ba6 32. b3 Qc5 33. Qb4 Bc4 34. Qb5 Bd5 35. Bb2 Re5 36. Ba3 Be4 37. Bb4 Bg6 38. Ne4 Bg3 39. Rf5 Qc4 40. Bc5 Rd5 41. Bd4 Rc5 42. Be5 Qd5 43. Bf4 Rc4 44. Bg5 Bf4 45. Bh4 Rf8 46. Qb4 Rg8 47. Neg3 Qe4 48. Rd5 Rf8 49. Rd4 Be5 50. Rd5 Bd4 51. Rf1 Bc5 52. Rd4 Ba7 53. Rg1 Bb8 54. Rf1 Rc5 55. Qb5 Qe5 56. Rd5 Rg8 57. Bf5 Ng4 58. Rg1 Qd4 59. Rf1 Ne5 60. Be4 Bf5 61. Rg1 Ng6 62. Rf1 Ngf4 63. Rg1 Bg6 64. Bf5 Qe5 65. Rf1 Nd3 66. Rg1 Ne1 67. Be4 Rf8 68. Rd4 Rg8 69. Bd5 Rf8 70. Bc4 Rg8 71. Rd5 Rf8 72. Be2 Rg8 73. Bd1 Rf8 74. Rd4 Be4 75. Rf1 Bd5 76. Rg1 Bc4 77. Rd5 Be2 78. Ne4 Rg8 79. Bg3 Rf8 80. Bf4 Rg8 81. Neg3 Qe4 82. Be5 Rf8 83. Bd4 Qe5 84. Bb2 Qd4 85. Rf1 Qb4 86. Rg1 Qa3 87. Rf1 Qa2 88. Rd4 Rg8 89. Rg4 Rc4 90. Rg1 Rf4 91. Qb4 Rf8 92. Qe4 Rg8 93. Qe5 Re4 94. Rf1 Rc4 95. Nf5 Rf8 96. Nh4 Rg8 97. Qg5 Rf8 98. Qh6 Rg8 99. Rg5 Rf8 100. f3 Rg8 101. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_35"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Qf4 Rc8 30. Qe4 Rb8 31. Qd4 g6 32. Rb1 Bg7 33. Rc1 Bh6 34. e3 Qf5 35. Qg4 Bf4 36. Qg5 Be5 37. Be2 Rd5 38. Bf3 Bd4 39. Bg4 Bb6 40. Nd4 Bb3 41. Rc5 Qf4 42. Bf5 Re5 43. Be4 Rf5 44. Bd5 Qe5 45. Bc4 Rf4 46. Bb5 Bc4 47. Ba4 Rc8 48. Qg4 Rb8 49. Ndb3 Qd4 50. Re5 Rc8 51. Re4 Qe5 52. Rb1 Qg5 53. Rc1 Qh6 54. Rb1 Qh7 55. Rc1 Rf5 56. Qg5 Rb8 57. Re5 Bb5 58. Bc5 Rf4 59. Rb1 Rg4 60. Rc1 Rg3 61. Rb1 Rh3 62. Rc1 Rh1 63. Rb1 Rd1 64. Rc1 Rd2 65. Re4 Rc8 66. Rg4 Rb8 67. Rg3 Rc8 68. Rh3 Rb8 69. Rhh1 Rc8 70. Rhe1 Rb8 71. Bb4 Rc8 72. Nd4 Rb8 73. Nab3 Rc8 74. Nc5 Rb8 75. Ne4 Rc8 76. Bc5 Rb8 77. Nb3 Rc8 78. Ng3 Rb8 79. Nf1 Rc8 80. Qf4 Rb8 81. Qh2 Rc8 82. Qg1 Rb8 83. Nd4 Rc8 84. Nf3 Rb8 85. N3h2 Rc8 86. Bb4 Nc5 87. Rb1 Ne4 88. Rbc1 Ng5 89. Ba5 Rb8 90. Bb3 Bc5 91. Rb1 Bc4 92. Rbc1 Bd5 93. Bc4 Rc8 94. c3 Rh8 95. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_36"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Qc4 Rg8 26. Qd4 Rf8 27. Qe4 Rg8 28. d3 Rf8 29. Bd2 Rg8 30. Bc3 Rf8 31. Bb4 Rg8 32. Ba3 d6 33. Qc4 Qb5 34. Bc5 Qb4 35. Bd4 Bd7 36. Re4 Bc6 37. Be5 Bb5 38. Bg3 Ne5 39. Bg6 Rf4 40. Qc5 Bc4 41. Rd4 Bd5 42. Rc4 Be4 43. Qd4 Bf5 44. Rc5 Bg4 45. Bf5 Bh5 46. Rg1 Qb5 47. Rf1 Neg6 48. Qe5 Rd4 49. Rg1 Rd5 50. Rc4 Rf8 51. Rb4 Rg8 52. Rb3 Rf8 53. Ra3 Rg8 54. Raa1 Rf8 55. Rae1 Rg8 56. Re2 Rf8 57. Qd4 Rg8 58. Qb4 Rf8 59. Qa3 Rg8 60. Qa1 Bf4 61. Rf1 Be5 62. Rg1 Bd4 63. Rf1 Bc5 64. Rg1 Bb4 65. Rf1 Bc3 66. Rg1 Qb4 67. Rf1 Rd4 68. Be4 Rf8 69. Bd5 Rg8 70. Bc4 Rf8 71. Bb5 Rg8 72. Bd7 Rf8 73. Ng5 Rg8 74. Ne4 Rf8 75. Nc5 Rg8 76. Na6 Rf8 77. Nb8 Rg8 78. Nc6 Rf8 79. Nd8 Nf4 80. Rg1 Nd5 81. Rf1 Nb6 82. Rg1 Nc8 83. Rf1 Rd5 84. Rg1 Rb5 85. Rf1 Rb6 86. Rg1 Ra6 87. Rf1 Ra8 88. Rg1 Rb8 89. Rf1 Ng6 90. Rg1 Nf4 91. Rf1 Nd5 92. Rg1 Ndb6 93. Rf1 Na8 94. Rg1 Bg6 95. Rf1 Bf5 96. Rg1 Be4 97. Rf1 Bd5 98. Rg1 Bc4 99. Rf1 Bb5 100. Rg1 Ba6 101. Rf1 Qb5 102. Rg1 f6 103. Rf1 Qc6 104. Be5 Rg8 105. Bd4 Rf8 106. Bc5 Rg8 107. Bb6 Rf8 108. Rb1 Rg8 109. Nhf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_37"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. e3 Rc8 31. Be2 Rb8 32. Bf3 Rc8 33. Bg4 Rb8 34. Bh3 g6 35. Qf4 Qg5 36. Bf5 Qg4 37. Be4 Bg7 38. Rd4 Bh6 39. Bd5 Bg5 40. Bb3 Nd5 41. Bb6 Rc4 42. Qf5 Bf4 43. Re4 Be5 44. Rf4 Bd4 45. Qe4 Bc5 46. Rf5 Bb4 47. Bc5 Ba5 48. Rb1 Qg5 49. Rc1 Ndb6 50. Qd5 Re4 51. Rb1 Rg4 52. Rc1 Rg3 53. Rb1 Rh3 54. Rc1 Rh1 55. Rb1 Re1 56. Rc1 Re2 57. Bb4 Nc4 58. Rb1 Bb6 59. Rc1 Bd4 60. Rb1 Be5 61. Rc1 Bf4 62. Rb1 Ncb6 63. Bc5 Bh2 64. Rc1 Bg1 65. Rf4 Rc8 66. Rg4 Rb8 67. Rg3 Rc8 68. Rh3 Rb8 69. Rh2 Qg4 70. Qd4 Rc8 71. Bb4 Nd5 72. Rb1 Nab6 73. Rc1 Nc4 74. Rb1 Ne5 75. Rc1 Bc4 76. Rb1 Nb6 77. Rc1 Ned7 78. Rb1 Nc5 79. Rc1 Ne6 80. Rb1 Nd8 81. Nb5 Rb8 82. Qe5 Rc8 83. Nd4 Rb8 84. Nf5 Rc8 85. Qd4 Rb8 86. Ng7 Rc8 87. Ne8 Rb8 88. Bc5 Rc8 89. Qd5 Rb8 90. Bd4 Rc8 91. Be5 Rb8 92. Bf4 Rc8 93. Bg5 Rb8 94. Qd4 Rc8 95. Bh6 Rb8 96. Bf8 Bb5 97. Bd5 Rc8 98. Be4 Rb8 99. Bf5 Bc4 100. Bd7 Nd5 101. Rc1 Nf6 102. Rb1 c6 103. Rc1 Nh7 104. Rb1 Ng5 105. Rc1 Nge6 106. Rb1 Ng7 107. Qe5 Rc8 108. Qg5 Rb8 109. Qh6 Rc8 110. Qh7 Bd5 111. Rc1 Be4 112. Rb1 Bf5 113. Rc1 Be6 114. Rb1 Qg5 115. Rc1 Qd5 116. Rb1 Qc5 117. Rc1 Qa3 118. Rf1 Rb8 119. Nac7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_38"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 b6 27. Rg1 Bb7 28. Rf1 Ba6 29. b3 Qc5 30. Qb4 Bc4 31. Qb5 Bd5 32. Bb2 Re5 33. Ba3 Be4 34. Bb4 Bg6 35. Ne4 Bg3 36. Rf5 Qc4 37. Bc5 Rd5 38. Bd4 Rc5 39. Be5 Qd5 40. Bf4 Rc4 41. Bg5 Bf4 42. Bh4 Rg8 43. Qb4 Rf8 44. Neg3 Qe4 45. Rd5 Rg8 46. Rd6 Rc5 47. Rg1 Rc6 48. Qb5 Qe5 49. Rf1 Bg5 50. Bf5 Qd4 51. Rg1 Qc4 52. Rf1 Qe2 53. Rg1 Qe1 54. Bg4 Be4 55. Rf1 Bd5 56. Rg1 Bc4 57. Bf5 Be2 58. Rf1 Bd1 59. Rg1 Bf4 60. Rf1 Be5 61. Rg1 Bd4 62. Rf1 Bc5 63. Rg1 Bb4 64. Rf1 Ba3 65. Rg1 Bc1 66. Rf1 Ng4 67. Rg1 Ne5 68. Rf1 Nc4 69. Rg1 Na3 70. Rf1 Nb1 71. Qb4 Rf8 72. Qa3 Rg8 73. Qa2 Rf8 74. Be4 Rg8 75. Bd5 Rf8 76. Bc4 Rg8 77. Bd3 Rf8 78. Ne4 Rg8 79. Bg3 Rf8 80. Bf4 Rg8 81. Neg3 Rf8 82. Be5 Rg8 83. Bd4 Rf8 84. Bc5 Rg8 85. Bb4 Rf8 86. Bc3 Rg8 87. Nf5 Rf8 88. Nhg3 Rg8 89. Nh6 Rf8 90. Ngf5 Rg8 91. Nh4 Rf8 92. f3 Rd8 93. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_39"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 e6 29. Rb1 Be7 30. Rc1 Bf6 31. Rb1 Bg5 32. Rc1 Bh6 33. g3 Qf5 34. Qg4 Bf4 35. Qg5 Be5 36. Bg2 Rd5 37. Bh3 Bd4 38. Bg4 Bb6 39. Nd4 Bb3 40. Rc5 Qf4 41. Bf5 Re5 42. Be4 Rf5 43. Bd5 Qe5 44. Bc4 Rf4 45. Bb5 Bc4 46. Ba4 Rb8 47. Qg4 Rc8 48. Ndb3 Qd4 49. Re5 Rb8 50. Re4 Rf5 51. Rb1 Rg5 52. Rc1 Rg6 53. Rb1 Rh6 54. Rc1 Rhh8 55. Rb1 Rhe8 56. Rc1 Re7 57. Re5 Rc8 58. Rg5 Rb8 59. Rg6 Rc8 60. Rh6 Rb8 61. Rh8 Rc8 62. Rf8 Qe5 63. Rb1 Qf5 64. Rc1 Qh7 65. Rb1 Qg8 66. Qg5 Bb5 67. Bc5 Rb8 68. Bb4 Bd4 69. Rc1 Be5 70. Rb1 Bf4 71. Bc5 Bd2 72. Rc1 Be1 73. Rb1 Bc4 74. Rc1 Bd5 75. Rb1 Be4 76. Rc1 Bf5 77. Rb1 Bg4 78. Rc1 Bh3 79. Rb1 Bf1 80. Rc1 Nb4 81. Rb1 Nd5 82. Rc1 Nf4 83. Rb1 Nh3 84. Rc1 Ng1 85. Nd4 Rc8 86. Bb3 Rb8 87. Bc4 Rc8 88. Ndb3 Rb8 89. Bd5 Rc8 90. Be4 Rb8 91. Bh1 Rc8 92. Bd4 Rb8 93. Be5 Rc8 94. Bf4 Rb8 95. Bd2 Rc8 96. Qg4 Rb8 97. Qd4 Rc8 98. Qf4 Rb8 99. Nc5 Rc8 100. Ne4 Rb8 101. Nc4 Rc8 102. c3 Rd8 103. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_40"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. b3 Rg8 26. Bb2 Rf8 27. Ba3 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. f3 Rg8 31. Qc4 Qb5 32. Bc5 Qb4 33. Bd4 Bb5 34. Re4 Rf8 35. Be5 Rg8 36. Bg3 Ne5 37. Bg6 Rf4 38. Qc5 Bc4 39. Rd4 Bd5 40. Rc4 Be4 41. Qd4 Bf5 42. Rc5 Bg4 43. Bf5 Bh5 44. Rg1 Qb5 45. Rf1 Neg6 46. Qe5 Rd4 47. Rg1 Rd5 48. Rf1 Nf4 49. Rg1 Rd4 50. Rf1 Nd5 51. Rg1 Nb4 52. Rf1 Rd5 53. Rg1 Nd3 54. Rf1 Ne1 55. Be4 Rd4 56. Bd5 Rf8 57. Bc4 Rd5 58. Be2 Rg8 59. Bd1 Rf8 60. Rc4 Rg8 61. Qe4 Rf8 62. Be5 Rg8 63. Bd4 Rf8 64. Bc5 Rg8 65. Bb4 Rf8 66. Qe5 Rg8 67. Rc5 Rf8 68. Ba3 Rg8 69. Bc1 Rf8 70. Qd4 Rg8 71. Qc4 Rf8 72. Qe2 Rg8 73. Qf2 Rf8 74. Rc4 Qb4 75. Rg1 Rd4 76. Rf1 Bf4 77. Rg1 Be5 78. Rf1 Rd5 79. Rg1 Bd4 80. Rf1 Bc5 81. Rg1 Rd4 82. Rf1 Be7 83. Rg1 Bd8 84. Nf4 Rg8 85. Nd5 Rf8 86. Ne7 Rg8 87. Nc8 Ng6 88. Rf1 Ne5 89. Rg1 Nc6 90. Rf1 Nb8 91. Rg1 Bg6 92. Rf1 Bf5 93. Rg1 Be4 94. Rf1 Bd5 95. Rg1 Bb7 96. Rf1 Rd5 97. Rg1 Rg5 98. Rc5 Rf8 99. Rf5 Qb5 100. Rf1 Qe5 101. Rg1 Qc5 102. Rf1 f6 103. Rg1 Rg4 104. Rf1 Re4 105. Rg1 Rd4 106. Rf1 Rg8 107. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_41"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 e6 33. Rb1 Be7 34. Rc1 Bf6 35. Rb1 Bg5 36. Rc1 Bh6 37. f3 Rc8 38. e3 f6 39. Qf4 Qg5 40. Bf5 Qg4 41. Be4 Bg5 42. Rd4 Rb8 43. Bd5 Rc8 44. Bb3 Nd5 45. Bb6 Rc4 46. Qf5 Bf4 47. Re4 Be5 48. Rf4 Bd4 49. Qe4 Bc5 50. Rf5 Bb4 51. Bc5 Ba5 52. Rb1 Qg5 53. Rc1 Ndb6 54. Qd5 Re4 55. Rb1 Re5 56. Rc1 Bc4 57. Rf4 Rb8 58. Qd4 Bd5 59. Rb1 Be4 60. Rc1 Bf5 61. Rb1 Bg4 62. Qd5 Rc8 63. Rf5 Bh3 64. Rc1 Bf1 65. Rb1 Be2 66. Rc1 Bd1 67. Rb1 Bb4 68. Rc1 Bd2 69. Bd4 Rb8 70. Bc3 Rc8 71. Rf4 Qg4 72. Qd4 Re4 73. Rb1 Re5 74. Bd5 Rb8 75. Be4 Rc8 76. Bf5 Re4 77. Bg6 Rb8 78. Be8 Rc8 79. Bd7 Rb8 80. Rf5 Rc8 81. Rg5 Rb8 82. Rg6 Rc8 83. Rh6 Rb8 84. Rh8 Rc8 85. Re8 Rb8 86. Re7 Re5 87. Rc1 Rg5 88. Rb1 Rg6 89. Rc1 Rh6 90. Rb1 Rhh8 91. Rc1 Rhe8 92. Nc4 Rbc8 93. Ne5 Rb8 94. Ng6 Rbc8 95. Nf8 Qg5 96. Rb1 Qd5 97. Qg4 Qg5 98. Rc1 Nd5 99. Rb1 Nf4 100. Rc1 Nc5 101. Rb1 Ne4 102. Rc1 c6 103. Rb1 Rb8 104. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_42"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Rg8 27. Rg1 d6 28. Rf1 Bd7 29. Rg1 Bc6 30. Rf1 Bb5 31. Rg1 Ba6 32. b3 Rf8 33. Bb2 Rg8 34. Ba3 Rf8 35. b4 Rg8 36. b5 Rf8 37. b6 Rg8 38. c4 Rf8 39. c5 Rg8 40. c6 Rf8 41. d3 Qc5 42. Qb4 Bc4 43. Qb5 Bd5 44. Bb4 Re5 45. Rf1 Be4 46. Rg1 Bg6 47. Ne4 Bg3 48. Rf5 Qc4 49. Bc5 Rd5 50. Bd4 Rc5 51. Be5 Qd5 52. Bf4 Rc4 53. Bg5 Bf4 54. Bh4 Rg8 55. Qb4 Rf8 56. Neg3 Qe4 57. Rd5 Rg8 58. Rd4 Rc5 59. Qb5 Qe5 60. Rd5 Bg5 61. Bf5 Bf4 62. Rf1 Rc4 63. Rg1 Qe4 64. Rf1 Be5 65. Rg1 Bd4 66. Rf1 Bc5 67. Rg1 Bb4 68. Rf1 Qe5 69. Rg1 Rc5 70. Rf1 Be1 71. Be4 Rf8 72. Rd4 Rg8 73. Bd5 Rf8 74. Bc4 Rg8 75. Rd5 Rf8 76. Bb3 Rg8 77. Bd1 Nf5 78. Rg1 Nd4 79. Rf1 Ne2 80. Rg1 Rc4 81. Rf1 Rb4 82. Rg1 Rb2 83. Rf1 Ra2 84. Ne4 Rf8 85. Bg3 Rg8 86. Bf4 Rf8 87. Neg3 Qe4 88. Be5 Rg8 89. Bd4 Qe5 90. Bb2 Rf8 91. Bc1 Rg8 92. Rd4 Be4 93. Rg1 Bd5 94. Rf1 Bc4 95. Rd5 Bb3 96. Rg1 Bc2 97. Rf1 Bb1 98. Rd4 Rf8 99. Rg4 Rg8 100. Qb4 Rf8 101. Qe4 Rg8 102. Qg6 Rf8 103. Nf5 Rg8 104. Nhg3 Rf8 105. Ne4 Rg8 106. Nfg3 Rf8 107. Nh5 Rg8 108. Nf4 Rf8 109. Nd5 Rg8 110. Nb4 Rf8 111. Ng3 Rg8 112. Re4 Rf8 113. f3 Ra8 114. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_43"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 e6 29. Rb1 Be7 30. Rc1 Bf6 31. Rb1 Bg5 32. Rc1 Bh6 33. g3 Rb8 34. Bg2 Rc8 35. Bh3 f5 36. Rb1 f4 37. Rc1 f3 38. g4 Rb8 39. g5 Rc8 40. g6 Rb8 41. e3 Qf5 42. Qg4 Bf4 43. Qg5 Be5 44. Bg4 Rd5 45. Rb1 Bd4 46. Rc1 Bb6 47. Nd4 Bb3 48. Rc5 Qf4 49. Bf5 Re5 50. Be4 Rf5 51. Bd5 Qe5 52. Bc4 Rf4 53. Bb5 Bc4 54. Ba4 Rc8 55. Qg4 Rb8 56. Ndb3 Qd4 57. Re5 Rc8 58. Re4 Bb5 59. Rb1 Be8 60. Rc1 Bf7 61. Rb1 Bg8 62. Rc1 Bh7 63. Rb1 Nc5 64. Re5 Ne4 65. Rc1 Ng5 66. Re4 Nf7 67. Rb1 Nh6 68. Rc1 Rf5 69. Rb1 Qd5 70. Rc1 Bd4 71. Rb1 Be5 72. Rc1 Bf4 73. Rb1 Bg5 74. Rc1 Qd4 75. Rb1 Rf4 76. Rc1 Bf6 77. Rb1 Rf5 78. Qg5 Qd5 79. Re5 Rb8 80. Bc5 Qe4 81. Rc1 Qg4 82. Rb1 Qg2 83. Rc1 Qf1 84. Rb1 Qe2 85. Rc1 Rf4 86. Nd4 Rc8 87. Bb3 Rb8 88. Bc4 Rc8 89. Ndb3 Rb8 90. Bd5 Rc8 91. Be4 Rb8 92. Bf5 Rc8 93. Bg4 Rf5 94. Bh3 Rb8 95. Bf1 Rc8 96. Bd4 Rb8 97. Re4 Rc8 98. Be5 Rb8 99. Bf4 Rc8 100. Re5 Rb8 101. Bg3 Rc8 102. Re4 Rb8 103. Rb4 Rf4 104. Rb1 Rc4 105. Qg4 Rc8 106. Qd4 Rb8 107. Qd5 Rd4 108. Rc1 Rf4 109. Nc5 Rc8 110. Nab3 Rb8 111. Nd4 Rc8 112. Ncb3 Rb8 113. c3 Rc8 114. Na5 Rb8 115. Nc4 Rc8 116. Ne5 Rb8 117. Nb3 Rc8 118. Nc5 Rb8 119. Na6 Rc8 120. Qc5 Rb8 121. Qb6 Rc8 122. Rb3 Rg8 123. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_44"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. d3 Rf8 27. Bd2 Rg8 28. Bc3 Rf8 29. Bb4 Rg8 30. Ba3 b6 31. Rf1 Bb7 32. Rg1 Ba6 33. c4 Rf8 34. c5 Rg8 35. c6 Rf8 36. f3 b5 37. Rf1 b4 38. Rg1 b3 39. Qc4 Qb5 40. Bc5 Qb4 41. Bd4 Bb5 42. Re4 Rg8 43. Be5 Rf8 44. Bg3 Ne5 45. Bg6 Rf4 46. Qc5 Bc4 47. Rd4 Bd5 48. Rc4 Be4 49. Qd4 Bf5 50. Rc5 Bg4 51. Bf5 Bh5 52. Rf1 Qb5 53. Rg1 Neg6 54. Qe5 Rd4 55. Rf1 Rd5 56. Qd4 Ne5 57. Rg1 Nc4 58. Qe5 Nd2 59. Rf1 Nb1 60. Rg1 Qb4 61. Rf1 Qd2 62. Rg1 Qf2 63. Rc4 Rg8 64. Qe4 Rd4 65. Bg4 Bf4 66. Rc5 Rf8 67. Rb5 Rg8 68. Rb8 Rf8 69. Re8 Rd5 70. Rf1 Rb5 71. Rg1 Rb8 72. Rf1 Rd8 73. Rg1 Bg5 74. Rf1 Ng6 75. Rg1 Nf4 76. Rf1 Nd5 77. Rg1 Bf4 78. Rf1 Nb6 79. Rg1 Nc8 80. Qd5 Rg8 81. Qb5 Rf8 82. Qb7 Rg8 83. Qa8 Be5 84. Rf1 Bd4 85. Rg1 Bg6 86. Rf1 Be4 87. Bh4 Rf8 88. Nf4 f6 89. Rc1 Rg8 90. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_45"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Rb1 Qf5 28. Rc1 Qe5 29. Rb1 Qd5 30. g3 Rb8 31. Bg2 Rc8 32. Bh3 g6 33. Rc1 Bg7 34. Rb1 Bh6 35. e3 Rb8 36. c3 f5 37. Rc1 f4 38. Rb1 f3 39. Qf4 Qg5 40. Bf5 Qg4 41. Be4 Bg5 42. Rd4 Rc8 43. Bd5 Rb8 44. Bb3 Nd5 45. Bb6 Rc4 46. Qf5 Bf4 47. Re4 Be5 48. Rf4 Bd4 49. Qe4 Bc5 50. Rf5 Bb4 51. Bc5 Ba5 52. Rc1 Qg5 53. Rb1 Ndb6 54. Qd5 Re4 55. Rc1 Re5 56. Rb1 Qg4 57. Rc1 Qh3 58. Rb1 Qf1 59. Rf4 Rc8 60. Qd4 Rb8 61. Bd5 Rc8 62. Be4 Rb8 63. Bf5 Rc8 64. Bg4 Rb8 65. Qd5 Rc8 66. Rf5 Rb8 67. Bh3 Rc8 68. Bg2 Rb8 69. Bh1 Bc4 70. Rf4 Rc8 71. Qd4 Bd5 72. Rc1 Be4 73. Rb1 Bf5 74. Rc1 Bg4 75. Qd5 Rb8 76. Rf5 Bh3 77. Rb1 Bg2 78. Rf4 Rc8 79. Qd4 Re4 80. Bb4 Rb8 81. Rf5 Rc8 82. Rf7 Rb8 83. Rh7 Rc8 84. Rh6 Rb8 85. Qe5 Rc8 86. Qf5 Rb8 87. Qf8 Rc8 88. Qd8 Rb8 89. Nb5 Rc8 90. Nd4 Rb8 91. Nf5 Rc8 92. Ng7 Rb8 93. Ne8 Nc4 94. Rc1 Nab6 95. Rb1 Nd5 96. Rc1 Ncb6 97. Rb1 Nf6 98. Rc1 Ng8 99. Bc5 Rc8 100. Bd4 Rb8 101. Be5 Rc8 102. Bh8 Nd5 103. Rb1 Bb6 104. Rc1 Bc5 105. Rb1 Nb6 106. Rc1 Bd4 107. Rb1 Be5 108. Rc1 Bg7 109. Rb1 Nc4 110. Rc1 c6 111. Rb1 Ne5 112. Rc1 Nf7 113. Rb1 Ng5 114. Rc1 Ne6 115. Rb1 Nf8 116. Rc1 Re5 117. Rb1 Rf5 118. Rc1 Rf7 119. Re1 Rb8 120. Nac7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_46"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Qc5 27. Rg1 Qd5 28. Rf1 Qe5 29. Rg1 d6 30. Rf1 Bd7 31. Rg1 Bc6 32. Rf1 Bb5 33. Rg1 Ba6 34. b3 Rg8 35. Bb2 Rf8 36. Ba3 c6 37. Rf1 f6 38. b4 Rg8 39. b5 Rf8 40. b6 Rg8 41. c3 Rf8 42. d3 Qc5 43. Qb4 Bc4 44. Qb5 Bd5 45. Bb4 Re5 46. Rg1 Be4 47. Rf1 Bg6 48. Ne4 Bg3 49. Rf5 Qc4 50. Bc5 Rd5 51. Bd4 Rc5 52. Be5 Qd5 53. Bf4 Rc4 54. Bg5 Bf4 55. Bh4 Rg8 56. Qb4 Rf8 57. Neg3 Qe4 58. Rd5 Qd4 59. Ne4 Rg8 60. Nhg3 Rf8 61. Nf5 Rg8 62. Neg3 Qe4 63. Nd4 Rf8 64. Nb5 Rg8 65. Rd4 Rf8 66. Na7 Rg8 67. Nc8 Rc5 68. Qb5 Qe5 69. Rd5 Bg5 70. Bf5 Rf8 71. Be4 Nf5 72. Rg1 Nd4 73. Bf5 Nc2 74. Rf1 Ne1 75. Be4 Rg8 76. Rd4 Rf8 77. Bd5 Rg8 78. Bc4 Rf8 79. Rd5 Rg8 80. Bb3 Rf8 81. Bd1 Bf4 82. Rg1 Rc4 83. Rf1 Qe4 84. Rg1 Be5 85. Rf1 Bd4 86. Rg1 Bc5 87. Rf1 Bb4 88. Rg1 Qe5 89. Rf1 Rc5 90. Rg1 Ba3 91. Rf1 Bc1 92. Rg1 Rc4 93. Ne4 Rg8 94. Bg3 Rf8 95. Bf4 Rg8 96. Ng3 Qe4 97. Be5 Rf8 98. Bd4 Rg8 99. Bc5 Rf8 100. Bb4 Qe5 101. Rf1 Rc5 102. Ba3 Rg8 103. Bb2 Rf8 104. Ba1 Rg8 105. Nf5 Rf8 106. Nd4 Rg8 107. Ne2 Qd4 108. Rg1 Qb4 109. Rf1 Qb2 110. Rg1 Qd2 111. Rf1 Rc4 112. f3 Rb4 113. Rg1 Rb2 114. Rf1 Rc2 115. Rd4 Be4 116. Rg1 Bd5 117. Rf1 Bc4 118. Rd5 Ba2 119. Rd4 Rf8 120. Rb4 Rg8 121. Rb3 Rf8 122. Qb4 Rg8 123. Qe4 Rf8 124. Qg6 Re8 125. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_47"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Rb1 g6 30. Rc1 Bg7 31. Rb1 Bh6 32. g3 Rc8 33. Bg2 Rb8 34. Bh3 f6 35. e3 Qf5 36. Qg4 Bf4 37. Qg5 Be5 38. Bg4 Rd5 39. Rc1 Bd4 40. Rb1 Bb6 41. Nd4 Bb3 42. Rc5 Qf4 43. Bf5 Re5 44. Be4 Rf5 45. Bd5 Qe5 46. Bc4 Rf4 47. Bb5 Bc4 48. Ba4 Rc8 49. Qg4 Rb8 50. Ndb3 Qd4 51. Re5 Rc8 52. Re4 Rb8 53. Bc5 Rf5 54. Rc1 Qd5 55. Bd4 Rc8 56. Be5 Rb8 57. Bf4 Rc8 58. Bg5 Qd4 59. Rb1 Rf4 60. Bh6 Rb8 61. Bf8 Rf5 62. Rc1 Qd5 63. Rb1 Bd4 64. Rc1 Be5 65. Rb1 Bf4 66. Rc1 Bg5 67. Rb1 Qd4 68. Rc1 Rf4 69. Rb1 Bh6 70. Rc1 Bg7 71. Rb1 Bh8 72. Qg5 Rc8 73. Qh6 Rb8 74. Qh7 Rc8 75. Re5 Rb8 76. Re6 Rf5 77. Rc1 Qd5 78. Rb1 Bb5 79. Rc1 Nb4 80. Rb1 Qe4 81. Rc1 Nd5 82. Rb1 Nf4 83. Rc1 Qd5 84. Rb1 Ng2 85. Rc1 Ne1 86. Rb1 Bc4 87. Rc1 Rf4 88. Rb1 Qd4 89. Rc1 Bd5 90. Rb1 Be4 91. Rc1 Bf5 92. Rb1 Bg4 93. Rc1 Qd5 94. Rb1 Rf5 95. Rc1 Be2 96. Rb1 Bf1 97. Rc1 Rf4 98. Nd4 Rc8 99. Bb3 Rb8 100. Bc4 Rc8 101. Ndb3 Qd4 102. Bd5 Rb8 103. Be4 Rc8 104. Bf5 Rb8 105. Bg4 Qd5 106. Rb1 Rf5 107. c3 Rc8 108. Be2 Qe4 109. Rc1 Qg4 110. Rb1 Qh3 111. Rc1 Qh2 112. Rb1 Rf4 113. Rc1 Rf3 114. Nd4 Rb8 115. Nab3 Rc8 116. Nc5 Rb8 117. Na6 Rc8 118. Nb4 Rb8 119. Nd5 Rc8 120. Nf4 Rb8 121. Nb3 Rc8 122. Nc5 Rb8 123. Ne4 Rc8 124. Rb1 Nac2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_48"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Qc4 Rg8 26. Qd4 Rf8 27. Qe4 Rg8 28. b3 Rf8 29. Bb2 Rg8 30. Ba3 d6 31. Rg1 Bd7 32. Rf1 Bc6 33. Rg1 Bb5 34. Rf1 Ba6 35. d3 Rf8 36. f3 Rg8 37. Qc4 Qb5 38. Bc5 Qb4 39. Bd4 Bb5 40. Re4 Rf8 41. Be5 Rg8 42. Bg3 Ne5 43. Bg6 Rf4 44. Qc5 Bc4 45. Rd4 Bd5 46. Rc4 Be4 47. Qd4 Bf5 48. Rc5 Bg4 49. Bf5 Bh5 50. Rg1 Qb5 51. Rf1 Neg6 52. Qe5 Rd4 53. Rg1 Rd5 54. Qd4 Rf8 55. Qb4 Rg8 56. Qd2 Rf8 57. Qf2 Rg8 58. Rc4 Qb4 59. Rf1 Rd4 60. Bg4 Bf4 61. Rc5 Rf8 62. Rb5 Rg8 63. Rb6 Rf8 64. Ra6 Rg8 65. Ra8 Rf8 66. Re8 Rg8 67. Re7 Ne5 68. Rg1 Bg6 69. Rf1 Bf5 70. Rg1 Neg6 71. Rf1 Be4 72. Rg1 Bd5 73. Rf1 Bc4 74. Rg1 Bb5 75. Rf1 Bd7 76. Rg1 Be5 77. Nf4 Rf8 78. Nd5 Bf4 79. Nb6 Rg8 80. Nc8 Be5 81. Rf1 Rd5 82. Rg1 Bd4 83. Rf1 Bc5 84. Rg1 Rd4 85. Rf1 Ba7 86. Rg1 Bb8 87. Rf1 Rd5 88. Rg1 Rb5 89. Rf1 Rb6 90. Rg1 Ra6 91. Rf1 Ra8 92. Be5 Rf8 93. Bd4 Rg8 94. Bc5 Rf8 95. Ba7 Rg8 96. Bf5 Rf8 97. Be4 Rg8 98. Bd5 Rf8 99. Bc4 Rg8 100. Bb5 Rf8 101. Ba6 Qb5 102. Rg1 Qe5 103. Rf1 Qg5 104. Rg1 Ne5 105. Rf1 Nhg6 106. Rg1 Nf4 107. Rf1 Neg6 108. Rg1 f6 109. Rf1 Nh4 110. Rg1 Rg8 111. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_49"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. g3 Rb8 28. Bg2 Rc8 29. Bh3 g6 30. Rb1 Bg7 31. Rc1 Bh6 32. e4 Rb8 33. e5 Rc8 34. e6 Rb8 35. c3 Rc8 36. Qf4 Qg5 37. Bf5 Qg4 38. Be4 Bg5 39. Rd4 Rb8 40. Bd5 Rc8 41. Bb3 Nd5 42. Bb6 Rc4 43. Qf5 Bf4 44. Re4 Be5 45. Rf4 Bd4 46. Qe4 Bc5 47. Rf5 Bb4 48. Bc5 Ba5 49. Rb1 Qg5 50. Rc1 Ndb6 51. Qd5 Re4 52. Rb1 Re5 53. Rc1 Bc4 54. Qd4 Bd5 55. Rb1 Be4 56. Qd5 Bg2 57. Rf4 Rb8 58. Qd4 Rc8 59. Bd5 Rb8 60. Be4 Rc8 61. Bf5 Rb8 62. Bg4 Rc8 63. Qd5 Rb8 64. Rf5 Rc8 65. Be2 Rb8 66. Rf4 Qg4 67. Qd4 Re4 68. Rf5 Rc8 69. Qd5 Rb8 70. Bd4 Rc8 71. Be5 Rb8 72. Bf4 Rc8 73. Bg5 Rb8 74. Qd4 Rc8 75. Rf4 Rb8 76. Bh6 Rc8 77. Bf8 Rb8 78. Nb5 Rc8 79. Qe5 Rb8 80. Nd4 Rc8 81. Nf5 Rb8 82. Qd4 Rc8 83. Nh6 Rb8 84. Ng8 Nc4 85. Rc1 Ne5 86. Rb1 Nd7 87. Rc1 Bb6 88. Rb1 Bc5 89. Qd5 Bd4 90. Rc1 Be5 91. Qd4 Bg7 92. Qe5 Rc8 93. Qg5 Rb8 94. Qh6 Rc8 95. Qh7 Nab6 96. Rb1 Nd5 97. Rc1 N5f6 98. Rb1 Re5 99. Rc1 Rb5 100. Rf5 Rb8 101. Rc5 Qg5 102. Rb1 Qd5 103. Rc4 Rc8 104. Rd4 c6 105. Rf4 Qd4 106. Rc1 Rd5 107. Rb1 Rf5 108. Rc1 Qb4 109. Rh1 Rb8 110. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_50"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qd4 Rg8 27. Qe4 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. b3 Rf8 31. Bb2 Rg8 32. Ba3 Rf8 33. d3 Qc5 34. Qb4 Bc4 35. Qb5 Bd5 36. Bb4 Re5 37. Rg1 Be4 38. Rf1 Bg6 39. Ne4 Bg3 40. Rf5 Qc4 41. Bc5 Rd5 42. Bd4 Rc5 43. Be5 Qd5 44. Bf4 Rc4 45. Bg5 Bf4 46. Bh4 Rg8 47. Qb4 Rf8 48. Neg3 Qe4 49. Rd5 Rg8 50. Rd4 Rf8 51. Bf5 Qe5 52. Be4 Rg8 53. Bd5 Qe4 54. Bb7 Rc5 55. Rg1 Qe5 56. Rf1 Be4 57. Rg1 Bd5 58. Rf1 Bc4 59. Rg1 Bb5 60. Rf1 Qe4 61. Rg1 Rc4 62. Rf1 Ba6 63. Rd5 Rf8 64. Rf5 Rg8 65. Rf6 Rc5 66. Rg1 Rd5 67. Rf1 Rd6 68. Qb5 Qe5 69. Rg1 Bg5 70. Ne4 Rf8 71. Bg3 Rg8 72. Bf4 Rf8 73. Neg3 Qe4 74. Be5 Rg8 75. Bd4 Rf8 76. Bc5 Rg8 77. Bb4 Qe5 78. Bd2 Rf8 79. Bc1 Bf4 80. Rf1 Qe4 81. Rg1 Be5 82. Rf1 Bd4 83. Rg1 Qe5 84. Rf1 Ba1 85. Rg1 Nf5 86. Rf1 Nd4 87. Rg1 Ne2 88. Qb4 Rg8 89. Qe4 Rf8 90. Nf5 Rg8 91. Nh6 Rf8 92. Ng4 Qf5 93. Ne5 Rg8 94. Nc4 Rf8 95. Qf4 Qe4 96. Rf1 Qd4 97. Qg4 Rg8 98. Qg6 Rf8 99. f3 Rb8 100. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_51"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Qf4 Rc8 30. Qe4 Rb8 31. Qd4 g6 32. Rb1 Bg7 33. Rc1 Bh6 34. g3 Rc8 35. Bg2 Rb8 36. Bh3 f5 37. Rb1 f4 38. Rc1 f3 39. e3 Qf5 40. Qg4 Bf4 41. Qg5 Be5 42. Bg4 Rd5 43. Rb1 Bd4 44. Rc1 Bb6 45. Nd4 Bb3 46. Rc5 Qf4 47. Bf5 Re5 48. Be4 Rf5 49. Bd5 Qe5 50. Bc4 Rf4 51. Bb5 Bc4 52. Ba4 Rc8 53. Qg4 Rb8 54. Ndb3 Qd4 55. Re5 Rc8 56. Re4 Rf5 57. Rb1 Qd5 58. Rc1 Bd4 59. Rb1 Be5 60. Rc1 Bf4 61. Rb1 Bg5 62. Rc1 Qd4 63. Rb1 Rf4 64. Rc1 Bh6 65. Bc5 Qd5 66. Bd4 Rb8 67. Be5 Qd4 68. Bh8 Rf5 69. Rb1 Rf7 70. Rc1 Rg7 71. Qg5 Qd5 72. Re5 Bb5 73. Nd4 Rc8 74. Bb3 Rb8 75. Bc4 Rc8 76. Ndb3 Qd4 77. Bd5 Rb8 78. Be4 Rc8 79. Bf5 Rb8 80. Bg4 Qd5 81. Bh3 Rc8 82. Bf1 Nb4 83. Rb1 Qe4 84. Rc1 Nd5 85. Rb1 Nf4 86. Rc1 Qd5 87. Rb1 Nh3 88. Rc1 Ng1 89. Rb1 Bc4 90. Rc1 Qd4 91. Rb1 Bd5 92. Rc1 Be4 93. Rb1 Bf5 94. Rc1 Bg4 95. Rb1 Qd5 96. Rc1 Bh3 97. Rb1 Bg2 98. Rc1 Bh1 99. Re4 Rb8 100. Rb4 Rc8 101. Qg4 Rb8 102. Qd4 Rc8 103. Nc5 Rb8 104. Nab3 Rc8 105. Na6 Rb8 106. Nbc5 Rc8 107. Ne4 Rb8 108. Ng5 Rc8 109. Rb5 Qc4 110. Rd5 Rb8 111. c3 Rc8 112. Rf5 Rb8 113. Nb4 Rc8 114. Nd5 Rb8 115. Qc5 Rc8 116. Qa5 Qb4 117. Rb1 Qb6 118. Rc1 Rf8 119. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_52"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. b3 Rg8 26. Bb2 Rf8 27. Ba3 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. c3 Rg8 31. d3 c6 32. Rg1 d6 33. Qc4 Qb5 34. Bc5 Qb4 35. Bd4 Bb5 36. Re4 Rf8 37. Be5 Rg8 38. Bg3 Ne5 39. Bg6 Rf4 40. Qc5 Bc4 41. Rd4 Bd5 42. Rc4 Be4 43. Qd4 Bf5 44. Rc5 Bg4 45. Bf5 Bh5 46. Rf1 Qb5 47. Rg1 Neg6 48. Qe5 Rd4 49. Rf1 Rd5 50. Rc4 Rf8 51. Qe4 Rg8 52. Be5 Rf8 53. Bd4 Rg8 54. Bc5 Rf8 55. Bb4 Rg8 56. Qe5 Rf8 57. Rc5 Rg8 58. Ba3 Rf8 59. Bb2 Rg8 60. Ba1 Bf4 61. Rc4 Rf8 62. Qe4 Be5 63. Rg1 Bd4 64. Rf1 Bc5 65. Rg1 Bb4 66. Qe5 Rg8 67. Rc5 Ba3 68. Rf1 Bb2 69. Rc4 Qb4 70. Qe4 Rd4 71. Rc5 Rf8 72. Qe5 Rg8 73. Be4 Rf8 74. Bd5 Rg8 75. Bc4 Rf8 76. Bb5 Rg8 77. Qe4 Rf8 78. Rc4 Rg8 79. Ba6 Rf8 80. Bc8 Rg8 81. Ng5 Rf8 82. Qd5 Rg8 83. Ne4 Rf8 84. Nc5 Rg8 85. Qe4 Rf8 86. Na6 Rg8 87. Nb8 Rf8 88. Qd5 Rg8 89. Qb5 Rf8 90. Qa6 Rg8 91. Qa7 Rf8 92. Qe7 Rg8 93. Rc5 Ne5 94. Rg1 Bg6 95. Rf1 Bf5 96. Rg1 Neg6 97. Rf1 Be4 98. Rg1 Bd5 99. Rf1 Bc4 100. Rg1 Bb5 101. Rc4 Ba6 102. Rf1 f6 103. Rg1 Rd5 104. Rf1 Rg5 105. Rc5 Rf8 106. Rf5 Qb5 107. Rg1 Qe5 108. Rf1 Qc5 109. Rg1 Rg4 110. Rf1 Re4 111. Rg1 Rd4 112. Rf1 Ne5 113. Rg1 Nhg6 114. Rf1 Nf4 115. Rg1 Neg6 116. Rf1 Nh4 117. Rg5 Rg8 118. Rg4 Rf8 119. Rd1 Rg8 120. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_53"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 g6 33. Rb1 Bg7 34. Rc1 Bh6 35. c3 f6 36. Rb1 e5 37. Rc1 e4 38. Rb1 e3 39. Qf4 Qg5 40. Bf5 Qg4 41. Be4 Bg5 42. Rd4 Rc8 43. Bd5 Rb8 44. Bb3 Nd5 45. Bb6 Rc4 46. Qf5 Bf4 47. Re4 Be5 48. Rf4 Bd4 49. Qe4 Bc5 50. Rf5 Bb4 51. Bc5 Ba5 52. Rc1 Qg5 53. Rb1 Ndb6 54. Qd5 Re4 55. Rc1 Re5 56. Rb1 Qg4 57. Rc1 Qh3 58. Rb1 Qh2 59. Rf4 Rc8 60. Qd4 Re4 61. Bb4 Bc4 62. Rc1 Re5 63. Rb1 Re7 64. Rc1 Rh7 65. Rb1 Rh6 66. Qe5 Rb8 67. Qf5 Rc8 68. Qd7 Rb8 69. Qd8 Rc8 70. Rf5 Rb8 71. Re5 Rc8 72. Re8 Rb8 73. Rf8 Nd5 74. Rc1 Ne7 75. Rb1 Ng8 76. Rc1 Bb5 77. Rb1 Nb6 78. Rc1 Nd5 79. Rb1 Bc4 80. Rc1 Nde7 81. Rb1 Nf5 82. Rc1 Ng7 83. Rb1 Bb6 84. Rc1 Bd4 85. Rb1 Be5 86. Rc1 Bf4 87. Rb1 Bg5 88. Rc1 Bb5 89. Bd5 Rc8 90. Be4 Rb8 91. Nc4 Rc8 92. Na5 Rb8 93. Nb3 Rc8 94. Nbc5 c6 95. Rd1 Rb8 96. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_54"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Rg8 27. Rg1 d6 28. Rf1 Bd7 29. Rg1 Bc6 30. Rf1 Bb5 31. Rg1 Ba6 32. b3 Rf8 33. Bb2 Rg8 34. Ba3 Rf8 35. b4 Rg8 36. b5 Rf8 37. b6 Qc5 38. Qb4 Bc4 39. Qb5 Bd5 40. Bb4 Re5 41. Rf1 Be4 42. Rg1 Bg6 43. Ne4 Bg3 44. Rf5 Qc4 45. Bc5 Rd5 46. Bd4 Rc5 47. Be5 Qd5 48. Bf4 Rc4 49. Bg5 Bf4 50. Bh4 Rg8 51. Qb4 Rf8 52. Neg3 Qe4 53. Rd5 Rg8 54. Rd4 Qd5 55. Nf5 Rf8 56. Nhg3 Rg8 57. Ne4 Rf8 58. Nc5 Rg8 59. Ng3 Qe4 60. Nd7 Rf8 61. Nf6 Rg8 62. Ne8 Rf8 63. Nf5 Rg8 64. Rd5 Rf8 65. Nd4 Rg8 66. Nb5 Rf8 67. Rd4 Rg8 68. Na7 Rf8 69. Nc6 Rg8 70. Nd8 Qd5 71. Rf1 Qb5 72. Rg1 Qd7 73. Rf1 Qc8 74. Qb5 Rf8 75. Qa6 Rg8 76. Qa7 Rf8 77. Qb8 Rc5 78. Rd5 Bg5 79. Bf5 Rg8 80. Rd4 Rf8 81. Bg4 Be4 82. Rg1 Bd5 83. Rf1 Bc4 84. Bf5 Rg8 85. Rd5 Be2 86. Rd4 Rf8 87. Rb4 Rg8 88. Rbb1 Rf8 89. Rbe1 Rc4 90. Bg3 Rg8 91. Bf4 Rf8 92. Be5 Rg8 93. Bd4 Rf8 94. Bc5 Rg8 95. Bb4 Rc5 96. Ba3 Rf8 97. Bc1 Rg8 98. Be4 Nf5 99. Rg1 Nd4 100. Bf5 Nb3 101. Rgf1 Na1 102. Be4 Rf8 103. Bd5 Rg8 104. Bc4 Rf8 105. Ba2 Rc4 106. Rg1 Rb4 107. Rgf1 Rb3 108. Rg1 Ra3 109. f3 Bf4 110. Rgf1 Be5 111. Rg1 Bd4 112. Rgf1 Bb2 113. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_55"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 e6 29. Rb1 Be7 30. Rc1 Bf6 31. Rb1 Bg5 32. Rc1 Bh6 33. g3 Rb8 34. Bg2 Rc8 35. Bh3 c6 36. Rb1 Qf5 37. Qg4 Bf4 38. Qg5 Be5 39. Bg4 Rd5 40. Rc1 Bd4 41. Rb1 Bb6 42. Nd4 Bb3 43. Rc5 Qf4 44. Bf5 Re5 45. Be4 Rf5 46. Bd5 Qe5 47. Bc4 Rf4 48. Bb5 Bc4 49. Ba4 Rb8 50. Qg4 Rc8 51. Ndb3 Qd4 52. Re5 Rb8 53. Re4 Rf5 54. Rc1 Qd5 55. Rb1 Bd4 56. Rc1 Be5 57. Rb1 Bf4 58. Rc1 Bg5 59. Rb1 Qd4 60. Rc1 Rf4 61. Rb1 Bd8 62. Rc1 Bc7 63. Rb1 Rf5 64. Rc1 Rg5 65. Rb1 Rg6 66. Rc1 Rh6 67. Rb1 Rhh8 68. Rc1 Rhe8 69. Rb1 Re7 70. Re5 Rc8 71. Rg5 Rb8 72. Rg6 Rc8 73. Rh6 Rb8 74. Rh8 Rc8 75. Re8 Bd5 76. Rc1 Be4 77. Rb1 Bf5 78. Rc1 Bh7 79. Rb1 Bg8 80. Qg5 Qd5 81. Bc5 Nb4 82. Rc1 Qe4 83. Rb1 Nd5 84. Bd4 Nb6 85. Rc1 Nbc4 86. Bc5 Qd5 87. Rb1 Ne3 88. Rc1 Nd1 89. Nd4 Rb8 90. Bb3 Rc8 91. Bc4 Rb8 92. Ndb3 Qd4 93. Bd5 Rc8 94. Be4 Rb8 95. Bf5 Rc8 96. Bg4 Qd5 97. Bh3 Rb8 98. Bf1 Qe4 99. Rb1 Qg2 100. Rc1 Qg1 101. Bb4 Rc8 102. Nc5 Rb8 103. Nab3 Rc8 104. Nd4 Rb8 105. Ncb3 Rc8 106. Bc5 Rb8 107. Nf3 Rc8 108. c3 Rb8 109. Nh2 Rc8 110. Ng4 Rb8 111. Ne3 Rc8 112. Ng2 Rb8 113. Nd4 Rc8 114. Nf3 Rb8 115. Nh2 Rc8 116. Bd4 Rb8 117. Be5 Rc8 118. Bf4 Rb8 119. Be3 Rc8 120. Qg4 Rb8 121. Qd4 Rc8 122. Qc5 Rb8 123. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_56"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. d3 Rf8 27. Bd2 Rg8 28. Bc3 Rf8 29. Bb4 Rg8 30. Ba3 b6 31. Rf1 Bb7 32. Rg1 Ba6 33. Rf1 c6 34. Qc4 Qb5 35. Bc5 Qb4 36. Bd4 Bb5 37. Re4 Rf8 38. Be5 Rg8 39. Bg3 Ne5 40. Bg6 Rf4 41. Qc5 Bc4 42. Rd4 Bd5 43. Rc4 Be4 44. Qd4 Bf5 45. Rc5 Bg4 46. Bf5 Bh5 47. Rg1 Qb5 48. Rf1 Neg6 49. Qe5 Rd4 50. Rg1 Rb4 51. Rf1 Rb3 52. Rg1 Ra3 53. Rf1 Ra1 54. Rg1 Re1 55. Rf1 Re2 56. Rc4 Rf8 57. Rb4 Rg8 58. Rb3 Rf8 59. Ra3 Rg8 60. Ra2 Qb4 61. Qe4 Rf8 62. Bg4 Bf4 63. Rg1 Be5 64. Nf4 Rg8 65. Nd5 Bf4 66. Nc7 Rf8 67. Ne8 Rg8 68. Bf5 Rf8 69. Qe5 Rg8 70. Be4 Rf8 71. Bd5 Rg8 72. Bc4 Rf8 73. Bb5 Rg8 74. Qe4 Rf8 75. Ba6 Rg8 76. Bc8 Qb5 77. Rf1 Qa6 78. Rg1 Qa8 79. Rf1 Bg5 80. Be5 Rf8 81. Bd4 Rg8 82. Bc5 Bf4 83. Be7 Be5 84. Rg1 Bc7 85. Rf1 Ne5 86. Rg1 Bg6 87. Rf1 Bf5 88. Rg1 Neg6 89. Qe5 Be4 90. Rf1 Bd5 91. Rg1 Bc4 92. Rf1 Bb5 93. Qe4 Ba6 94. Rg1 Bb7 95. Qd5 Rf8 96. Qb5 Rg8 97. Qa6 Rf8 98. Qa7 Ne5 99. Rf1 Nc4 100. Rg1 Ng6 101. Rf1 Nf4 102. Rg1 Nh3 103. Rf1 f6 104. Rfa1 Rg8 105. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_57"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 g6 33. Rb1 Bg7 34. Rc1 Bh6 35. e4 Rc8 36. e5 Rb8 37. e6 f6 38. Qf4 Qg5 39. Bf5 Qg4 40. Be4 Bg5 41. Rd4 Rc8 42. Bd5 Rb8 43. Bb3 Nd5 44. Bb6 Rc4 45. Qf5 Bf4 46. Re4 Be5 47. Rf4 Bd4 48. Qe4 Bc5 49. Rf5 Bb4 50. Bc5 Ba5 51. Rb1 Qg5 52. Rc1 Ndb6 53. Qd5 Re4 54. Rb1 Re5 55. Rc1 Bc4 56. Qd4 Bd5 57. Rb1 Be4 58. Qd5 Bg2 59. Rc1 Re4 60. Rb1 Re2 61. Rc1 Rd2 62. Rf4 Rc8 63. Rc4 Rb8 64. Rc3 Rc8 65. Qd4 Rb8 66. Bd5 Rc8 67. Be4 Rb8 68. Bf5 Rc8 69. Bg4 Rb8 70. Qd5 Rc8 71. Bf3 Qg4 72. Qd4 Rb8 73. Bb4 Rc8 74. Nb5 Rb8 75. Qe5 Rc8 76. Nd4 Rb8 77. Nf5 Rc8 78. Qd4 Rb8 79. Ng7 Rc8 80. Ne8 Rb8 81. Bc5 Rc8 82. Qd5 Rb8 83. Bd4 Rc8 84. Be5 Rb8 85. Bf4 Rc8 86. Bg5 Rb8 87. Qd4 Rc8 88. Bh6 Rb8 89. Bf8 Rc8 90. Qe5 Rb8 91. Qg5 Rc8 92. Qh6 Rb8 93. Qh7 Rc8 94. Qg8 Nd5 95. Rb1 Bb6 96. Rc1 Bc5 97. Rb1 Ndb6 98. Rc1 Bd4 99. Rb1 Be5 100. Rc1 Bf4 101. Rb1 Bg5 102. Rc1 Bh6 103. Rb1 Bg7 104. Rc1 Qg5 105. Rb1 Qd5 106. Rc1 Nc4 107. Rb1 Nab6 108. Rc1 Qb5 109. Rb1 c6 110. Rc1 Nd5 111. Rb1 Ncb6 112. Rc1 Na4 113. Rb1 Nc5 114. Rc1 Ne4 115. Rb1 Ng5 116. Rc1 Nb6 117. Rb1 Nc4 118. Rc1 Qb4 119. Rg1 Rb8 120. Nac7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_58"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qd4 Rg8 27. Qe4 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. b3 Rf8 31. Bb2 Rg8 32. Ba3 Rf8 33. c3 Rg8 34. d3 Qc5 35. Qb4 Bc4 36. Qb5 Bd5 37. Bb4 Re5 38. Rg1 Be4 39. Rf1 Bg6 40. Ne4 Bg3 41. Rf5 Qc4 42. Bc5 Rd5 43. Bd4 Rc5 44. Be5 Qd5 45. Bf4 Rc4 46. Bg5 Bf4 47. Bh4 Rf8 48. Qb4 Rg8 49. Neg3 Qe4 50. Rd5 Rf8 51. Rd4 Qd5 52. Ne4 Rg8 53. Nc5 Qe4 54. Na6 Rf8 55. Nb8 Rg8 56. Bf5 Rc5 57. Rg1 Qe5 58. Be4 Rf8 59. Bd5 Rg8 60. Bc4 Rf8 61. Bb5 Qe4 62. Rf1 Rc4 63. Ba6 Rc5 64. Rg1 Qe5 65. Rf1 Be4 66. Rg1 Bd5 67. Rf1 Bc4 68. Rg1 Bb5 69. Rf1 Qe4 70. Rg1 Rc4 71. Rf1 Bc6 72. Rg1 Rc5 73. Qb5 Qe5 74. Rd5 Rc4 75. Rf1 Qe4 76. Rg1 Be5 77. Rf1 Bd4 78. Rg1 Bc5 79. Rf1 Bb4 80. Rg1 Qe5 81. Rf1 Rc5 82. Rg1 Ba3 83. Rf1 Bc1 84. Rg1 Bd2 85. Rf1 Be1 86. Rg1 Nf5 87. Rf1 Nd4 88. Rg1 Ne2 89. Rf1 Nc1 90. Ng3 Rg8 91. Ne4 Rf8 92. Nd2 Rg8 93. Nb1 Qd4 94. Rg1 Qb4 95. Rf1 Qa3 96. Rg1 Qa2 97. Rf1 Qe2 98. Rg1 Rc4 99. Bg3 Rf8 100. Bf4 Rg8 101. Be5 Rf8 102. Bd4 Rg8 103. Bc5 Rf8 104. f3 Rg8 105. Bb4 Rc5 106. Ba3 Rf8 107. Bb2 Rg8 108. Rd4 Rf8 109. Rg4 Rc4 110. Rf1 Rf4 111. Qb4 Rg8 112. Qe4 Rf8 113. Rg5 Rg8 114. Re5 Rf8 115. Qf5 Rh4 116. Rg1 Rh6 117. Rf1 Rc8 118. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_clk_59"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Qf4 Rc8 30. Qe4 Rb8 31. Qd4 g6 32. Rb1 Bg7 33. Rc1 Bh6 34. g3 Rc8 35. Bg2 Rb8 36. Bh3 f5 37. Rb1 f4 38. Rc1 f3 39. Rb1 e6 40. e3 Qf5 41. Qg4 Bf4 42. Qg5 Be5 43. Bg4 Rd5 44. Rc1 Bd4 45. Rb1 Bb6 46. Nd4 Bb3 47. Rc5 Qf4 48. Bf5 Re5 49. Be4 Rf5 50. Bd5 Qe5 51. Bc4 Rf4 52. Bb5 Bc4 53. Ba4 Rc8 54. Qg4 Rb8 55. Ndb3 Qd4 56. Re5 Rc8 57. Re4 Rf5 58. Rc1 Rf7 59. Rb1 Rh7 60. Rc1 Rh6 61. Re5 Rb8 62. Rf5 Rc8 63. Rf7 Rb8 64. Re7 Rc8 65. Bc5 Qd5 66. Bd4 Rb8 67. Be5 Qd4 68. Bg7 Qd5 69. Rb1 Bd4 70. Rc1 Be5 71. Rb1 Bf4 72. Rc1 Bg5 73. Rb1 Qd4 74. Rc1 Bf6 75. Qg5 Qd5 76. Rb1 Bb5 77. Rc1 Nb4 78. Rb1 Qe4 79. Rc1 Nd5 80. Rb1 Nf4 81. Rc1 Qd5 82. Rb1 Nh3 83. Rc1 Ng1 84. Rb1 Bc4 85. Rc1 Qd4 86. Rb1 Bd5 87. Rc1 Be4 88. Rb1 Bf5 89. Rc1 Bg4 90. Rb1 Qd5 91. Rc1 Bh3 92. Rb1 Bg2 93. Rc1 Bh1 94. Nd4 Rc8 95. Bb3 Rb8 96. Bc4 Rc8 97. Ndb3 Qd4 98. Bd5 Rb8 99. Be4 Rc8 100. Bf5 Rb8 101. Bg4 Qd5 102. Bh3 Rc8 103. Qg4 Rb8 104. Qd4 Qc5 105. Qd5 Rc8 106. Qg5 Qb5 107. Nc5 Rb8 108. Nab3 Rc8 109. Nd4 Rb8 110. Nf5 Rc8 111. Na6 Rb8 112. c3 Rc8 113. Nb4 Rb8 114. Nd5 Rc8 115. Nf4 Re8 116. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_0"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. d3 Rg8 26. Bd2 Rf8 27. Bc3 Rg8 28. Bb4 Rf8 29. Ba3 b6 30. Rg1 Bb7 31. Rf1 Ba6 32. d4 Rg8 33. d5 Rf8 34. d6 c5 35. Rg1 c4 36. Rf1 c3 37. Qc4 Qb5 38. Bc5 Qb4 39. Bd4 Bb5 40. Re4 Rg8 41. Be5 Rf8 42. Bg3 Ne5 43. Bg6 Rf4 44. Qc5 Bc4 45. Rd4 Bd5 46. Rc4 Be4 47. Qd4 Bf5 48. Rc5 Bg4 49. Bf5 Bh5 50. Rg1 Qb5 51. Rf1 Neg6 52. Qe5 Rd4 53. Rg1 Rd5 54. Qd4 Rg8 55. Qc4 Rf8 56. Qa2 Qb4 57. Rf1 Qd4 58. Rg1 Qd2 59. Rf1 Rd4 60. Bg4 Nf4 61. Rg1 Bg6 62. Rf1 Be4 63. Rg1 Bd5 64. Rf1 Bc4 65. Rg1 Nfg6 66. Rf1 Rd5 67. Bf5 Bb3 68. Rc4 Rd4 69. Bg4 Bf4 70. Rg1 Rd5 71. Rf1 Rc5 72. Rg1 Rc7 73. Rf1 Ra7 74. Rg1 Ra6 75. Rf1 Ne5 76. Rg1 Nc6 77. Rf1 Nb8 78. Bf5 Rg8 79. Be4 Rf8 80. Bd5 Rg8 81. Bb7 Rf8 82. Rc5 Rg8 83. Rf5 Rf8 84. Re5 Rg8 85. Rc5 Bg5 86. Rg1 Ng6 87. Rf1 Bh4 88. Be5 Rf8 89. Nf4 f6 90. Rg1 b5 91. Rf1 b4 92. h3 Rg8 93. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_1"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 e6 33. Rb1 Be7 34. Rc1 Bf6 35. Rb1 Bg5 36. Rc1 Bh6 37. g4 Rc8 38. g5 Rb8 39. g6 Rc8 40. f3 f6 41. Rb1 e5 42. Rc1 e4 43. Rb1 e3 44. Qf4 Qg5 45. Bf5 Qg4 46. Be4 Bg5 47. Rd4 Rb8 48. Bd5 Rc8 49. Bb3 Nd5 50. Bb6 Rc4 51. Qf5 Bf4 52. Re4 Be5 53. Rf4 Bd4 54. Qe4 Bc5 55. Rf5 Bb4 56. Bc5 Ba5 57. Rc1 Qg5 58. Rb1 Ndb6 59. Qd5 Re4 60. Bb4 Nc4 61. Rc1 Bb6 62. Rb1 Bd4 63. Rc1 Be5 64. Rb1 Bf4 65. Rc1 Ncb6 66. Rb1 Re5 67. Bc5 Bg3 68. Rc1 Be1 69. Rb1 Re4 70. Rc1 Rg4 71. Rb1 Rg2 72. Rc1 Rf2 73. Bd4 Rb8 74. Bc3 Rc8 75. Rf4 Qg4 76. Qd4 Nd5 77. Rb1 Nab6 78. Rc1 Nc4 79. Rb1 Ne5 80. Rc1 Bc4 81. Rb1 Nb6 82. Rc1 Nf7 83. Rb1 Nh8 84. Rf5 Rb8 85. Re5 Rc8 86. Re7 Rb8 87. Rf7 Rc8 88. Qe5 Rb8 89. Qe7 Qg5 90. Rc1 Qd5 91. Rb1 Qc5 92. Rc1 Bd5 93. Rb1 Be4 94. Rc1 Bf5 95. Rb1 Bg4 96. Rc1 Qb5 97. Ba4 Rc8 98. Nc4 Rb8 99. Na5 Rc8 100. Nb3 Rb8 101. Nbc5 Rc8 102. Ne4 Qc5 103. Rb1 Qd4 104. Bb3 c6 105. f4 f5 106. Rc1 d5 107. Rb1 Rb8 108. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_2"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qd4 Rg8 27. Qe4 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. d3 Rf8 31. Bd2 Rg8 32. Bc3 Rf8 33. Bb4 Rg8 34. Ba3 b5 35. Rg1 b4 36. Rf1 b3 37. Rg1 c5 38. Rf1 c4 39. Rg1 c3 40. Rf1 f6 41. Rg1 Qc5 42. Qb4 Bc4 43. Qb5 Bd5 44. Bb4 Re5 45. Rf1 Be4 46. Rg1 Bg6 47. Ne4 Bg3 48. Rf5 Qc4 49. Bc5 Rd5 50. Bd4 Rc5 51. Be5 Qd5 52. Bf4 Rc4 53. Bg5 Bf4 54. Bh4 Rf8 55. Qb4 Rg8 56. Neg3 Qe4 57. Rd5 Rf8 58. Rd4 Rc5 59. Rf1 Rb5 60. Rg1 Rb6 61. Rf1 Ra6 62. Rd5 Rg8 63. Rc5 Rf8 64. Rc8 Qd5 65. Ne4 Rg8 66. Nc5 Qe4 67. Nb7 Rf8 68. Qb5 Qe5 69. Rg1 Bg5 70. Bf5 Qd4 71. Rf1 Qb4 72. Rg1 Qa3 73. Rf1 Qa1 74. Rg1 Qd1 75. Rf1 Ng4 76. Rg1 Ne5 77. Rf1 Nc4 78. Rg1 Nd2 79. Qb4 Rg8 80. Qa3 Rf8 81. Bg4 Be4 82. Rf1 Bd5 83. Rg1 Bc4 84. Rf1 Bb5 85. Bg3 Rg8 86. Be5 Rf8 87. Bd4 Rg8 88. Bc5 Rf8 89. Bb4 Rg8 90. Ng3 Rf8 91. Ne4 Rg8 92. Nec5 Rf8 93. Bf5 Rg8 94. Be4 Rf8 95. Bd5 Rg8 96. Bc4 Bf4 97. f3 e5 98. e4 f5 99. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_3"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Rb1 g6 30. Rc1 Bg7 31. Rb1 Bh6 32. e3 Rc8 33. Be2 Rb8 34. Bf3 Rc8 35. Bg4 Rb8 36. Bh3 Rc8 37. f4 Rb8 38. f5 Rc8 39. f6 Rb8 40. e4 Rc8 41. e5 Rb8 42. e6 Qf5 43. Qg4 Bf4 44. Qg5 Be5 45. Bg4 Rd5 46. Rc1 Bd4 47. Rb1 Bb6 48. Nd4 Bb3 49. Rc5 Qf4 50. Bf5 Re5 51. Be4 Rf5 52. Bd5 Qe5 53. Bc4 Rf4 54. Bb5 Bc4 55. Ba4 Rc8 56. Qg4 Rb8 57. Ndb3 Qd4 58. Re5 Rc8 59. Re4 Nc5 60. Rc1 Bd5 61. Bb5 Na4 62. Rb1 Bc5 63. Rc1 Nb6 64. Rb1 Nbc4 65. Rc1 Ne5 66. Ba4 Bb6 67. Rb1 Bc4 68. Rc1 Nd7 69. Bc5 Rf5 70. Rb1 Qd5 71. Bd4 Rb8 72. Be5 Rc8 73. Bf4 Rb8 74. Bg5 Qd4 75. Rc1 Rf4 76. Bh6 Rc8 77. Bg7 Rf5 78. Qg5 Qd5 79. Re5 Bb5 80. Rb1 Qe4 81. Rc1 Qf4 82. Rb1 Qd2 83. Rc1 Bc4 84. Rb1 Rf4 85. Rc1 Bd5 86. Rb1 Be4 87. Rc1 Bf5 88. Rb1 Bg4 89. Rc1 Rf5 90. Rb1 Bh3 91. Nd4 Rb8 92. Ne2 Rc8 93. Qg4 Rb8 94. Qg3 Rc8 95. Re4 Rb8 96. Rb4 Rf4 97. Rc1 Rc4 98. Rb5 Rc8 99. Rd5 Rb8 100. Rf5 Bd4 101. Rb1 Be5 102. Rc1 Bf4 103. Bb3 Rb4 104. Bd5 Rc8 105. Be4 Rb8 106. Nb3 Rc8 107. Nc5 Rb3 108. c3 d5 109. Rb1 d4 110. c4 a5 111. Rc1 Rg8 112. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_4"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. b3 Rf8 27. Bb2 Rg8 28. Ba3 d6 29. Rf1 Bd7 30. Rg1 Bc6 31. Rf1 Bb5 32. Rg1 Ba6 33. b4 Rf8 34. b5 Rg8 35. b6 Rf8 36. c3 Rg8 37. f3 c6 38. Rf1 d5 39. Rg1 d4 40. Rf1 d3 41. Qc4 Qb5 42. Bc5 Qb4 43. Bd4 Bb5 44. Re4 Rf8 45. Be5 Rg8 46. Bg3 Ne5 47. Bg6 Rf4 48. Qc5 Bc4 49. Rd4 Bd5 50. Rc4 Be4 51. Qd4 Bf5 52. Rc5 Bg4 53. Bf5 Bh5 54. Rg1 Qb5 55. Rf1 Neg6 56. Qe5 Rd4 57. Rg1 Rd5 58. Rc4 Rf8 59. Rb4 Rg8 60. Rbb1 Rf8 61. Rbe1 Rg8 62. Re2 Rf8 63. Rf2 Rd4 64. Qd5 Ne5 65. Rgf1 Nhg6 66. Rg1 Nf4 67. Rgf1 Neg6 68. Qe5 Nd5 69. Rg1 Nb4 70. Rgf1 Rd5 71. Rg1 Nc2 72. Rgf1 Na1 73. Rg1 Qb4 74. Rgf1 Qa3 75. Rg1 Rd4 76. Rgf1 Rb4 77. Rg1 Rb2 78. Qe4 Rg8 79. Bg4 Bf4 80. Qe5 Rf8 81. Qb8 Be5 82. Nf4 Rg8 83. Nd5 Bf4 84. Nc7 Rf8 85. Na8 Bg5 86. Be5 Rg8 87. Bd4 Rf8 88. Bc5 Bf4 89. Bd6 Be5 90. Rgf1 Bd4 91. Rg1 Bc5 92. Rgf1 Bb4 93. Rg1 Nf4 94. Rgf1 Nd5 95. Bf5 Bg4 96. Bg6 f6 97. c4 Rg8 98. e4 e5 99. f4 f5 100. h4 Rf8 101. Rd1 Rg8 102. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_5"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. g3 Rb8 28. Bg2 Rc8 29. Bh3 g6 30. Rb1 Bg7 31. Rc1 Bh6 32. e3 Rb8 33. Qf4 Qg5 34. Bf5 Qg4 35. Be4 Bg5 36. Rd4 Rc8 37. Bd5 Rb8 38. Bb3 Nd5 39. Bb6 Rc4 40. Qf5 Bf4 41. Re4 Be5 42. Rf4 Bd4 43. Qe4 Bc5 44. Rf5 Bb4 45. Bc5 Ba5 46. Rb1 Qg5 47. Rc1 Ndb6 48. Qd5 Re4 49. Rb1 Re5 50. Qe4 Nd5 51. Rc1 Nab6 52. Rb1 Nc4 53. Rc1 Ndb6 54. Qd5 Nd2 55. Rb1 Bc4 56. Nb5 Rc8 57. Nd4 Bb5 58. Ne2 Bc4 59. Qd4 Bd5 60. Rc1 Be4 61. Qd5 Bg2 62. Rf4 Rb8 63. Rc4 Rc8 64. Rc3 Qg4 65. Rb1 Qf3 66. Qd4 Re4 67. Bb4 Nd5 68. Rc1 Bb6 69. Rb1 Bc5 70. Rc1 Nb6 71. Qd5 Bd4 72. Rb1 Be5 73. Rc1 Bf4 74. Rb1 Bg5 75. Qd4 Bf6 76. Rc1 Re5 77. Rb1 Rb5 78. Rc1 Rd5 79. Qc4 Rd4 80. Rb1 Rg4 81. Rc1 Na4 82. Rb1 Nc5 83. Ba5 Rb8 84. Qd4 c6 85. Rc1 g5 86. a3 Rc8 87. Re1 Rb8 88. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_6"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Qc5 27. Rg1 Qd5 28. Rf1 Qe5 29. Rg1 d6 30. Rf1 Bd7 31. Rg1 Bc6 32. Rf1 Bb5 33. Rg1 Ba6 34. b3 Rg8 35. Bb2 Rf8 36. Ba3 d5 37. Rf1 d4 38. Rg1 d3 39. Rf1 f6 40. c4 Rg8 41. c5 Rf8 42. c6 Qc5 43. Qb4 Bc4 44. Qb5 Bd5 45. Bb4 Re5 46. Rg1 Be4 47. Rf1 Bg6 48. Ne4 Bg3 49. Rf5 Qc4 50. Bc5 Rd5 51. Bd4 Rc5 52. Be5 Qd5 53. Bf4 Rc4 54. Bg5 Bf4 55. Bh4 Rg8 56. Qb4 Rf8 57. Neg3 Qe4 58. Rd5 Rg8 59. Rd4 Rf8 60. Nf5 Rg8 61. Rd5 Rf8 62. Nd4 Rg8 63. Nb5 Rf8 64. Rd4 Rg8 65. Na7 Rc5 66. Rg1 Rb5 67. Rf1 Rb6 68. Rg1 Ra6 69. Rd5 Bg5 70. Bg3 Rf8 71. Be5 Rg8 72. Bd4 Rf8 73. Bc5 Rg8 74. Rd4 Bf4 75. Bd6 Rf8 76. Qb5 Qe5 77. Rd5 Bg5 78. Bf5 Rg8 79. Rd4 Rf8 80. Rc4 Rg8 81. Rc2 Rf8 82. Ra2 Rg8 83. Raa1 Qd4 84. Rgf1 Qc4 85. Rg1 Qc1 86. Be4 Nf5 87. Rf1 Nd4 88. Bf5 Nc2 89. Qb4 Rf8 90. Qc3 Bf4 91. Rg1 Be5 92. Rf1 Bd4 93. Rg1 Bc5 94. Ng3 Bh5 95. Bg6 Bg4 96. f3 e5 97. e4 h5 98. Rf1 Ra8 99. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_7"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Qf4 Rc8 30. Qe4 Rb8 31. Qd4 e6 32. Rb1 Be7 33. Rc1 Bf6 34. Rb1 Bg5 35. Rc1 Bh6 36. g3 Rc8 37. Bg2 Rb8 38. Bh3 f6 39. Rb1 e5 40. Rc1 e4 41. Rb1 e3 42. f3 Qf5 43. Qg4 Bf4 44. Qg5 Be5 45. Bg4 Rd5 46. Rc1 Bd4 47. Rb1 Bb6 48. Nd4 Bb3 49. Rc5 Qf4 50. Bf5 Re5 51. Be4 Rf5 52. Bd5 Qe5 53. Bc4 Rf4 54. Bb5 Bc4 55. Ba4 Rc8 56. Qg4 Rb8 57. Ndb3 Qd4 58. Re5 Rc8 59. Re4 Bd5 60. Re5 Be4 61. Rc1 Bf5 62. Re4 Bh7 63. Rb1 Qe5 64. Rc1 Qe7 65. Rb1 Rf5 66. Rc1 Rc5 67. Rb1 Rc6 68. Nc5 Rb8 69. Re5 Rc8 70. Ne4 Rb8 71. Ng5 Rc8 72. Re4 Rb8 73. Ne6 Rc8 74. Qg5 Rb8 75. Re5 Rc8 76. Bc5 Nb4 77. Rc1 Nd5 78. Rb1 Nf4 79. Rc1 Ng2 80. Rb1 Ne1 81. Bb4 Rb8 82. Nb3 Rc8 83. Nbc5 Rb8 84. Ne4 Rc8 85. Bc5 Rb8 86. Nd2 Rc8 87. Nf1 Rb8 88. Bb3 Rc8 89. Bc4 Rb8 90. Bd5 Rc8 91. Be4 Rb8 92. Bf5 Rc8 93. Bg4 Rb8 94. Bh3 Rc8 95. Bg2 Rb8 96. Re4 Rc8 97. Rb4 Rb8 98. Qg4 Rc8 99. Qd4 Rb8 100. Qe4 Rc8 101. Rb3 Rb8 102. Bb4 Bc5 103. c3 Rc8 104. f4 d5 105. Rc1 d4 106. Rb1 a6 107. Rc1 Rg8 108. Rb1 Nac2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_8"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. b3 Rf8 27. Bb2 Rg8 28. Ba3 b6 29. Rf1 Bb7 30. Rg1 Ba6 31. c3 Rf8 32. d4 Rg8 33. d5 Rf8 34. d6 Rg8 35. Qc4 Qb5 36. Bc5 Qb4 37. Bd4 Bb5 38. Re4 Rf8 39. Be5 Rg8 40. Bg3 Ne5 41. Bg6 Rf4 42. Qc5 Bc4 43. Rd4 Bd5 44. Rc4 Be4 45. Qd4 Bf5 46. Rc5 Bg4 47. Bf5 Bh5 48. Rf1 Qb5 49. Rg1 Neg6 50. Qe5 Rd4 51. Rf1 Rd5 52. Rg1 Bf4 53. Rc4 Rf8 54. Qe4 Be5 55. Rf1 Bd4 56. Rg1 Bc5 57. Rf1 Bb4 58. Qe5 Rg8 59. Rc5 Ba3 60. Rg1 Nf4 61. Rf1 Rd4 62. Rg1 Nd5 63. Rf1 Nb4 64. Rg1 Rd5 65. Rf1 Nc2 66. Rg1 Na1 67. Rc4 Rf8 68. Rd4 Rg8 69. Rd2 Rf8 70. Re2 Rg8 71. Nf4 Rd4 72. Nd5 Rf8 73. Nb4 Rd5 74. Nd3 Rg8 75. Nb2 Rf8 76. Be4 Rd4 77. Bd5 Rg8 78. Bc4 Rd5 79. Bd3 Qb4 80. Qe4 Rd4 81. Rf1 Ng6 82. Rg1 Nf4 83. Rf1 Nd5 84. Rg1 Ne7 85. Rf1 Nc8 86. Rg1 Qb5 87. Rf1 Qa6 88. Rg1 Qa7 89. Rf1 Rd5 90. Rg1 Rg5 91. Rf1 Bg4 92. Bf4 Rf8 93. Qg6 Bf5 94. Rg1 Rg3 95. Rf1 f6 96. b4 Rg8 97. b5 Rf8 98. c4 Rg8 99. c5 Rf8 100. e4 e5 101. h4 Rg8 102. h5 Rf8 103. Rc1 Rg8 104. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_9"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Rb1 Qf5 28. Rc1 Qe5 29. Rb1 Qd5 30. g3 Rb8 31. Bg2 Rc8 32. Bh3 e6 33. Rc1 Be7 34. Rb1 Bf6 35. Rc1 Bg5 36. Rb1 Bh6 37. g4 Rb8 38. g5 Rc8 39. g6 Rb8 40. e3 f5 41. Rc1 f4 42. Rb1 f3 43. Qf4 Qg5 44. Bf5 Qg4 45. Be4 Bg5 46. Rd4 Rc8 47. Bd5 Rb8 48. Bb3 Nd5 49. Bb6 Rc4 50. Qf5 Bf4 51. Re4 Be5 52. Rf4 Bd4 53. Qe4 Bc5 54. Rf5 Bb4 55. Bc5 Ba5 56. Rc1 Qg5 57. Rb1 Ndb6 58. Qd5 Re4 59. Rc1 Rg4 60. Rb1 Rg1 61. Rc1 Re1 62. Rb1 Re2 63. Rc1 Nc4 64. Rb1 Ne5 65. Rc1 Ng4 66. Rb1 Nh2 67. Rc1 Nf1 68. Rb1 Bc4 69. Rf4 Rc8 70. Qd4 Bd5 71. Rc1 Be4 72. Rb1 Bf5 73. Rc1 Bg4 74. Qd5 Rb8 75. Rf5 Bh3 76. Rb1 Bg2 77. Rc1 Bh1 78. Qe4 Nb6 79. Rb1 Nd5 80. Rc1 Nf4 81. Qd5 Ng2 82. Qe4 Rc8 83. Qg4 Rb8 84. Qg3 Rc8 85. Rf4 Qg4 86. Bb4 Rb8 87. Rf5 Bb6 88. Rb1 Bc5 89. Rc1 Bd4 90. Rb1 Be5 91. Rc1 Bf4 92. Rb1 Bg5 93. Rf4 Bh6 94. Rc1 Qf5 95. Rb1 Qf7 96. Rc1 Qg8 97. Rf5 Rc8 98. Rf7 Rb8 99. Ba4 Rc8 100. Nc4 Rb8 101. Na5 Rc8 102. Nb3 c6 103. e4 Rb8 104. e5 d5 105. Rb1 c5 106. Rc1 c4 107. a3 Rc8 108. Rd1 Rb8 109. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_10"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 b6 27. Rg1 Bb7 28. Rf1 Ba6 29. d3 Rg8 30. Bd2 Rf8 31. Bc3 Rg8 32. Bb4 Rf8 33. Ba3 c6 34. c3 Qc5 35. Qb4 Bc4 36. Qb5 Bd5 37. Bb4 Re5 38. Rg1 Be4 39. Rf1 Bg6 40. Ne4 Bg3 41. Rf5 Qc4 42. Bc5 Rd5 43. Bd4 Rc5 44. Be5 Qd5 45. Bf4 Rc4 46. Bg5 Bf4 47. Bh4 Rg8 48. Qb4 Rf8 49. Neg3 Qe4 50. Rd5 Rg8 51. Rd4 Qd5 52. Nf5 Rf8 53. Nhg3 Rg8 54. Ne4 Rf8 55. Nc5 Rg8 56. Ng3 Qe4 57. Na6 Rf8 58. Nb8 Nf5 59. Rd5 Nd4 60. Rg1 Nb5 61. Rd4 Nd6 62. Rf1 Nb7 63. Rg1 Be5 64. Rf1 Bf6 65. Rg1 Rc5 66. Qb5 Qe5 67. Rd5 Rg8 68. Bf5 Rf8 69. Rd4 Rg8 70. Bg4 Be4 71. Rf1 Bd5 72. Rg1 Bc4 73. Bf5 Rf8 74. Rd5 Bb3 75. Rf1 Bc2 76. Rg1 Qd4 77. Rf1 Qb4 78. Rg1 Qa3 79. Rf1 Qa1 80. Rg1 Qe1 81. Be4 Rg8 82. Rd4 Rf8 83. Bd5 Rg8 84. Bc4 Rf8 85. Rd5 Rg8 86. Ba2 Rf8 87. Bb1 Rg8 88. Qc4 Rf8 89. Qa2 Rg8 90. Rd4 Rf8 91. Rb4 Rg8 92. Rb3 Rf8 93. Ra3 Rc4 94. Rf1 Rf4 95. Nh5 Rg4 96. Rg1 Rg6 97. Bg5 Rg8 98. f3 b5 99. Rf1 c5 100. d4 Rf8 101. d5 e5 102. Rg1 e4 103. Rf1 h6 104. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_11"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 e6 29. Rb1 Be7 30. Rc1 Bf6 31. Rb1 Bg5 32. Rc1 Bh6 33. g3 Rb8 34. Bg2 Rc8 35. Bh3 f6 36. Rb1 e5 37. Rc1 e4 38. Rb1 e3 39. Rc1 c6 40. g4 Rb8 41. g5 Rc8 42. g6 Qf5 43. Qg4 Bf4 44. Qg5 Be5 45. Bg4 Rd5 46. Rb1 Bd4 47. Rc1 Bb6 48. Nd4 Bb3 49. Rc5 Qf4 50. Bf5 Re5 51. Be4 Rf5 52. Bd5 Qe5 53. Bc4 Rf4 54. Bb5 Bc4 55. Ba4 Rb8 56. Qg4 Rc8 57. Ndb3 Qd4 58. Re5 Rb8 59. Re4 Rf5 60. Rb1 Re5 61. Rc1 Ree8 62. Rb1 Rh8 63. Rc1 Rh7 64. Rb1 Bd5 65. Rc1 Bg8 66. Rb1 Qe5 67. Rc1 Qf5 68. Rb1 Qe6 69. Qg5 Rc8 70. Re5 Rb8 71. Nd4 Rc8 72. Nab3 Rb8 73. Nc5 Rc8 74. Ne4 Rb8 75. Bc5 Rc8 76. Nb3 Rb8 77. Ng3 Rc8 78. Nf1 Rb8 79. Bd4 Rc8 80. Re4 Rb8 81. Be5 Rc8 82. Bf4 Rb8 83. Re5 Rc8 84. Bh2 Rb8 85. Nd4 Rc8 86. Bb3 Rb8 87. Bc4 Rc8 88. Nb3 Rb8 89. Bd5 Rc8 90. Be4 Rb8 91. Bf5 Rc8 92. Bg4 Rb8 93. Bh3 Rc8 94. Nd4 Rb8 95. Nf3 Rc8 96. Re4 Rb8 97. Rb4 Rc8 98. Qg4 Rb8 99. Qd4 Rc8 100. Qd5 Rb8 101. Qf5 Rc8 102. Ra4 Nb4 103. Rc1 Nd5 104. Rb1 Nf4 105. Rd4 Ba5 106. Rc1 Bb4 107. c3 d5 108. Rb1 c5 109. Rc1 a6 110. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_12"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. d3 Rg8 26. Bd2 Rf8 27. Bc3 Rg8 28. Bb4 Rf8 29. Ba3 b6 30. Rg1 Bb7 31. Rf1 Ba6 32. f3 Rg8 33. Qc4 Qb5 34. Bc5 Qb4 35. Bd4 Bb5 36. Re4 Rf8 37. Be5 Rg8 38. Bg3 Ne5 39. Bg6 Rf4 40. Qc5 Bc4 41. Rd4 Bd5 42. Rc4 Be4 43. Qd4 Bf5 44. Rc5 Bg4 45. Bf5 Bh5 46. Rg1 Qb5 47. Rf1 Neg6 48. Qe5 Rd4 49. Rg1 Rd5 50. Rf1 Nf4 51. Rg1 Ne2 52. Rf1 Rd4 53. Rg1 Rb4 54. Rf1 Rb3 55. Rg1 Ra3 56. Rf1 Ra1 57. Rg1 Re1 58. Rf1 Qb4 59. Rg1 Qa3 60. Rf1 Qa1 61. Rg1 Qc1 62. Rc4 Rf8 63. Rb4 Rg8 64. Rb3 Rf8 65. Ra3 Rg8 66. Ra1 Rf8 67. Qe4 Rg8 68. Be5 Rf8 69. Bd4 Rg8 70. Bc5 Rf8 71. Bb4 Rg8 72. Qe5 Rf8 73. Ba3 Rg8 74. Be4 Rf8 75. Bd5 Rg8 76. Bc4 Rf8 77. Bb3 Rg8 78. Qe4 Bf4 79. Rf1 Bg6 80. Rg1 Bf5 81. Qe5 Be4 82. Rf1 Bd5 83. Qe4 Ba8 84. Qd5 Rf8 85. Qb7 Bg5 86. Rg1 Ng6 87. Rf1 Ngf4 88. Rg1 Nd5 89. Rf1 Nb4 90. Rg1 Bf4 91. Rf1 Be5 92. Rg1 Bd4 93. Rf1 Bc5 94. Nf4 Rg8 95. Nd5 f6 96. d4 Rf8 97. f4 Rg8 98. f5 Rf8 99. h4 Rg8 100. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_13"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. e3 Rb8 28. Be2 Rc8 29. Bf3 Rb8 30. Bg4 Rc8 31. Bh3 g6 32. Rb1 Bg7 33. Rc1 Bh6 34. f4 Rb8 35. f5 Rc8 36. f6 Rb8 37. e4 Rc8 38. e5 Rb8 39. e6 Rc8 40. c3 g5 41. Rb1 g4 42. Rc1 g3 43. Qf4 Qg5 44. Bf5 Qg4 45. Be4 Bg5 46. Rd4 Rb8 47. Bd5 Rc8 48. Bb3 Nd5 49. Bb6 Rc4 50. Qf5 Bf4 51. Re4 Be5 52. Rf4 Bd4 53. Qe4 Bc5 54. Rf5 Bb4 55. Bc5 Ba5 56. Rb1 Qg5 57. Rc1 Ndb6 58. Qd5 Re4 59. Rb1 Re5 60. Qe4 Rb8 61. Qf4 Rc8 62. Qd2 Qg4 63. Rc1 Qe4 64. Rb1 Qe1 65. Rc1 Re4 66. Rb1 Nd5 67. Rc1 Nab6 68. Rb1 Nc4 69. Rc1 Ndb6 70. Rb1 Ne5 71. Rc1 Ng4 72. Rb1 Re5 73. Rc1 Ne3 74. Rb1 Nf1 75. Rc1 Bc4 76. Nb5 Rb8 77. Nd4 Bb5 78. Ne2 Re4 79. Bb4 Nc4 80. Rb1 Bb6 81. Rc1 Bd4 82. Rb1 Be5 83. Rc1 Bf4 84. Rb1 Nb6 85. Rc1 Re5 86. Bc5 Be3 87. Rf4 Re4 88. Bb4 Bc4 89. Bc5 Rc8 90. Rf5 Rb8 91. Bd4 Rc8 92. Be5 Rb8 93. Bf4 Rc8 94. Bg5 Rb8 95. Rf4 Rc8 96. Bh6 Rb8 97. Bf8 Re5 98. Rb1 Bb5 99. Bd5 Rc8 100. Be4 Rb8 101. Bf5 Bc4 102. Rc1 Re4 103. Bg6 Re5 104. Rb1 Rb5 105. Rf5 Rc8 106. Rc5 Bd5 107. Rc1 Be4 108. Rb1 Bf5 109. Rc1 Bg4 110. Rb1 Na4 111. Rd5 Nc5 112. Rc1 Ne4 113. Rb1 Ng5 114. Rc1 c6 115. Rb1 Ra5 116. Rb5 d5 117. Rc1 d4 118. c4 c5 119. Rd1 Rb8 120. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_14"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Qc5 27. Rg1 Qd5 28. Rf1 Qe5 29. Rg1 b6 30. Rf1 Bb7 31. Rg1 Ba6 32. d3 Rg8 33. Bd2 Rf8 34. Bc3 Rg8 35. Bb4 Rf8 36. Ba3 c6 37. c3 Qc5 38. Qb4 Bc4 39. Qb5 Bd5 40. Bb4 Re5 41. Rf1 Be4 42. Rg1 Bg6 43. Ne4 Bg3 44. Rf5 Qc4 45. Bc5 Rd5 46. Bd4 Rc5 47. Be5 Qd5 48. Bf4 Rc4 49. Bg5 Bf4 50. Bh4 Rg8 51. Qb4 Rf8 52. Neg3 Qe4 53. Rd5 Rg8 54. Rd4 Rc5 55. Rf1 Qe5 56. Rg1 Be4 57. Rf1 Bd5 58. Rg1 Bc4 59. Rf1 Bb5 60. Rg1 Qe4 61. Rf1 Rc4 62. Rg1 Ba6 63. Rf1 Bb7 64. Rg1 Ba8 65. Rf1 Be5 66. Rd5 Bd4 67. Rg1 Bc5 68. Rd4 Be7 69. Rf1 Nf5 70. Rd5 Nd4 71. Rg1 Nb5 72. Rd4 Nc7 73. Rf1 Rc5 74. Qb5 Qe5 75. Rd5 Rf8 76. Bf5 Rc4 77. Rg1 Rb4 78. Rf1 Rb3 79. Rg1 Ra3 80. Rf1 Ra1 81. Rg1 Re1 82. Rf1 Re2 83. Ne4 Rg8 84. Nd2 Rf8 85. Bg4 Rg8 86. Ng3 Rf8 87. Nf5 Rg8 88. Nd4 Rf8 89. Bf5 Rg8 90. Nc2 Rf8 91. Qc4 Rg8 92. Qa2 Rf8 93. Qb1 Qd4 94. Rg1 Qb4 95. Rf1 Qa3 96. Rd4 Rg8 97. Rg4 Rf8 98. Rg6 Rg8 99. Bg4 Rf8 100. Bg5 Rg8 101. f3 Rf8 102. c4 Rg8 103. d4 Rf8 104. e4 Rg8 105. f4 Rf8 106. f5 h5 107. Rg1 h4 108. Rf1 Rc8 109. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_15"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Qf4 Rc8 30. Qe4 Rb8 31. Qd4 g6 32. Rb1 Bg7 33. Rc1 Bh6 34. g3 Rc8 35. Bg2 Rb8 36. Bh3 e6 37. Rb1 Qf5 38. Qg4 Bf4 39. Qg5 Be5 40. Bg4 Rd5 41. Rc1 Bd4 42. Rb1 Bb6 43. Nd4 Bb3 44. Rc5 Qf4 45. Bf5 Re5 46. Be4 Rf5 47. Bd5 Qe5 48. Bc4 Rf4 49. Bb5 Bc4 50. Ba4 Rc8 51. Qg4 Rb8 52. Ndb3 Qd4 53. Re5 Rc8 54. Re4 Rb8 55. Bc5 Qd5 56. Bd4 Rc8 57. Be5 Qd4 58. Bg7 Qe5 59. Nd4 Rb8 60. Nf5 Qd4 61. Nh6 Rc8 62. Re5 Rb8 63. Rf5 Rc8 64. Rf6 Rf5 65. Qg5 Qd5 66. Rc1 Bb5 67. Rb1 Qe4 68. Rc1 Qf4 69. Rb1 Qd2 70. Rc1 Qe1 71. Rb1 Bc4 72. Rc1 Bd5 73. Rb1 Be4 74. Rc1 Bg2 75. Rb1 Rf4 76. Bb3 Rb8 77. Bc4 Rc8 78. Bd5 Rb8 79. Be4 Rc8 80. Bf5 Rb8 81. Bg4 Rf5 82. Bf3 Rf4 83. Rc1 Rc4 84. Qg4 Rc8 85. Qd4 Rb8 86. Nb3 Rc8 87. Qd5 Rb8 88. Nd4 Rc8 89. Ndf5 Bd4 90. Rb1 Be5 91. Rc1 Bf4 92. Rb1 Nc5 93. Rc1 Ne4 94. Qc5 Rb4 95. Rb1 Rb6 96. Qb4 Rb8 97. c3 Rc8 98. g4 Rb8 99. g5 e5 100. Rc1 d5 101. Rb1 d4 102. c4 Rc8 103. c5 a6 104. Rc1 Rh8 105. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_16"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Qc4 Rg8 26. Qd4 Rf8 27. Qe4 Rg8 28. b3 Rf8 29. Bb2 Rg8 30. Ba3 b6 31. Rg1 Bb7 32. Rf1 Ba6 33. c3 Rf8 34. d3 Rg8 35. f3 c6 36. Qc4 Qb5 37. Bc5 Qb4 38. Bd4 Bb5 39. Re4 Rf8 40. Be5 Rg8 41. Bg3 Ne5 42. Bg6 Rf4 43. Qc5 Bc4 44. Rd4 Bd5 45. Rc4 Be4 46. Qd4 Bf5 47. Rc5 Bg4 48. Bf5 Bh5 49. Rg1 Qb5 50. Rf1 Neg6 51. Qe5 Rd4 52. Rg1 Rd5 53. Qd4 Rf8 54. Qb4 Rg8 55. Qa3 Rf8 56. Qa2 Rg8 57. Qf2 Ne5 58. Rf1 Nc4 59. Rg1 Nb2 60. Rf1 Ng6 61. Rg1 Ne5 62. Rf1 Nec4 63. Rg1 Na3 64. Rc4 Qb4 65. Rf1 Rd4 66. Bg4 Bf4 67. Rg1 Be5 68. Rf1 Rd5 69. Rg1 Bd4 70. Rf1 Bc5 71. Rg1 Rd4 72. Rf1 Be7 73. Rg1 Bd8 74. Be5 Rf8 75. Bc7 Rg8 76. Bf5 Rf8 77. Rc5 Rg8 78. Be4 Rf8 79. Bd5 Rg8 80. Bc4 Rf8 81. Bb5 Rg8 82. Rc4 Rf8 83. Ba6 Rg8 84. Bb7 Rf8 85. Rc5 Rg8 86. Rd5 Rf8 87. Rd6 Rd5 88. Rf1 Rg5 89. Rg1 Qb5 90. Rf1 Qe5 91. Nf4 Rg8 92. Nd5 Rf8 93. Nb4 Qb5 94. Rg1 Bg4 95. Rf1 Rg6 96. Rg1 f6 97. c4 c5 98. d4 Rg8 99. d5 e5 100. Rf1 e4 101. f4 Rf8 102. f5 Rg8 103. h3 Rf8 104. Rd1 Rg8 105. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_17"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Rb1 Rb8 28. g3 Rc8 29. Bg2 Rb8 30. Bh3 e6 31. Rc1 Be7 32. Rb1 Bf6 33. Rc1 Bg5 34. Rb1 Bh6 35. e3 Rc8 36. c3 f6 37. Qf4 Qg5 38. Bf5 Qg4 39. Be4 Bg5 40. Rd4 Rb8 41. Bd5 Rc8 42. Bb3 Nd5 43. Bb6 Rc4 44. Qf5 Bf4 45. Re4 Be5 46. Rf4 Bd4 47. Qe4 Bc5 48. Rf5 Bb4 49. Bc5 Ba5 50. Rc1 Qg5 51. Rb1 Ndb6 52. Qd5 Re4 53. Rc1 Re5 54. Rb1 Qg4 55. Rc1 Qe2 56. Rb1 Qf1 57. Qe4 Rb8 58. Qg2 Rc8 59. Rf4 Re4 60. Bb4 Bc4 61. Rc1 Re5 62. Rb1 Rg5 63. Rc1 Rg6 64. Rb1 Rh6 65. Rc1 Rhh8 66. Rb1 Rhf8 67. Rf5 Rb8 68. Rg5 Rbc8 69. Rg6 Rb8 70. Rh6 Rbc8 71. Rh8 Rb8 72. Rg8 Rbc8 73. Bc5 Rb8 74. Bd4 Rbc8 75. Be5 Rb8 76. Bf4 Rbc8 77. Bg5 Rb8 78. Bh6 Bd5 79. Rc1 Be4 80. Rb1 Bf5 81. Rc1 Bg6 82. Bc4 Rbc8 83. Nb5 Rb8 84. Nd4 Rbc8 85. Nb3 Rb8 86. Nbc5 Rbc8 87. Ne4 Rb8 88. Ng5 Bb4 89. Bb5 Nc4 90. Rb1 Nab6 91. Rc1 Na3 92. Ba4 Nb5 93. Rb1 Nd4 94. Bb5 c6 95. g4 f5 96. Rc1 f4 97. e4 d5 98. c4 Rbc8 99. c5 Rb8 100. a3 Rbc8 101. Re1 Rb8 102. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_18"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Qc5 27. Rg1 Qd5 28. Rf1 Qe5 29. Rg1 b6 30. Rf1 Bb7 31. Rg1 Ba6 32. b3 Rg8 33. Bb2 Rf8 34. Ba3 f6 35. c3 Qc5 36. Qb4 Bc4 37. Qb5 Bd5 38. Bb4 Re5 39. Rf1 Be4 40. Rg1 Bg6 41. Ne4 Bg3 42. Rf5 Qc4 43. Bc5 Rd5 44. Bd4 Rc5 45. Be5 Qd5 46. Bf4 Rc4 47. Bg5 Bf4 48. Bh4 Rg8 49. Qb4 Rf8 50. Neg3 Qe4 51. Rd5 Rg8 52. Rd4 Rf8 53. Qb5 Rg8 54. Qa6 Rf8 55. Qc8 Qd5 56. Nf5 Rg8 57. Nhg3 Rf8 58. Ne4 Rg8 59. Nc5 Rf8 60. Ng3 Qe4 61. Na6 Rg8 62. Nb8 Be5 63. Rd5 Bd4 64. Rf1 Bc5 65. Rd4 Bd6 66. Bf5 Rc5 67. Rg1 Qe5 68. Be4 Rf8 69. Bd5 Rg8 70. Bc4 Rf8 71. Bb5 Qe4 72. Rf1 Rc4 73. Bc6 Rc5 74. Rg1 Qe5 75. Rd5 Rg8 76. Rd4 Be4 77. Rf1 Bd5 78. Rg1 Bc4 79. Rd5 Be2 80. Rf1 Bd1 81. Rg1 Qe4 82. Rf1 Qc2 83. Rg1 Rc4 84. Ne4 Rf8 85. Bg3 Rg8 86. Bf4 Rf8 87. Ng3 Rg8 88. Be5 Rf8 89. Bd4 Rg8 90. Bc5 Rf8 91. Bb4 Rc5 92. Ba3 Rg8 93. Bb2 Rf8 94. Rd4 Rg8 95. Rg4 Rc4 96. Rf1 Rf4 97. Rg5 Rf8 98. Re5 Nf5 99. Rg1 Nh4 100. Rf1 Ng6 101. Rg1 Rg4 102. f3 b5 103. b4 Rg8 104. c4 Rf8 105. c5 f5 106. Rf1 f4 107. Rg1 h6 108. Rf1 Rd8 109. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_19"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Rb1 g6 30. Rc1 Bg7 31. Rb1 Bh6 32. g3 Rc8 33. Bg2 Rb8 34. Bh3 f5 35. Rc1 f4 36. Rb1 f3 37. Rc1 c6 38. e3 Qf5 39. Qg4 Bf4 40. Qg5 Be5 41. Bg4 Rd5 42. Rb1 Bd4 43. Rc1 Bb6 44. Nd4 Bb3 45. Rc5 Qf4 46. Bf5 Re5 47. Be4 Rf5 48. Bd5 Qe5 49. Bc4 Rf4 50. Bb5 Bc4 51. Ba4 Rc8 52. Qg4 Rb8 53. Ndb3 Qd4 54. Re5 Rc8 55. Re4 Qe5 56. Nd4 Rb8 57. Nf5 Qd4 58. Nh6 Rc8 59. Re5 Rb8 60. Rf5 Rc8 61. Rf7 Rb8 62. Rh7 Rc8 63. Rh8 Qd5 64. Rb1 Bd4 65. Rc1 Be5 66. Rb1 Qd4 67. Rc1 Bg7 68. Bc5 Nb4 69. Rb1 Nd5 70. Bb4 Nf6 71. Rc1 Rf5 72. Qg5 Qd5 73. Rb1 Bb5 74. Bc5 Qe4 75. Rc1 Qg4 76. Rb1 Qh3 77. Rc1 Qh2 78. Rb1 Qg1 79. Rc1 Rf4 80. Bb3 Rb8 81. Bc4 Rc8 82. Bd5 Rb8 83. Be4 Rc8 84. Bf5 Rb8 85. Bg4 Rf5 86. Bh3 Rc8 87. Bg2 Rf4 88. Rb1 Rc4 89. Qg4 Rb8 90. Qd4 Rb4 91. Rc1 Bc4 92. Rb1 Bd5 93. Rc1 Be4 94. Rb1 Bf5 95. Rc1 Bg4 96. Bb6 Rc8 97. Nb3 Rb8 98. Nc5 Rc8 99. Na6 Ra4 100. Nb4 Rb8 101. Nd5 Rc8 102. Nf4 Ra5 103. Rb1 Rd5 104. Rc1 Re5 105. Bc5 Rb8 106. Qb4 Rc8 107. c3 g5 108. e4 Rb8 109. d4 Rc8 110. d5 a5 111. Rb1 a4 112. Rc1 Rd8 113. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_20"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. d3 Rg8 26. Bd2 Rf8 27. Bc3 Rg8 28. Bb4 Rf8 29. Ba3 b6 30. Rg1 Bb7 31. Rf1 Ba6 32. Rg1 c5 33. Rf1 c4 34. Rg1 c3 35. Rf1 d6 36. Qc4 Qb5 37. Bc5 Qb4 38. Bd4 Bb5 39. Re4 Rg8 40. Be5 Rf8 41. Bg3 Ne5 42. Bg6 Rf4 43. Qc5 Bc4 44. Rd4 Bd5 45. Rc4 Be4 46. Qd4 Bf5 47. Rc5 Bg4 48. Bf5 Bh5 49. Rg1 Qb5 50. Rf1 Neg6 51. Qe5 Rd4 52. Rg1 Rb4 53. Rf1 Rb3 54. Rg1 Ra3 55. Rf1 Ra1 56. Rg1 Rb1 57. Rf1 Qb4 58. Rg1 Qa3 59. Rf1 Qa1 60. Rc4 Rg8 61. Qe4 Rf8 62. Bg4 Bf4 63. Bf5 Rg8 64. Rc5 Rf8 65. Qe5 Rg8 66. Be4 Rf8 67. Bd5 Rg8 68. Bc4 Rf8 69. Bb5 Rg8 70. Qe4 Rf8 71. Rc4 Rg8 72. Be8 Rf8 73. Ng5 Rg8 74. Qd5 Rf8 75. Ne4 Rg8 76. Nc5 Rf8 77. Qe4 Rg8 78. Nb7 Rf8 79. Nd8 Be5 80. Rg1 Nf4 81. Rf1 Nd5 82. Rg1 Bf4 83. Rf1 Nc7 84. Rg1 Na8 85. Rc5 Rg8 86. Rc7 Rf8 87. Rb7 Bg5 88. Rf1 Ng6 89. Rg1 Ne5 90. Rf1 Bf4 91. Rg1 Nc6 92. Rf1 Na7 93. Qb4 Bg5 94. Be5 Rg8 95. Bd4 Rf8 96. Bc5 Bg4 97. Rg1 f6 98. Rf1 d5 99. Rg1 d4 100. e4 Rg8 101. e5 f5 102. Rf1 f4 103. h4 Rf8 104. Rd1 Rg8 105. Nhf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_21"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Rb1 Qf5 28. Rc1 Qe5 29. Rb1 Qd5 30. e3 Rb8 31. Be2 Rc8 32. Bf3 Rb8 33. Bg4 Rc8 34. Bh3 g6 35. Rc1 Bg7 36. Rb1 Bh6 37. f3 Rb8 38. c3 g5 39. Rc1 g4 40. Rb1 g3 41. Rc1 f6 42. Qf4 Qg5 43. Bf5 Qg4 44. Be4 Bg5 45. Rd4 Rc8 46. Bd5 Rb8 47. Bb3 Nd5 48. Bb6 Rc4 49. Qf5 Bf4 50. Re4 Be5 51. Rf4 Bd4 52. Qe4 Bc5 53. Rf5 Bb4 54. Bc5 Ba5 55. Rb1 Qg5 56. Rc1 Ndb6 57. Qd5 Re4 58. Qe5 Nd5 59. Rb1 Nab6 60. Rc1 Nc4 61. Rb1 Ndb6 62. Qd5 Ne5 63. Rc1 Ng4 64. Rb1 Re5 65. Rc1 Nf2 66. Rb1 Nh1 67. Rc1 Nc4 68. Rb1 Re4 69. Rc1 Ne5 70. Rb1 Ng4 71. Rc1 Re5 72. Rb1 Ngf2 73. Rf4 Qg4 74. Qd4 Re4 75. Bb4 Bc4 76. Rf5 Bb6 77. Rc1 Bc5 78. Qd5 Bd4 79. Rb1 Be5 80. Rc1 Bf4 81. Rb1 Bg5 82. Qd4 Rc8 83. Rf4 Bh6 84. Rc1 Bg7 85. Rb1 Bh8 86. Rc1 Bd5 87. Rb1 Bf7 88. Rf5 Rb8 89. Rg5 Rc8 90. Rg6 Rb8 91. Rh6 Qg5 92. Rc1 Qg7 93. Rb1 Re5 94. Bd5 Rc8 95. Be4 Rb8 96. Bf5 Re4 97. Be6 Rc8 98. Nc4 Rb8 99. Ne5 Rc8 100. Ng6 Re5 101. Rc1 Rb5 102. Bc5 Rb8 103. Qc4 Rc8 104. Bd4 Rb8 105. Be5 Rc8 106. Bf4 Rb3 107. Qd4 c6 108. e4 Rb8 109. e5 d5 110. c4 c5 111. a4 Rc8 112. Re1 Rb8 113. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_22"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 d6 27. Rg1 Bd7 28. Rf1 Bc6 29. Rg1 Bb5 30. Rf1 Ba6 31. b3 Rg8 32. Bb2 Rf8 33. Ba3 Rg8 34. c3 Rf8 35. d3 Qc5 36. Qb4 Bc4 37. Qb5 Bd5 38. Bb4 Re5 39. Rg1 Be4 40. Rf1 Bg6 41. Ne4 Bg3 42. Rf5 Qc4 43. Bc5 Rd5 44. Bd4 Rc5 45. Be5 Qd5 46. Bf4 Rc4 47. Bg5 Bf4 48. Bh4 Rg8 49. Qb4 Rf8 50. Neg3 Qe4 51. Rd5 Rg8 52. Rd4 Qd5 53. Ne4 Rf8 54. Nhg3 Rg8 55. Nf5 Rf8 56. Neg3 Qe4 57. Ne7 Rc5 58. Rg1 Rb5 59. Rf1 Rb6 60. Rg1 Ra6 61. Rf1 Raa8 62. Rg1 Rad8 63. Rf1 Rd7 64. Bf5 Qe5 65. Be4 Rg8 66. Bd5 Rf8 67. Bc4 Rg8 68. Bb5 Qe4 69. Ba6 Rf8 70. Qb5 Rg8 71. Qe5 Rf8 72. Qf6 Rg8 73. Rd5 Rf8 74. Rc5 Rg8 75. Rc6 Qe5 76. Rg1 Bg5 77. Ngf5 Rf8 78. Nd4 Rg8 79. Ne2 Rf8 80. Nc1 Rg8 81. Bg3 Rf8 82. Bf4 Qe4 83. Be5 Rg8 84. Bd4 Rf8 85. Bc5 Rg8 86. Bb4 Qe5 87. Ba3 Bh5 88. Rf1 Bg4 89. Rg1 Bh4 90. Rf1 Bg3 91. Rg1 Nf5 92. Rf1 Nh4 93. Rg1 Ng6 94. Rf1 Qf5 95. f3 Rf8 96. c4 Rg8 97. c5 Rf8 98. d4 e5 99. e4 h5 100. Rg1 h4 101. Rf1 Ra8 102. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_23"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 g6 29. Rb1 Bg7 30. Rc1 Bh6 31. g3 Rb8 32. Bg2 Rc8 33. Bh3 f6 34. Rb1 Qf5 35. Qg4 Bf4 36. Qg5 Be5 37. Bg4 Rd5 38. Rc1 Bd4 39. Rb1 Bb6 40. Nd4 Bb3 41. Rc5 Qf4 42. Bf5 Re5 43. Be4 Rf5 44. Bd5 Qe5 45. Bc4 Rf4 46. Bb5 Bc4 47. Ba4 Rb8 48. Qg4 Rc8 49. Ndb3 Qd4 50. Re5 Rb8 51. Re4 Qe5 52. Nc5 Rc8 53. Nab3 Rb8 54. Nd4 Rc8 55. Nf5 Rb8 56. Nb3 Qd4 57. Nh6 Rf5 58. Qg5 Qd5 59. Re5 Bb5 60. Bc5 Bc4 61. Rc1 Rf4 62. Rb1 Qd4 63. Rc1 Bd5 64. Rb1 Be4 65. Rc1 Bf5 66. Rb1 Bg4 67. Rc1 Qd5 68. Rb1 Rf5 69. Rc1 Bh3 70. Rb1 Bf1 71. Rc1 Qe4 72. Rb1 Qh1 73. Nd4 Rc8 74. Nf3 Rb8 75. Nh2 Rc8 76. Qg4 Rb8 77. Qh3 Rc8 78. Bd4 Rb8 79. Re4 Rc8 80. Be5 Rb8 81. Bf4 Rc8 82. Re5 Rb8 83. Be3 Rc8 84. Re4 Rb8 85. Rb4 Rf4 86. Rc1 Rc4 87. Rb3 Nb4 88. Rb1 Nd5 89. Rc1 Nf4 90. Bb5 Rb4 91. Bc4 Rc8 92. Bd5 Rb8 93. Be4 Ba5 94. Rb1 Rc4 95. Rb5 Rc8 96. Rc5 Bb4 97. c3 g5 98. Rc1 g4 99. Rb1 f5 100. Rc1 d5 101. Rb1 a5 102. Rc1 Rf8 103. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_24"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. d3 Rf8 27. Bd2 Rg8 28. Bc3 Rf8 29. Bb4 Rg8 30. Ba3 b6 31. Rf1 Bb7 32. Rg1 Ba6 33. c4 Rf8 34. c5 Rg8 35. c6 d6 36. Qc4 Qb5 37. Bc5 Qb4 38. Bd4 Bb5 39. Re4 Rf8 40. Be5 Rg8 41. Bg3 Ne5 42. Bg6 Rf4 43. Qc5 Bc4 44. Rd4 Bd5 45. Rc4 Be4 46. Qd4 Bf5 47. Rc5 Bg4 48. Bf5 Bh5 49. Rf1 Qb5 50. Rg1 Neg6 51. Qe5 Rd4 52. Rf1 Rd5 53. Rg1 Qb4 54. Rf1 Qg4 55. Rg1 Qd1 56. Rc4 Rf8 57. Rc2 Rg8 58. Qe4 Rf8 59. Be5 Rg8 60. Bd4 Rf8 61. Bc5 Rg8 62. Bb4 Rf8 63. Qe5 Rg8 64. Bc3 Rf8 65. Be4 Rd4 66. Bd5 Rg8 67. Bc4 Rd5 68. Bb3 Rf8 69. Qe4 Rd4 70. Rf1 Bf4 71. Ng5 Rg8 72. Qd5 Rf8 73. Ne4 Rg8 74. Nc5 Rf8 75. Qe4 Rg8 76. Nb7 Rf8 77. Nd8 Bg5 78. Rg1 Ne5 79. Rf1 Nhg6 80. Rg1 Nf4 81. Rf1 Nd5 82. Rg1 Bf4 83. Rf1 Ng6 84. Rg1 Nde7 85. Rf1 Nc8 86. Rg1 Rd5 87. Rf1 Rg5 88. Rg1 Ne5 89. Rf1 Nc4 90. Rg1 Be5 91. Rf1 Bd4 92. Rg1 Bg4 93. Rf1 Rh5 94. Rg1 Rh4 95. Qg6 f6 96. Rf1 b5 97. Rg1 b4 98. Rf1 e5 99. Rg1 e4 100. Rf1 f5 101. Rg1 f4 102. Rf1 Rg8 103. Nhf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_25"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. e3 Rc8 31. Be2 Rb8 32. Bf3 Rc8 33. Bg4 Rb8 34. Bh3 g6 35. Rb1 Bg7 36. Rc1 Bh6 37. e4 Rc8 38. e5 Rb8 39. e6 f6 40. Qf4 Qg5 41. Bf5 Qg4 42. Be4 Bg5 43. Rd4 Rc8 44. Bd5 Rb8 45. Bb3 Nd5 46. Bb6 Rc4 47. Qf5 Bf4 48. Re4 Be5 49. Rf4 Bd4 50. Qe4 Bc5 51. Rf5 Bb4 52. Bc5 Ba5 53. Rb1 Qg5 54. Rc1 Ndb6 55. Qd5 Re4 56. Rb1 Re5 57. Rc1 Nc4 58. Rb1 Re4 59. Rc1 Ne5 60. Rb1 Ng4 61. Rc1 Re5 62. Rb1 Nh2 63. Rc1 Bc4 64. Nb5 Rc8 65. Nd4 Bb5 66. Ne2 Rb8 67. Ng1 Rc8 68. Rf4 Rb8 69. Qd4 Rc8 70. Bd5 Rb8 71. Be4 Rc8 72. Bf5 Rb8 73. Bg4 Rc8 74. Qd5 Rb8 75. Rf5 Rc8 76. Bh3 Rb8 77. Qe4 Rc8 78. Qe1 Re4 79. Rb1 Rf4 80. Rc1 Rf3 81. Bd4 Rb8 82. Be5 Rc8 83. Bf4 Rb8 84. Bg3 Rc8 85. Rf4 Qg4 86. Rb1 Nb6 87. Rc1 Nc4 88. Rb1 Ne5 89. Rc1 Bc4 90. Rb1 Nf7 91. Rf5 Bb6 92. Rc1 Bc5 93. Rb1 Bd4 94. Rc1 Be5 95. Rb1 Bf4 96. Rc1 Bg5 97. Rf4 Bh6 98. Rf5 Rb8 99. Rc5 Bb3 100. Rb1 c6 101. Rc1 g5 102. d4 d5 103. a4 Rc8 104. a5 Rb8 105. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_26"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 b6 27. Rg1 Bb7 28. Rf1 Ba6 29. b3 Rg8 30. Bb2 Rf8 31. Ba3 c6 32. Rg1 d5 33. Rf1 d4 34. Rg1 d3 35. Rf1 f6 36. Rg1 Qc5 37. Qb4 Bc4 38. Qb5 Bd5 39. Bb4 Re5 40. Rf1 Be4 41. Rg1 Bg6 42. Ne4 Bg3 43. Rf5 Qc4 44. Bc5 Rd5 45. Bd4 Rc5 46. Be5 Qd5 47. Bf4 Rc4 48. Bg5 Bf4 49. Bh4 Rg8 50. Qb4 Rf8 51. Neg3 Qe4 52. Rd5 Rg8 53. Rd4 Rc5 54. Rf1 Qe5 55. Rg1 Be4 56. Rf1 Bd5 57. Rg1 Bc4 58. Rf1 Bb5 59. Rg1 Qe4 60. Rf1 Rc4 61. Rg1 Ba6 62. Rf1 Qd5 63. Rg1 Qd7 64. Rf1 Qc8 65. Qc5 Rf8 66. Qe7 Rg8 67. Qf7 Rf8 68. Rd5 Bg5 69. Nf5 Rg8 70. Bg3 Rf8 71. Be5 Rg8 72. Bd4 Rf8 73. Bc5 Rg8 74. Nfg3 Rf8 75. Rd4 Bf4 76. Be7 Rc5 77. Rd5 Bg5 78. Bf5 Bf4 79. Rg1 Rc4 80. Rf1 Be5 81. Rg1 Bd4 82. Rf1 Bc5 83. Rg1 Bb4 84. Rf1 Rc5 85. Rg1 Ba3 86. Rf1 Bc1 87. Be4 Nf5 88. Rg1 Nd4 89. Bf5 Ne2 90. Ne4 Rg8 91. Nc3 Rf8 92. Na2 Rg8 93. Rd4 Rf8 94. Rg4 Rc4 95. Rf1 Rf4 96. Rg1 Re4 97. Nf4 Rg8 98. Nd5 Rf8 99. Rh4 Rg4 100. Rf1 Rg6 101. Rf4 Rg8 102. Bg4 Rf8 103. f3 Rg8 104. b4 Rf8 105. b5 c5 106. Rg1 c4 107. e4 f5 108. Rf1 h5 109. Rg1 h4 110. Rf1 Rd8 111. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_27"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 g6 29. Rb1 Bg7 30. Rc1 Bh6 31. e3 Rb8 32. Be2 Rc8 33. Bf3 Rb8 34. Bg4 Rc8 35. Bh3 g5 36. Rb1 g4 37. Rc1 g3 38. Rb1 c6 39. Rc1 Qf5 40. Qg4 Bf4 41. Qg5 Be5 42. Bg4 Rd5 43. Rb1 Bd4 44. Rc1 Bb6 45. Nd4 Bb3 46. Rc5 Qf4 47. Bf5 Re5 48. Be4 Rf5 49. Bd5 Qe5 50. Bc4 Rf4 51. Bb5 Bc4 52. Ba4 Rb8 53. Qg4 Rc8 54. Ndb3 Qd4 55. Re5 Rb8 56. Re4 Qe5 57. Rb1 Qh8 58. Rc1 Rf5 59. Rb1 Rg5 60. Rc1 Rg7 61. Rb1 Rh7 62. Re5 Rc8 63. Rg5 Rb8 64. Rg8 Rc8 65. Qg5 Bb5 66. Bc5 Bc4 67. Rc1 Bd5 68. Rb1 Be4 69. Rc1 Bf5 70. Rb1 Bg4 71. Rc1 Bd1 72. Nd4 Rb8 73. Nf3 Rc8 74. Ng1 Rb8 75. Bb4 Rc8 76. Nb3 Rb8 77. Nd4 Rc8 78. Bc5 Rb8 79. Nde2 Nb4 80. Rb1 Nd5 81. Rc1 Nf4 82. Rb1 Nh3 83. Qg4 Rc8 84. Qf3 Rb8 85. Bd4 Rc8 86. Be5 Rb8 87. Bf4 Rc8 88. Bg5 Rb8 89. Bb3 Rc8 90. Bd5 Rb8 91. Be4 Rc8 92. Bf5 Rb8 93. Bg4 Bd4 94. Rc1 Be5 95. c3 Rc8 96. d4 c5 97. c4 a5 98. Rb1 a4 99. Rc1 Rf8 100. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_28"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Qc4 Rg8 26. Qd4 Rf8 27. Qe4 Rg8 28. b3 Rf8 29. Bb2 Rg8 30. Ba3 d6 31. Rg1 Bd7 32. Rf1 Bc6 33. Rg1 Bb5 34. Rf1 Ba6 35. c3 Rf8 36. d3 Rg8 37. f3 Rf8 38. Qc4 Qb5 39. Bc5 Qb4 40. Bd4 Bb5 41. Re4 Rg8 42. Be5 Rf8 43. Bg3 Ne5 44. Bg6 Rf4 45. Qc5 Bc4 46. Rd4 Bd5 47. Rc4 Be4 48. Qd4 Bf5 49. Rc5 Bg4 50. Bf5 Bh5 51. Rg1 Qb5 52. Rf1 Neg6 53. Qe5 Rd4 54. Rg1 Rd5 55. Qd4 Rg8 56. Qb4 Rf8 57. Qa3 Rg8 58. Qc1 Nf4 59. Rf1 Rd4 60. Rg1 Nd5 61. Rf1 Nb4 62. Rg1 Rd5 63. Rf1 Nc2 64. Rg1 Na1 65. Rf1 Qb4 66. Rg1 Qa3 67. Rf1 Qa2 68. Rg1 Qd2 69. Rc4 Rd4 70. Bg4 Ng6 71. Rf1 Ne5 72. Rg1 Bf4 73. Rf1 Nd7 74. Rg1 Be5 75. Rf1 Rd5 76. Rg1 Bd4 77. Rf1 Bc5 78. Rg1 Rd4 79. Rf1 Ba7 80. Rg1 Bb8 81. Rf1 Rd5 82. Be5 Rf8 83. Bd4 Rg8 84. Bc5 Rd4 85. Ba7 Rf8 86. Bf5 Rg8 87. Rc5 Rf8 88. Be4 Rg8 89. Bd5 Rf8 90. Bc4 Rg8 91. Bb5 Rf8 92. Rc4 Rg8 93. Bc6 Rd5 94. Rg1 Rg5 95. Rc5 Rf8 96. Rf5 Bg6 97. Re5 Be4 98. Rf1 Bd5 99. Rg1 Bc4 100. Rf1 Bb5 101. Re4 Rg8 102. Rc4 Rg4 103. Nf4 Rf8 104. Nh5 f6 105. b4 Rg8 106. d4 Rf8 107. d5 Rg8 108. e4 e5 109. Rg1 f5 110. Rf1 f4 111. h3 Rf8 112. Rd1 Rg8 113. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_29"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Qf4 Rb8 28. Qe4 Rc8 29. Qd4 Rb8 30. g3 Rc8 31. Bg2 Rb8 32. Bh3 e6 33. Rb1 Be7 34. Rc1 Bf6 35. Rb1 Bg5 36. Rc1 Bh6 37. g4 Rc8 38. g5 Rb8 39. g6 Rc8 40. f3 e5 41. Rb1 e4 42. Rc1 e3 43. Qf4 Qg5 44. Bf5 Qg4 45. Be4 Bg5 46. Rd4 Rb8 47. Bd5 Rc8 48. Bb3 Nd5 49. Bb6 Rc4 50. Qf5 Bf4 51. Re4 Be5 52. Rf4 Bd4 53. Qe4 Bc5 54. Rf5 Bb4 55. Bc5 Ba5 56. Rb1 Qg5 57. Rc1 Ndb6 58. Qd5 Re4 59. Rb1 Re5 60. Rc1 Nc4 61. Rb1 Nd2 62. Rf4 Rb8 63. Qd4 Rc8 64. Bd5 Rb8 65. Be4 Rc8 66. Bf5 Rb8 67. Bg4 Rc8 68. Qd5 Rb8 69. Rf5 Rc8 70. Bh3 Rb8 71. Bg2 Rc8 72. Bh1 Qg4 73. Rc1 Qd4 74. Rb1 Qc3 75. Rf4 Rb8 76. Qd4 Re4 77. Bb4 Bc4 78. Rf5 Rc8 79. Re5 Rb8 80. Re8 Rc8 81. Rh8 Rb8 82. Rh7 Re5 83. Rc1 Ree8 84. Rb1 Red8 85. Rc1 Bb5 86. Rb1 Nb6 87. Rc1 Nd5 88. Rb1 Bc4 89. Rc1 Nf6 90. Rb1 Ng8 91. Bc5 Rbc8 92. Qd5 Rb8 93. Bd4 Rbc8 94. Be5 Rb8 95. Bf4 Rbc8 96. Bg5 Rb8 97. Qd4 Rbc8 98. Bf6 Bb5 99. Nc4 Rb8 100. Ne5 Rbc8 101. Ng4 Ba4 102. Rc1 Bb4 103. Rb1 Ba3 104. Qb4 Rb8 105. Qa5 c6 106. f4 Rbc8 107. f5 Rb8 108. d4 Rbc8 109. d5 c5 110. Rc1 c4 111. Rg1 Rb8 112. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_30"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qd4 Rg8 27. Qe4 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. b3 Rf8 31. Bb2 Rg8 32. Ba3 d6 33. c3 Qc5 34. Qb4 Bc4 35. Qb5 Bd5 36. Bb4 Re5 37. Rg1 Be4 38. Rf1 Bg6 39. Ne4 Bg3 40. Rf5 Qc4 41. Bc5 Rd5 42. Bd4 Rc5 43. Be5 Qd5 44. Bf4 Rc4 45. Bg5 Bf4 46. Bh4 Rf8 47. Qb4 Rg8 48. Neg3 Qe4 49. Rd5 Rf8 50. Rd4 Rg8 51. Qb5 Rf8 52. Qd7 Rg8 53. Qc8 Qd5 54. Rg1 Qb7 55. Rf1 Qb8 56. Rg1 Bg5 57. Rf1 Be7 58. Rd5 Rf8 59. Rf5 Rg8 60. Rf6 Rc5 61. Rg1 Be4 62. Rf1 Bd5 63. Rg1 Bc4 64. Rf1 Bb5 65. Rg1 Rc4 66. Rf1 Bc6 67. Rg1 Rc5 68. Ne4 Rf8 69. Nhg3 Rg8 70. Nf5 Rf8 71. Nd4 Rg8 72. Bf5 Rf8 73. Ng3 Rg8 74. Nde2 Rc4 75. Rf1 Rf4 76. Bg4 Rf8 77. Bg5 Nf5 78. Rg1 Nh4 79. Nf5 Rg8 80. Nh6 Rf8 81. Bf5 Rg8 82. Ng4 Rf8 83. Ne5 Ng6 84. Rf1 Rg4 85. Rg1 Ngf4 86. Rf1 Rg3 87. f3 Rg8 88. b4 Rf8 89. b5 d5 90. Rg1 h6 91. Rf1 Re8 92. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_31"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Qf4 Rc8 30. Qe4 Rb8 31. Qd4 e6 32. Rb1 Be7 33. Rc1 Bf6 34. Rb1 Bg5 35. Rc1 Bh6 36. g3 Rc8 37. Bg2 Rb8 38. Bh3 f6 39. Rb1 c6 40. e3 Qf5 41. Qg4 Bf4 42. Qg5 Be5 43. Bg4 Rd5 44. Rc1 Bd4 45. Rb1 Bb6 46. Nd4 Bb3 47. Rc5 Qf4 48. Bf5 Re5 49. Be4 Rf5 50. Bd5 Qe5 51. Bc4 Rf4 52. Bb5 Bc4 53. Ba4 Rc8 54. Qg4 Rb8 55. Ndb3 Qd4 56. Re5 Rc8 57. Re4 Rb8 58. Bc5 Nb4 59. Rc1 Nd5 60. Bb4 Nc7 61. Rb1 Rf5 62. Rc1 Rg5 63. Rb1 Rg6 64. Rc1 Rh6 65. Rb1 Rhh8 66. Rc1 Rhd8 67. Rb1 Rd7 68. Re5 Rc8 69. Rg5 Rb8 70. Rg6 Rc8 71. Rh6 Rb8 72. Rh8 Rc8 73. Rg8 Rb8 74. Qg5 Qd5 75. Rc1 Bb5 76. Bc5 Rc8 77. Bd4 Rb8 78. Nc5 Rc8 79. Ne4 Rb8 80. Bc5 Rc8 81. Nd2 Rb8 82. Nf1 Rc8 83. Bb3 Rb8 84. Bc4 Qd4 85. Bd5 Rc8 86. Be4 Rb8 87. Bf5 Rc8 88. Bg4 Qd5 89. Be2 Bc4 90. Rb1 Qd4 91. Rc1 Bd5 92. Rb1 Be4 93. Rc1 Qd5 94. Rb1 Bg2 95. Bb4 Rb8 96. Nb3 Rc8 97. Nd4 Rb8 98. Bc5 Rc8 99. Nf3 Rb8 100. N3h2 Rc8 101. Qg4 Rb8 102. Qh3 Qe4 103. Rc1 Qg4 104. Rb1 Qf3 105. Rc1 Ba5 106. Rb1 Bb4 107. c3 Rc8 108. e4 Rb8 109. e5 Rc8 110. d4 Rb8 111. d5 Rc8 112. c4 a5 113. Rc1 a4 114. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_32"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qd5 25. Rg1 Qe5 26. b3 Rg8 27. Bb2 Rf8 28. Ba3 d6 29. Rf1 Bd7 30. Rg1 Bc6 31. Rf1 Bb5 32. Rg1 Ba6 33. c4 Rg8 34. c5 Rf8 35. c6 Rg8 36. f3 Rf8 37. Qc4 Qb5 38. Bc5 Qb4 39. Bd4 Bb5 40. Re4 Rg8 41. Be5 Rf8 42. Bg3 Ne5 43. Bg6 Rf4 44. Qc5 Bc4 45. Rd4 Bd5 46. Rc4 Be4 47. Qd4 Bf5 48. Rc5 Bg4 49. Bf5 Bh5 50. Rf1 Qb5 51. Rg1 Neg6 52. Qe5 Rd4 53. Rf1 Rd5 54. Rg1 Qc4 55. Rf1 Qe2 56. Bg4 Nf4 57. Rg1 Bg6 58. Rf1 Be4 59. Rg1 Nfg6 60. Bf5 Bc2 61. Be4 Rd4 62. Bd5 Rg8 63. Bc4 Rd5 64. Bd3 Rf8 65. Rc4 Rg8 66. Qe4 Rd4 67. Rf1 Bf4 68. Ng5 Rf8 69. Qd5 Rg8 70. Ne4 Rf8 71. Nc5 Rg8 72. Qe4 Rf8 73. Nd7 Rg8 74. Rc5 Rf8 75. Rb5 Rg8 76. Rb6 Rf8 77. Ra6 Rg8 78. Ra8 Rf8 79. Re8 Rg8 80. Qd5 Rf8 81. Qb5 Rg8 82. Qa6 Rf8 83. Qa8 Rg8 84. Qc8 Rd5 85. Rg1 Rb5 86. Rf1 Rb6 87. Rg1 Ra6 88. Rf1 Ra8 89. Rg1 Bg5 90. Be5 Rf8 91. Bd4 Rg8 92. Bc5 Nf4 93. Rf1 Nhg6 94. Rg1 Ne5 95. Rf1 Nfg6 96. Rg1 Nh4 97. Rf1 Nf5 98. Rg1 Nd4 99. Rf1 Bh4 100. Rg1 Ng6 101. Rf1 Nf4 102. Rg1 Nh5 103. Rf1 f6 104. b4 f5 105. h3 Rf8 106. Rb1 Rg8 107. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_33"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Rb1 Rb8 28. g3 Rc8 29. Bg2 Rb8 30. Bh3 e6 31. Rc1 Be7 32. Rb1 Bf6 33. Rc1 Bg5 34. Rb1 Bh6 35. g4 Rc8 36. g5 Rb8 37. g6 Rc8 38. f3 Rb8 39. c3 e5 40. Rc1 e4 41. Rb1 e3 42. Qf4 Qg5 43. Bf5 Qg4 44. Be4 Bg5 45. Rd4 Rc8 46. Bd5 Rb8 47. Bb3 Nd5 48. Bb6 Rc4 49. Qf5 Bf4 50. Re4 Be5 51. Rf4 Bd4 52. Qe4 Bc5 53. Rf5 Bb4 54. Bc5 Ba5 55. Rc1 Qg5 56. Rb1 Ndb6 57. Qd5 Re4 58. Rc1 Re5 59. Rf4 Rc8 60. Qd4 Rb8 61. Bd5 Rc8 62. Be4 Rb8 63. Bf5 Rc8 64. Bg4 Rb8 65. Qd5 Rc8 66. Rf5 Rb8 67. Bh3 Rc8 68. Bf1 Bc4 69. Rf4 Rb8 70. Qd4 Bd5 71. Rb1 Be4 72. Rc1 Bf5 73. Rb1 Bg4 74. Qd5 Rc8 75. Rf5 Bh3 76. Rc1 Bg2 77. Rb1 Bh1 78. Rc1 Qg4 79. Rb1 Qh3 80. Rf4 Rb8 81. Qd4 Re4 82. Bb4 Nc4 83. Rc1 Nab6 84. Rb1 Nd5 85. Rc1 Ncb6 86. Rb1 Nf6 87. Rc1 Ng8 88. Nb5 Rc8 89. Qe5 Rb8 90. Nd4 Rc8 91. Nf5 Rb8 92. Qd4 Rc8 93. Ne7 Rb8 94. Nd5 Rc8 95. Nf6 Rb8 96. Ne8 Rc8 97. Bc5 Rb8 98. Rf5 Rc8 99. Qd5 Rb8 100. Bd4 Rc8 101. Be5 Rb8 102. Bf4 Rc8 103. Bg5 Rb8 104. Qd4 Rc8 105. Rf4 Rb8 106. Be7 Rc8 107. Qe5 Rb8 108. Qf5 Rc8 109. Qe6 Nd5 110. Rb1 Ndf6 111. Rc1 Re5 112. Rb1 Rb5 113. Rc1 c6 114. Rf5 Rb8 115. Rc5 Rb4 116. Rb1 Rd4 117. Rc1 Rg4 118. Rb1 Bb6 119. Rb5 Bd4 120. Rc1 Be5 121. Rb1 Bf4 122. Rc1 Bg5 123. Rc5 Rc8 124. f4 Rb8 125. f5 Rc8 126. d4 Rb8 127. c4 Rc8 128. a4 Rb8 129. a5 Rc8 130. Re1 Rb8 131. Nac7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_34"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qd4 Rg8 27. Qe4 b6 28. Rg1 Bb7 29. Rf1 Ba6 30. b3 Rf8 31. Bb2 Rg8 32. Ba3 c5 33. Rg1 c4 34. Rf1 c3 35. Rg1 f6 36. d3 Qc5 37. Qb4 Bc4 38. Qb5 Bd5 39. Bb4 Re5 40. Rf1 Be4 41. Rg1 Bg6 42. Ne4 Bg3 43. Rf5 Qc4 44. Bc5 Rd5 45. Bd4 Rc5 46. Be5 Qd5 47. Bf4 Rc4 48. Bg5 Bf4 49. Bh4 Rf8 50. Qb4 Rg8 51. Neg3 Qe4 52. Rd5 Rf8 53. Rd4 Rg8 54. Bf5 Rc5 55. Rf1 Qe5 56. Be4 Rf8 57. Bd5 Rg8 58. Bc4 Rf8 59. Bb5 Qe4 60. Rg1 Rc4 61. Ba6 Rc5 62. Rf1 Rcc8 63. Rg1 Rb8 64. Rd5 Qd4 65. Ne4 Rg8 66. Nhg3 Rgf8 67. Nf5 Rg8 68. Neg3 Qe4 69. Nd4 Rgf8 70. Nb5 Rg8 71. Rd4 Rgf8 72. Nc7 Rg8 73. Na8 Rgf8 74. Qc5 Rg8 75. Qc8 Rf8 76. Rd5 Bg5 77. Nf5 Rg8 78. Bg3 Rf8 79. Be5 Rg8 80. Bd4 Rf8 81. Bc5 Rg8 82. Ng3 Rf8 83. Rd4 Bf4 84. Bd6 Qe5 85. Rd5 Bg5 86. Nf5 Rg8 87. Nd4 Rf8 88. Ne2 Rg8 89. Nc1 Bf4 90. Rf1 Qe4 91. Rg1 Be5 92. Rf1 Bd4 93. Rg1 Bc5 94. Rf1 Bb4 95. Rg1 Qe5 96. Rf1 Ba3 97. Rg1 Bb2 98. Rd4 Rf8 99. Rg4 Be4 100. Rg6 Nf5 101. Rf1 Nh4 102. Rg1 Qg5 103. Rf1 Bf5 104. f3 b5 105. e4 Rg8 106. e5 Rf8 107. f4 Rd8 108. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_35"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Qf5 29. Rb1 Qe5 30. Rc1 Qd5 31. Rb1 g6 32. Rc1 Bg7 33. Rb1 Bh6 34. e3 Rb8 35. Be2 Rc8 36. Bf3 Rb8 37. Bg4 Rc8 38. Bh3 e6 39. f3 Qf5 40. Qg4 Bf4 41. Qg5 Be5 42. Bg4 Rd5 43. Rc1 Bd4 44. Rb1 Bb6 45. Nd4 Bb3 46. Rc5 Qf4 47. Bf5 Re5 48. Be4 Rf5 49. Bd5 Qe5 50. Bc4 Rf4 51. Bb5 Bc4 52. Ba4 Rb8 53. Qg4 Rc8 54. Ndb3 Qd4 55. Re5 Rb8 56. Re4 Rc8 57. Bb5 Rb8 58. Be8 Rc8 59. Qg5 Rb8 60. Qe5 Rc8 61. Qh8 Rb8 62. Bc5 Nb4 63. Rc1 Nd5 64. Bb4 Ne7 65. Re5 Qe4 66. Nd4 Rc8 67. Nab3 Rb8 68. Nc5 Rc8 69. Ndb3 Qd4 70. Ne4 Rb8 71. Ng5 Rc8 72. Re4 Rb8 73. Nh7 Bd5 74. Rb1 Bc6 75. Rc1 Rf5 76. Rb1 Qd5 77. Re5 Rc8 78. Bc5 Rb8 79. Re4 Rc8 80. Bb4 Bd4 81. Rc1 Be5 82. Rb1 Bf4 83. Bc5 Rb8 84. Re5 Bg3 85. Rc1 Bf2 86. Re4 Rc8 87. Rg4 Rb8 88. Rg3 Rc8 89. Rh3 Rb8 90. Rhh1 Rc8 91. Rhd1 Qe4 92. Rb1 Qg4 93. Rbc1 Qh3 94. Rb1 Qh1 95. Rbc1 Qe1 96. Bd4 Rb8 97. Nc5 Rc8 98. Ne4 Rb8 99. Bc5 Rc8 100. Ng3 Rb8 101. Nf1 Rf4 102. Rb1 Rg4 103. Rbc1 Rg3 104. Rb1 Rh3 105. Rbc1 Rh2 106. Bd4 Rc8 107. c3 g5 108. Rb1 g4 109. Rbc1 e5 110. Rb1 e4 111. c4 a5 112. Rbc1 a4 113. Rb1 Nc2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_36"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. a4 a5 2. e3 e6 3. Nf3 Nf6 4. Be2 Be7 5. O-O O-O 6. Kh1 Kh8 7. Nh4 Nd5 8. Nf5 Nf4 9. Nh6 Ng6 10. Bd3 Bg5 11. Bf5 Qe7 12. Qe2 Qc5 13. Qd3 Qe5 14. Nc3 Nc6 15. Ne2 Nd4 16. Nf4 Nf3 17. Nh3 Nfh4 18. Ra3 Ra6 19. Rb3 Rc6 20. Rb4 Rc4 21. Qc3 Rg4 22. Rf4 Qd5 23. Qd4 Qc5 24. Qe4 Qe5 25. Rg1 Rg8 26. b3 Rf8 27. Bb2 Rg8 28. Ba3 d6 29. Rf1 Bd7 30. Rg1 Bc6 31. Rf1 Bb5 32. Rg1 Ba6 33. b4 Rf8 34. b5 Rg8 35. b6 Rf8 36. c3 Rg8 37. d3 Rf8 38. Qc4 Qb5 39. Bc5 Qb4 40. Bd4 Bb5 41. Re4 Rg8 42. Be5 Rf8 43. Bg3 Ne5 44. Bg6 Rf4 45. Qc5 Bc4 46. Rd4 Bd5 47. Rc4 Be4 48. Qd4 Bf5 49. Rc5 Bg4 50. Bf5 Bh5 51. Rf1 Qb5 52. Rg1 Neg6 53. Qe5 Rd4 54. Rf1 Rd5 55. Rg1 Nf4 56. Rf1 Ne2 57. Rg1 Bf4 58. Ng5 Rg8 59. Ne4 Bg5 60. Nd2 Rf8 61. Be4 Rd4 62. Bd5 Rg8 63. Bc4 Rd5 64. Bb3 Rf8 65. Bc2 Rd4 66. Rf1 Bg6 67. Rg1 Be4 68. Rf1 Bd5 69. Rg1 Bc4 70. Rf1 Rd5 71. Rg1 Ba2 72. Rc4 Rg8 73. Qe4 Rf8 74. Be5 Rg8 75. Bd4 Rf8 76. Bc5 Rg8 77. Bb4 Rf8 78. Qe5 Rg8 79. Rc5 Rf8 80. Ba3 Rg8 81. Rc4 Qb4 82. Qe4 Rd4 83. Rf1 Bf4 84. Qd5 Rf8 85. Qb5 Rg8 86. Qa6 Rf8 87. Qa7 Rg8 88. Qb8 Bg5 89. Rg1 Ng6 90. Rf1 Ne5 91. Rg1 Bf4 92. Rf1 Nc6 93. Rg1 Na7 94. Rf1 Rd5 95. Rg1 Rg5 96. Rc5 Rf8 97. Rf5 Qb5 98. Rf1 Qe5 99. Rg1 Qe4 100. Re5 Rg8 101. Rc5 Re5 102. Rf1 Rd5 103. Rg1 Be5 104. Rf1 Qf4 105. Rg1 Qg3 106. Rf1 f6 107. c4 Rf8 108. d4 f5 109. h4 Rg8 110. h5 Rf8 111. Rb1 Rg8 112. Nf7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_37"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. h4 h5 2. d3 d6 3. Nc3 Nc6 4. Bf4 Bf5 5. Qd2 Qd7 6. O-O-O O-O-O 7. Kb1 Kb8 8. Ka1 Ka8 9. Rc1 Rc8 10. Na4 Ne5 11. Nc5 Nc4 12. Na6 Nb6 13. Be3 Qe6 14. Bc5 Qd5 15. Qe3 Bd7 16. Nf3 Bb5 17. Ne5 Nf6 18. Nc4 Ne4 19. Na3 Nc3 20. Rh3 Nca4 21. Rg3 Rh6 22. Rg4 Rf6 23. Qf3 Rf4 24. Qe3 Rb4 25. Rc4 Qe5 26. Qd4 Qd5 27. Rb1 Qf5 28. Rc1 Qe5 29. Rb1 Qd5 30. e3 Rb8 31. Be2 Rc8 32. Bf3 Rb8 33. Bg4 Rc8 34. Bh3 g6 35. Rc1 Bg7 36. Rb1 Bh6 37. f4 Rb8 38. f5 Rc8 39. f6 g5 40. Rc1 g4 41. Rb1 g3 42. Rc1 e6 43. Qf4 Qg5 44. Bf5 Qg4 45. Be4 Bg5 46. Rd4 Rb8 47. Bd5 Rc8 48. Bb3 Nd5 49. Bb6 Rc4 50. Qf5 Bf4 51. Re4 Be5 52. Rf4 Bd4 53. Qe4 Bc5 54. Rf5 Bb4 55. Bc5 Ba5 56. Rb1 Qg5 57. Rc1 Ndb6 58. Qd5 Re4 59. Rb1 Re5 60. Rc1 Bc4 61. Rf4 Rb8 62. Qd4 Bd5 63. Rb1 Be4 64. Rc1 Bf5 65. Rb1 Bg4 66. Qd5 Rc8 67. Rf5 Bh3 68. Qe4 Nc4 69. Rc1 Nab6 70. Rb1 Nd5 71. Rc1 Nf4 72. Rb1 Nb6 73. Qd5 Ne2 74. Rc1 Qf4 75. Rb1 Qf2 76. Nc4 Rb8 77. Bd4 Bb4 78. Na5 Rc8 79. Bc4 Rb8 80. Nb3 Rc8 81. Nbc5 Rb8 82. Ne4 Ba5 83. Bb3 Rc8 84. Bc5 Rb8 85. Nc3 Rc8 86. Rf4 Rb8 87. Rf3 Rc8 88. Qd4 Re4 89. Bb4 Rb8 90. Qe5 Rc8 91. Qg5 Rb8 92. Qg8 Rc8 93. Qe8 Rb8 94. Qd7 Re5 95. Bd5 Rc8 96. Be4 Rb8 97. Bf5 Re4 98. Bh7 Re5 99. Rc1 Rg5 100. Rb1 Rgg8 101. Rc1 Nc4 102. Rb1 Bb6 103. Rc1 Bd4 104. Rb1 Be5 105. Rc1 Bf4 106. Rb1 Bg5 107. Rc1 Nb6 108. Rb1 Na4 109. Ba5 Rbc8 110. Bb6 c6 111. e4 Rb8 112. e5 d5 113. Rc1 c5 114. a3 Rbc8 115. Rf1 Rb8 116. Nc7# 1-0
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_38"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nc3 a6 2. Nb1 a5 3. a4 e6 4. e3 Nf6 5. Nf3 Be7 6. Be2 O-O 7. O-O Kh8 8. Kh1 Nh5 9. Nd4 Nf4 10. Nf5 Nh3 11. Ng3 Bd6 12. Bg4 Bf4 13. Qe2 Qe7 14. Qc4 Qd6 15. Qe4 Nc6 16. Nc3 Ne7 17. Nd5 Nf5 18. Nf6 Nh6 19. Nfh5 Ra6 20. Ra3 Rb6 21. Rc3 Rb5 22. Rc5 Qc6 23. Rg5 Rf5 24. Qd4 Qd5 25. Qc4 Qe5 26. Qe4 Qc5 27. Rg1 Qd5 28. Rf1 Qe5 29. Rg1 b6 30. Rf1 Bb7 31. Rg1 Ba6 32. b3 Rg8 33. Bb2 Rf8 34. Ba3 d6 35. Rf1 f6 36. d3 Qc5 37. Qb4 Bc4 38. Qb5 Bd5 39. Bb4 Re5 40. Rg1 Be4 41. Rf1 Bg6 42. Ne4 Bg3 43. Rf5 Qc4 44. Bc5 Rd5 45. Bd4 Rc5 46. Be5 Qd5 47. Bf4 Rc4 48. Bg5 Bf4 49. Bh4 Rg8 50. Qb4 Rf8 51. Neg3 Qe4 52. Rd5 Qd4 53. Ne4 Rg8 54. Nhg3 Rf8 55. Nf5 Rg8 56. Neg3 Qe4 57. Nd4 Rf8 58. Nb5 Rg8 59. Rd4 Rf8 60. Na7 Qd5 61. Ne4 Rg8 62. Nc5 Qe4 63. Na6 Rf8 64. Bf5 Rc5 65. Rg1 Qe5 66. Be4 Rg8 67. Bd5 Rf8 68. Bc4 Rg8 69. Bb5 Qe4 70. Rf1 Rc4 71. Bc6 Rc5 72. Qb5 Qe5 73. Rd5 Bg5 74. Qb4 Rf8 75. Qd4 Rg8 76. Qa1 Nf5 77. Rg1 Nd4 78. Rf1 Ne2 79. Rg1 Qd4 80. Rf1 Qb4 81. Rg1 Qd2 82. Rf1 Bf4 83. Rg1 Rc4 84. Rf1 Be5 85. Rg1 Bd4 86. Rf1 Bc5 87. Rg1 Bb4 88. Rf1 Rc5 89. Rg1 Ba3 90. Rd4 Rf8 91. Rg4 Rc4 92. Rf1 Rf4 93. Rg1 Be4 94. Rf1 Bd5 95. Rg1 Bc4 96. Rf1 Bb5 97. Bg5 Rg8 98. Rh4 Rg4 99. Rg1 Rg3 100. Rf4 Rf8 101. f3 Rg8 102. b4 Rf8 103. d4 Rg8 104. e4 Rf8 105. e5 f5 106. Rf1 h5 107. Rg1 h4 108. Rf1 Rd8 109. Rg1 Nf2# 0-1
+
+[Event "SA-42 Hostile Track A Stress: hostile_rand_39"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "0-1"]
+
+1. Nf3 h6 2. Ng1 h5 3. h4 d6 4. d3 Nc6 5. Nc3 Bf5 6. Bf4 Qd7 7. Qd2 O-O-O 8. O-O-O Kb8 9. Kb1 Ka8 10. Ka1 Rc8 11. Rc1 Na5 12. Ne4 Nc4 13. Nc5 Na3 14. Nb3 Be6 15. Qe3 Bc4 16. Qd4 Qe6 17. Bd2 Nf6 18. Bb4 Ne4 19. Nf3 Nc5 20. Ne5 Na6 21. Nc6 Rh6 22. Nca5 Rg6 23. Rh3 Rg5 24. Rf3 Qf6 25. Rf5 Qe6 26. Rb5 Rc5 27. Qe4 Qd5 28. Qd4 Rb8 29. Rb1 g6 30. Rc1 Bg7 31. Rb1 Bh6 32. e3 Rc8 33. Be2 Rb8 34. Bf3 Rc8 35. Bg4 Rb8 36. Bh3 g5 37. Rc1 g4 38. Rb1 g3 39. Rc1 c6 40. Rb1 Qf5 41. Qg4 Bf4 42. Qg5 Be5 43. Bg4 Rd5 44. Rc1 Bd4 45. Rb1 Bb6 46. Nd4 Bb3 47. Rc5 Qf4 48. Bf5 Re5 49. Be4 Rf5 50. Bd5 Qe5 51. Bc4 Rf4 52. Bb5 Bc4 53. Ba4 Rc8 54. Qg4 Rb8 55. Ndb3 Qd4 56. Re5 Rc8 57. Re4 Rb8 58. Qg5 Rc8 59. Qf6 Qe5 60. Rc1 Qg5 61. Rb1 Qg6 62. Rc1 Rf5 63. Re5 Bb5 64. Bc5 Rb8 65. Bd4 Nc5 66. Rb1 Ne4 67. Bc5 Nd2 68. Rc1 Nf3 69. Rb1 Ne1 70. Rc1 Bc4 71. Rb1 Rf4 72. Rc1 Bd5 73. Rb1 Be4 74. Rc1 Bf5 75. Rb1 Bg4 76. Rc1 Rf5 77. Rb1 Be2 78. Rc1 Bf1 79. Bb4 Rc8 80. Nc5 Rb8 81. Nab3 Rc8 82. Nd4 Rb8 83. Ncb3 Rc8 84. Bc5 Rb8 85. Nf3 Rc8 86. Ng1 Rf4 87. Nd4 Rb8 88. Bb3 Rc8 89. Bc4 Rb8 90. Nb3 Rc8 91. Bd5 Rb8 92. Be4 Rc8 93. Bf5 Rb8 94. Bg4 Rf5 95. Bf3 Rc8 96. Re4 Rb8 97. Rb4 Rf4 98. Rb1 Rc4 99. Bd4 Rc8 100. Nc5 Rb8 101. Na6 Rc8 102. Ra4 Rb8 103. Nb4 Rc8 104. Nd5 Rb8 105. Nf4 Rc8 106. Be5 Rb8 107. Ra5 Bc5 108. Rc1 Rb4 109. Rb1 Rb6 110. Rc1 Bb4 111. c3 Ra6 112. e4 d5 113. d4 c5 114. Rb1 Nac2# 0-1
+

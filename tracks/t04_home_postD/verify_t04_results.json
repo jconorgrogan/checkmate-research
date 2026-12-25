@@ -1,0 +1,125 @@
+{
+  "chess_version": "2.0.0",
+  "vleft_total": 28216,
+  "pos_total": 28038,
+  "unreachable_parents": 178,
+  "quiet_replies_total": 477555,
+  "forced_checks_total": 14134,
+  "forced_checks_reach": 14010,
+  "direct_captures_total": 84931,
+  "direct_captures_loses_rights": 7846,
+  "direct_by_minp": {
+    "direct_minp_12": 3582,
+    "direct_minp_13": 38230,
+    "direct_minp_14": 1157,
+    "direct_minp_15": 41606,
+    "direct_minp_16": 356
+  },
+  "direct_by_minp_reach": {
+    "direct_minp_reach_12": 3582,
+    "direct_minp_reach_13": 37919,
+    "direct_minp_reach_14": 1157,
+    "direct_minp_reach_15": 41517,
+    "direct_minp_reach_16": 356
+  },
+  "direct_13p_total": 38230,
+  "direct_13p_reach": 37919,
+  "direct_13p_unreach": 311,
+  "direct_13p_forced3": 9457,
+  "direct_13p_forced3_reach": 9423,
+  "direct_13p_closed_remove": 28773,
+  "direct_13p_closed_remove_stationary": 21625,
+  "direct_13p_closed_remove_nonstat": 7148,
+  "direct_13p_distinct_total": 25915,
+  "direct_13p_distinct_reach": 25638,
+  "direct_13p_distinct_only_unreach": 277,
+  "direct_13p_sub": {
+    "L_rank5_isD=True": 56,
+    "L_rank6_isD=False": 280,
+    "L_rank6_isD=True": 56,
+    "U_rank2_isD=False": 29802,
+    "U_rank3_isD=False": 6576,
+    "U_rank3_isD=True": 1072,
+    "U_rank4_isD=True": 388
+  },
+  "direct_13p_fide": {
+    "depth0_nxp_clk0": 626,
+    "depth0_remove_clk0": 27506,
+    "depth1_kf2_clk<=1": 626,
+    "forced3": 9457,
+    "unreach_clk>0": 15
+  },
+  "direct_13p_fide_reach": {
+    "depth0_nxp_clk0": 374,
+    "depth0_remove_clk0": 27506,
+    "depth1_kf2_clk0": 180,
+    "depth1_kf2_clk1": 436,
+    "depth1_kf2_clk<=1": 616,
+    "forced3": 9423
+  },
+  "direct_13p_fide_unreach_distinct_targets": 15,
+  "forced_replies_total": 24654,
+  "forced_replies_loses_rights": 800,
+  "forced_by_minp": {
+    "forced_minp_12": 2341,
+    "forced_minp_13": 5198,
+    "forced_minp_14": 14287,
+    "forced_minp_15": 2828
+  },
+  "forced_13p_total": 5198,
+  "forced_13p_reach": 5150,
+  "forced_13p_unreach": 48,
+  "forced_13p_distinct_total": 3999,
+  "forced_13p_distinct_reach": 3951,
+  "forced_13p_distinct_only_unreach": 48,
+  "forced_13p_sub": {
+    "ClassA_Z->X_f7e6_g2f3": 663,
+    "ClassA_Z->X_f7g6_e2f3": 1680,
+    "ClassB_Y->W_f7e6_e2d3": 784,
+    "ClassB_Y->W_h7g6_g2f3": 2071
+  },
+  "forced_13p_fide": {
+    "depth0_2cap_clk0": 5177,
+    "unreach_clk1": 21
+  },
+  "forced_13p_fide_reach": {
+    "depth0_2cap_clk0": 5150
+  },
+  "forced_13p_fide_unreach_distinct_targets": 21,
+  "grand_total_13p_branches": 43428,
+  "grand_total_13p_reach_branches": 43069,
+  "grand_total_closed_no_autodraw": 43428,
+  "grand_total_surviving_residuals_no_autodraw": 0,
+  "grand_total_surviving_residuals_fide_reachable": 0,
+  "cert_metrics": {
+    "direct_remove": {
+      "targets": 25915,
+      "full_games": 51830,
+      "max_mid_clk": 39,
+      "max_rep": 2,
+      "max_len": 52
+    },
+    "direct_nxp_fide": {
+      "targets": 626,
+      "full_games": 1252,
+      "max_mid_clk": 20,
+      "max_rep": 1,
+      "max_len": 36
+    },
+    "direct_kf2_fide": {
+      "targets": 626,
+      "full_games": 1252,
+      "max_mid_clk": 38,
+      "max_rep": 2,
+      "max_len": 53
+    },
+    "forced13_2cap": {
+      "targets": 3999,
+      "full_games": 7998,
+      "max_mid_clk": 30,
+      "max_rep": 1,
+      "max_len": 43
+    }
+  },
+  "elapsed_seconds": 34.24
+}

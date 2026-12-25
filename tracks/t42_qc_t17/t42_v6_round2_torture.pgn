@@ -1,0 +1,60 @@
+[Event "SA-42 Round-2: R1_4_SIMULTANEOUS_CORNER_DOORS"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. c3 c6 2. f3 f6 3. Na3 Qa5 4. Nh3 Qh5 5. Kf2 Qh4+ 6. Ke3 Qg3 7. Kd3 Qf2 8. Kc2 Qg1 9. Kb1 Nh6 10. Qa4 Kf7 11. Qh4 Kg8 12. Qh5 Na6 13. Nb5 Nb4 14. Nd6 Na6 15. Ne8 Nb4 16. Ng5 Nf5 17. Qf7# 1-0
+
+[Event "SA-42 Round-2: R2_WN_on_a1_checker_with_Ra1_on_b1"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. c4 e6 2. Nc3 Ke7 3. Rb1 Kd6 4. Na4 Ke5 5. e3 Ke4 6. g3 Na6 7. Bh3 Kd3 8. Qg4 Nb8 9. Ne2 Kc2 10. Nc5 Na6 11. Nb3 Nb8 12. Nc3 Na6 13. O-O Nb8 14. Rd1 Na6 15. Bf1 Nb8 16. Be2 Na6 17. Na1# 1-0
+
+[Event "SA-42 Round-2: R3_WBl_on_g8_single_diag_mate"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. e4 f6 2. d4 d6 3. Bc4 Nh6 4. Nf3 Nf5 5. Bf7+ Kd7 6. Bg8 c6 7. Nc3 Kc7 8. O-O Nd7 9. Qd3 Kb8 10. Nb5 Qe8 11. Qa3 Nh6 12. Qa5 Ng4 13. Qc7# 1-0
+
+[Event "SA-42 Round-2: R4_BQ_on_b1_a2b2d2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Na3 c6 2. c3 Qa5 3. e3 Qc5 4. Be2 Qc4 5. Nf3 Qd3 6. O-O Qc2 7. Nb5 Qb1 8. Ng5 e6 9. Re1 Ne7 10. Rf1 Ng6 11. Re1 Be7 12. Rf1 O-O 13. Re1 Kh8 14. Rf1 f6 15. Re1 Rg8 16. Nf7# 1-0
+
+[Event "SA-42 Round-2: R5_BBl_on_b1_a2b2d2_home"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. Na3 d6 2. c3 Bf5 3. e3 Bd3 4. Be2 Bc2 5. Nf3 Bb1 6. O-O e6 7. Nb5 Ne7 8. Ng5 Nec6 9. Re1 Be7 10. Rf1 O-O 11. Re1 Kh8 12. Rf1 f6 13. Re1 Rg8 14. Nf7# 1-0
+
+[Event "SA-42 Round-2: R6_BOTH_KINGS_WK_b1_BK_b8_same_inner_file"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+
+1. c3 c6 2. Na3 Na6 3. e3 Nc7 4. Ke2 Nd5 5. Kd3 Ndf6 6. Kc2 e6 7. Kb1 Qe7 8. Nh3 Kd8 9. Ng5 Kc7 10. Qa4 Kb8 11. Qa5 Nh6 12. Nb5 Nhg4 13. Qc7# 1-0
+

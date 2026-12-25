@@ -1,0 +1,6 @@
+case=0
+tag=01
+mv=e2e3
+fen=NrbqkbN1/p1pppppr/1p5p/8/8/4P2n/PPPP1PPP/R1BQKBnR b Q - 0 1
+orig_starter=0
+orig_mvs=b1a3 g8f6 a1b1 f6e4 g1f3 e4g5 f3e5 g5h3 e5g4 h3g1 a3b5 b8a6 b5d4 h8g8 d4f5 g8h8 g4h6 a6b8 h6g8 b8c6 f5h6 c6a5 h2h3 a5b3 h1h2 b3a1 b2b3

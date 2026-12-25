@@ -1,0 +1,822 @@
+[
+ [
+  0,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkbr1/pp1ppppp/1p6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  13,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kb1r/ppqppppp/1p6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  26,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/pp1pppp1/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  39,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "1rbq1b1r/ppNppkpp/1p3p2/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  40,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/pp1pp1pp/1p3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  53,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/1p1ppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  66,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkbr1/1p1ppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  79,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kb1r/1pqppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  92,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb1r/1p1pppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  105,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "1rbq1b1r/1pNppkpp/pp3p2/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  106,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb1r/1p1pp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  119,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1bqkbr1/rp1ppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  132,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1b1kb1r/rpqppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  145,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1bqkb1r/rp1pppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  158,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "2bq1b1r/rpNppkpp/pp3p2/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  159,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1bqkb1r/rp1pp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  172,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb1r/pp1ppppp/1p6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  185,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kbr1/ppqppppp/1p6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  198,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkbr1/pp1pppp1/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  211,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "1rbq1br1/ppNppkpp/1p3p2/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  212,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkbr1/pp1pp1pp/1p3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  225,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kbr1/1pqppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  238,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkbr1/1p1pppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  251,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "1rbq1br1/1pNppkpp/pp3p2/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  252,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkbr1/1p1pp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  265,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1bqkb1r/rp1ppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  278,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1b1kbr1/rpqppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  291,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1bqkbr1/rp1pppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  304,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "2bq1br1/rpNppkpp/pp3p2/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  305,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1bqkbr1/rp1pp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  318,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb2/pp1ppppr/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  331,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kb1r/ppqpppp1/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  344,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "1rbq1b1r/ppNppkp1/1p3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  345,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb1r/pp1pp1p1/1p3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  358,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb2/1p1ppppr/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  371,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kb1r/1pqpppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  384,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "1rbq1b1r/1pNppkp1/pp3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  385,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/1p1pp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  398,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1bqkb2/rp1ppppr/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  411,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1b1kb1r/rpqpppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  424,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "2bq1b1r/rpNppkp1/pp3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  425,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1bqkb1r/rp1pp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  438,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kbr1/ppqpppp1/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  451,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "1rbq1br1/ppNppkp1/1p3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  452,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkbr1/pp1pp1p1/1p3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  465,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kbr1/1pqpppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  478,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "1rbq1br1/1pNppkp1/pp3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  479,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkbr1/1p1pp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  492,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1b1kbr1/rpqpppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  505,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "2bq1br1/rpNppkp1/pp3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  506,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1bqkbr1/rp1pp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  519,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kb2/ppqppppr/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  532,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "1rbq1b2/ppNppkpr/1p3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  533,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb2/pp1pp1pr/1p3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  546,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kb2/1pqppppr/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  559,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "1rbq1b2/1pNppkpr/pp3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  560,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb2/1p1pp1pr/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  573,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1b1kb2/rpqppppr/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  586,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "2bq1b2/rpNppkpr/pp3p1p/8/8/6P1/PPPPPPP1/R1BQKBRn w Q - 2 3"
+ ],
+ [
+  587,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1bqkb2/rp1pp1pr/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Q - 0 2"
+ ],
+ [
+  600,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kb1r/ppqppppp/1p6/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  613,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/pp1pppp1/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  626,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/pp1pp1pp/1p3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  639,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/1p1ppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  652,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kb1r/1pqppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  665,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb1r/1p1pppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  678,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb1r/1p1pp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  691,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1b1kb1r/rpqppppp/pp6/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  704,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1bqkb1r/rp1pppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  717,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1bqkb1r/rp1pp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  730,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kb1r/ppqpppp1/1p5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  743,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrbqkb1r/pp1pp1p1/1p3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  756,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kb1r/1pqpppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  769,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrbqkb1r/1p1pp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  782,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1b1kb1r/rpqpppp1/pp5p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  795,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1bqkb1r/rp1pp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  808,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kb1r/ppqpp1pp/1p3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  821,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kb1r/1pqpp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  834,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "N1b1kb1r/rpqpp1pp/pp3p2/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  847,
+  50,
+  41,
+  15,
+  22,
+  true,
+  false,
+  "Nrb1kb1r/ppqpp1p1/1p3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  860,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "Nrb1kb1r/1pqpp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ],
+ [
+  873,
+  50,
+  41,
+  15,
+  22,
+  false,
+  true,
+  "N1b1kb1r/rpqpp1p1/pp3p1p/8/6P1/8/PPPPPPP1/R1BQKBRn b Qk - 0 2"
+ ]
+]

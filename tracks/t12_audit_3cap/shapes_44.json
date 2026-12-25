@@ -1,0 +1,2154 @@
+{
+  "00_0": {
+    "idx": 0,
+    "cat": "0",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 280571,
+    "min_plies": 7,
+    "max_plies": 8,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8h6",
+      "h2h4",
+      "h8g8",
+      "g1h3",
+      "g8h8",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkb1r/pppppppp/7n/8/3P3P/2N4N/PPP1PPP1/R1BQKB1R b KQq - 4 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "b3",
+      "e3",
+      "f3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "a3",
+      "b3",
+      "e3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "b3",
+      "e3",
+      "f3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a3",
+      "b3",
+      "e3",
+      "f3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 1
+  },
+  "01_1": {
+    "idx": 1,
+    "cat": "1",
+    "desc": "a1R c1B d1Q e1K f1B a2P b2P c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 3,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "g8h6",
+    "sample_moves": [
+      "g8h6",
+      "d2d4",
+      "h6f5",
+      "h2h4",
+      "f5g3",
+      "g1h3",
+      "g3h1",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkb1r/pppppppp/8/8/3P3P/2N4N/PPP1PPP1/R1BQKB1n b Qkq - 1 5",
+    "b_occ_r12_union": [
+      "h1"
+    ],
+    "b_occ_r14_union": [
+      "h1"
+    ],
+    "b_knights_r14_union": [
+      "h1"
+    ],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "g8f6",
+      "g8h6"
+    ],
+    "black_mat_variants": 1
+  },
+  "02_1": {
+    "idx": 2,
+    "cat": "1",
+    "desc": "a1R c1B d1Q e1K f1B a2P b2P c2P e2P f2P g2P h2R c3N h3N d4P h4P",
+    "count": 11231,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8h6",
+      "h2h4",
+      "h6g4",
+      "g1h3",
+      "g4h2",
+      "h1h2",
+      "h8g8",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkbr1/pppppppp/8/8/3P3P/2N4N/PPP1PPPR/R1BQKB2 b Qq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "e3",
+      "f3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "b4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "e3",
+      "f3",
+      "g3",
+      "a4",
+      "b4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "e3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 3
+  },
+  "03_1": {
+    "idx": 3,
+    "cat": "1",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P c3N f3P h3N d4P h4P",
+    "count": 1531,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "b8c6",
+      "h2h4",
+      "c6e5",
+      "g1h3",
+      "e5f3",
+      "g2f3",
+      "g8h6",
+      "b1c3"
+    ],
+    "sample_fen": "r1bqkb1r/pppppppp/7n/8/3P3P/2N2P1N/PPP1PP2/R1BQKB1R b KQkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "b4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8c6",
+      "c7c5",
+      "d7d5",
+      "d7d6",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 1
+  },
+  "04_1": {
+    "idx": 4,
+    "cat": "1",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4P",
+    "count": 3725,
+    "min_plies": 7,
+    "max_plies": 8,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8h6",
+      "h2h4",
+      "h6f5",
+      "g1h3",
+      "f5h4",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkb1r/pppppppp/8/8/3P3n/2N4N/PPP1PPP1/R1BQKB1R b KQkq - 1 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "e3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4",
+      "h4"
+    ],
+    "b_knights_r14_union": [
+      "b4",
+      "e4",
+      "g4",
+      "h4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "g3",
+      "f4",
+      "g4",
+      "h4"
+    ],
+    "b_pawns_r14_union": [
+      "e3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4",
+      "h4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 1
+  },
+  "05_1": {
+    "idx": 5,
+    "cat": "1",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4P g5P",
+    "count": 1560,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8f6",
+      "h2h4",
+      "f6e4",
+      "g1h3",
+      "e4g5",
+      "h4g5",
+      "h8g8",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkbr1/pppppppp/8/6P1/3P4/2N4N/PPP1PPP1/R1BQKB1R b KQq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4",
+      "h4"
+    ],
+    "b_knights_r14_union": [
+      "b4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "b4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "h4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 1
+  },
+  "06_1": {
+    "idx": 6,
+    "cat": "1",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 2138,
+    "min_plies": 7,
+    "max_plies": 8,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8f6",
+      "h2h4",
+      "f6d5",
+      "g1h3",
+      "d5c3",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkb1r/pppppppp/8/8/3P3P/2N4N/PPP1PPP1/R1BQKB1R b KQkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "b4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "g3",
+      "b4",
+      "f4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 5
+  },
+  "07_1": {
+    "idx": 7,
+    "cat": "1",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P h2P c3N h3N d4P",
+    "count": 46,
+    "min_plies": 6,
+    "max_plies": 6,
+    "sample_start": "d7d6",
+    "sample_moves": [
+      "d7d6",
+      "d2d4",
+      "c8h3",
+      "g1h3",
+      "g8h6",
+      "b1c3"
+    ],
+    "sample_fen": "rn1qkb1r/ppp1pppp/3p3n/8/3P4/2N4N/PPP1PPPP/R1BQKB1R b KQkq - 2 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "d7d5",
+      "d7d6"
+    ],
+    "black_mat_variants": 1
+  },
+  "08_1": {
+    "idx": 8,
+    "cat": "1",
+    "desc": "a1R c1B e1K f1B h1R a2P b2P c2P d2Q e2P f2P g2P c3N h3N d4P h4P",
+    "count": 8641,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8f6",
+      "h2h4",
+      "f6e4",
+      "g1h3",
+      "e4d2",
+      "d1d2",
+      "h8g8",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkbr1/pppppppp/8/8/3P3P/2N4N/PPPQPPP1/R1B1KB1R b KQq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "e3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "b4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "g3",
+      "b4",
+      "f4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "e3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 3
+  },
+  "09_1": {
+    "idx": 9,
+    "cat": "1",
+    "desc": "a1R c1B e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N d3Q h3N d4P h4P",
+    "count": 12944,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "b8c6",
+      "h2h4",
+      "c6e5",
+      "g1h3",
+      "e5d3",
+      "d1d3",
+      "g8h6",
+      "b1c3"
+    ],
+    "sample_fen": "r1bqkb1r/pppppppp/7n/8/3P3P/2NQ3N/PPP1PPP1/R1B1KB1R b KQkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "b3",
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "b4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "g3",
+      "a4",
+      "b4",
+      "f4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "b3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 3
+  },
+  "10_1": {
+    "idx": 10,
+    "cat": "1",
+    "desc": "c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 2,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "b8c6",
+    "sample_moves": [
+      "b8c6",
+      "d2d4",
+      "c6a5",
+      "h2h4",
+      "a5b3",
+      "g1h3",
+      "b3a1",
+      "b1c3"
+    ],
+    "sample_fen": "r1bqkbnr/pppppppp/8/8/3P3P/2N4N/PPP1PPP1/n1BQKB1R b Kkq - 1 5",
+    "b_occ_r12_union": [
+      "a1"
+    ],
+    "b_occ_r14_union": [
+      "a1"
+    ],
+    "b_knights_r14_union": [
+      "a1"
+    ],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "b8a6",
+      "b8c6"
+    ],
+    "black_mat_variants": 1
+  },
+  "11_2": {
+    "idx": 11,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B a2P b2P c2P e2P f2P g2P c3N h3R d4P h4P",
+    "count": 27804,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8h6",
+      "h2h4",
+      "d7d6",
+      "g1h3",
+      "c8h3",
+      "h1h3",
+      "h6g8",
+      "b1c3"
+    ],
+    "sample_fen": "rn1qkbnr/ppp1pppp/3p4/8/3P3P/2N4R/PPP1PPP1/R1BQKB2 b Qkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 4
+  },
+  "12_2": {
+    "idx": 12,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B a2P b2P c2P e2P f2P g2P h2R c3N h3N d4P",
+    "count": 92,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "e7e6",
+      "h2h4",
+      "f8d6",
+      "g1h3",
+      "d6h2",
+      "h1h2",
+      "d8h4",
+      "b1c3"
+    ],
+    "sample_fen": "rnb1k1nr/pppp1ppp/4p3/8/3P3q/2N4N/PPP1PPPR/R1BQKB2 b Qkq - 1 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "e4",
+      "h4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "h4"
+    ],
+    "b_pawns_r14_union": [
+      "e4",
+      "h4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c6",
+      "d7d5",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5"
+    ],
+    "black_mat_variants": 3
+  },
+  "13_2": {
+    "idx": 13,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B a2P b2P c2P e2P f2P g2P h2R c3N h3N d4P h4P",
+    "count": 35,
+    "min_plies": 10,
+    "max_plies": 10,
+    "sample_start": "d7d5",
+    "sample_moves": [
+      "d7d5",
+      "d2d4",
+      "d8d6",
+      "h2h4",
+      "c8h3",
+      "g1h3",
+      "d6h2",
+      "h1h2",
+      "g8f6",
+      "b1c3"
+    ],
+    "sample_fen": "rn2kb1r/ppp1pppp/5n2/3p4/3P3P/2N4N/PPP1PPPR/R1BQKB2 b Qkq - 2 6",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "c7c5",
+      "d7d5"
+    ],
+    "black_mat_variants": 2
+  },
+  "14_2": {
+    "idx": 14,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B g1N a2P b2P c2P d2P e2P f2P g2P c3N h4R",
+    "count": 2,
+    "min_plies": 6,
+    "max_plies": 6,
+    "sample_start": "e7e6",
+    "sample_moves": [
+      "e7e6",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "d8h4",
+      "h1h4"
+    ],
+    "sample_fen": "rnb1k1nr/pppp1ppp/4p3/8/1b5R/2N5/PPPPPPP1/R1BQKBN1 b Qkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "e7e5",
+      "e7e6"
+    ],
+    "black_mat_variants": 1
+  },
+  "15_2": {
+    "idx": 15,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B g1N a2P b2P c2P e2P f2P g2P c3N d4P h4R",
+    "count": 210,
+    "min_plies": 7,
+    "max_plies": 8,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "e7e6",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "d8h4",
+      "h1h4"
+    ],
+    "sample_fen": "rnb1k1nr/pppp1ppp/4p3/8/1b1P3R/2N5/PPP1PPP1/R1BQKBN1 b Qkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "b4",
+      "e4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "a3",
+      "b4"
+    ],
+    "b_pawns_r14_union": [
+      "e4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "g7g5",
+      "g7g6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 3
+  },
+  "16_2": {
+    "idx": 16,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B g1N h1R a2P c2P d2P e2P f2P g2P c3P h4P",
+    "count": 2,
+    "min_plies": 6,
+    "max_plies": 6,
+    "sample_start": "e7e6",
+    "sample_moves": [
+      "e7e6",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "b4c3",
+      "b2c3"
+    ],
+    "sample_fen": "rnbqk1nr/pppp1ppp/4p3/8/7P/2P5/P1PPPPP1/R1BQKBNR b KQkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "e7e5",
+      "e7e6"
+    ],
+    "black_mat_variants": 1
+  },
+  "17_2": {
+    "idx": 17,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B g1N h1R a2P c2P e2P f2P g2P c3P d4P h4P",
+    "count": 249,
+    "min_plies": 7,
+    "max_plies": 8,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "e7e6",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "b4c3",
+      "b2c3"
+    ],
+    "sample_fen": "rnbqk1nr/pppp1ppp/4p3/8/3P3P/2P5/P1P1PPP1/R1BQKBNR b KQkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "c4",
+      "e4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [
+      "c4",
+      "e4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 2
+  },
+  "18_2": {
+    "idx": 18,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B g1N h1R a2P c2P e2P f2P g2P h2P c3P d4P",
+    "count": 2,
+    "min_plies": 6,
+    "max_plies": 6,
+    "sample_start": "c7c6",
+    "sample_moves": [
+      "c7c6",
+      "d2d4",
+      "d8a5",
+      "b1c3",
+      "a5c3",
+      "b2c3"
+    ],
+    "sample_fen": "rnb1kbnr/pp1ppppp/2p5/8/3P4/2P5/P1P1PPPP/R1BQKBNR b KQkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "c7c5",
+      "c7c6"
+    ],
+    "black_mat_variants": 1
+  },
+  "19_2": {
+    "idx": 19,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2N g2P c3N d4P h4P",
+    "count": 416834,
+    "min_plies": 9,
+    "max_plies": 14,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8h6",
+      "h2h4",
+      "h6g4",
+      "g1h3",
+      "g4f2",
+      "h3f2",
+      "h8g8",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkbr1/pppppppp/8/8/3P3P/2N5/PPP1PNP1/R1BQKB1R b KQq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "g3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 5
+  },
+  "20_2": {
+    "idx": 20,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P c3N f3P h3N d4P",
+    "count": 8,
+    "min_plies": 10,
+    "max_plies": 10,
+    "sample_start": "b8c6",
+    "sample_moves": [
+      "b8c6",
+      "d2d4",
+      "c6e5",
+      "h2h4",
+      "e5f3",
+      "g2f3",
+      "e7e6",
+      "g1h3",
+      "d8h4",
+      "b1c3"
+    ],
+    "sample_fen": "r1b1kbnr/pppp1ppp/4p3/8/3P3q/2N2P1N/PPP1PP2/R1BQKB1R b KQkq - 1 6",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "h4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "h4"
+    ],
+    "b_pawns_r14_union": [
+      "h4"
+    ],
+    "starts": [
+      "b8c6",
+      "e7e6",
+      "g7g5"
+    ],
+    "black_mat_variants": 1
+  },
+  "21_2": {
+    "idx": 21,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4P",
+    "count": 19,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "d7d6",
+    "sample_moves": [
+      "d7d6",
+      "d2d4",
+      "g7g5",
+      "h2h4",
+      "c8h3",
+      "g1h3",
+      "g5h4",
+      "b1c3"
+    ],
+    "sample_fen": "rn1qkbnr/ppp1pp1p/3p4/8/3P3p/2N4N/PPP1PPP1/R1BQKB1R b KQkq - 1 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "h4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [
+      "h4"
+    ],
+    "starts": [
+      "d7d5",
+      "d7d6",
+      "g7g5"
+    ],
+    "black_mat_variants": 2
+  },
+  "22_2": {
+    "idx": 22,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K f1R a2P b2P c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 105,
+    "min_plies": 10,
+    "max_plies": 10,
+    "sample_start": "g8h6",
+    "sample_moves": [
+      "g8h6",
+      "d2d4",
+      "h6f5",
+      "h2h4",
+      "f5g3",
+      "g1h3",
+      "g3f1",
+      "h1f1",
+      "h8g8",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqkbr1/pppppppp/8/8/3P3P/2N4N/PPP1PPP1/R1BQKR2 b Qq - 2 6",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "g8f6",
+      "g8h6"
+    ],
+    "black_mat_variants": 1
+  },
+  "23_2": {
+    "idx": 23,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K g1N h1R a2P b2P c2P e2P f2P g2B c3N d4P h4P",
+    "count": 8,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "e7e6",
+    "sample_moves": [
+      "e7e6",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "d8g5",
+      "d2d4",
+      "g5g2",
+      "f1g2"
+    ],
+    "sample_fen": "rnb1k1nr/pppp1ppp/4p3/8/1b1P3P/2N5/PPP1PPB1/R1BQK1NR b KQkq - 0 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "c7c6",
+      "e7e5",
+      "e7e6"
+    ],
+    "black_mat_variants": 1
+  },
+  "24_2": {
+    "idx": 24,
+    "cat": "2",
+    "desc": "a1R c1B d1Q e1K h1R a2P b2P c2P e2P f2P g2B c3N h3N d4P h4P",
+    "count": 167,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "e7e6",
+      "h2h4",
+      "d8g5",
+      "g1h3",
+      "g5g2",
+      "f1g2",
+      "f8b4",
+      "b1c3"
+    ],
+    "sample_fen": "rnb1k1nr/pppp1ppp/4p3/8/1b1P3P/2N4N/PPP1PPB1/R1BQK2R b KQkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4",
+      "e4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [
+      "e4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "g7g6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 3
+  },
+  "25_2": {
+    "idx": 25,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B a2P b2P c2P d2Q e2P f2P g2P h2R c3N h3N d4P h4P",
+    "count": 102,
+    "min_plies": 12,
+    "max_plies": 12,
+    "sample_start": "e7e6",
+    "sample_moves": [
+      "e7e6",
+      "h2h4",
+      "f8d6",
+      "d2d4",
+      "d8g5",
+      "g1h3",
+      "d6h2",
+      "h1h2",
+      "g5d2",
+      "d1d2",
+      "g8e7",
+      "b1c3"
+    ],
+    "sample_fen": "rnb1k2r/ppppnppp/4p3/8/3P3P/2N4N/PPPQPPPR/R1B1KB2 b Qkq - 2 7",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "e7e6"
+    ],
+    "black_mat_variants": 1
+  },
+  "26_2": {
+    "idx": 26,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B a2P b2P c2P e2P f2P g2P h2R c3N d3Q h3N d4P h4P",
+    "count": 6,
+    "min_plies": 12,
+    "max_plies": 12,
+    "sample_start": "d7d5",
+    "sample_moves": [
+      "d7d5",
+      "d2d4",
+      "d8d6",
+      "h2h4",
+      "c8f5",
+      "g1h3",
+      "d6h2",
+      "h1h2",
+      "f5d3",
+      "d1d3",
+      "h7h5",
+      "b1c3"
+    ],
+    "sample_fen": "rn2kbnr/ppp1ppp1/8/3p3p/3P3P/2NQ3N/PPP1PPPR/R1B1KB2 b Qkq - 1 7",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "d7d5"
+    ],
+    "black_mat_variants": 1
+  },
+  "27_2": {
+    "idx": 27,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B g1N h1R a2P b2P c2P e2P f2P g2P c3N d3Q h4P",
+    "count": 2,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "e7e5",
+    "sample_moves": [
+      "e7e5",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "e5e4",
+      "d2d4",
+      "e4d3",
+      "d1d3"
+    ],
+    "sample_fen": "rnbqk1nr/pppp1ppp/8/8/1b5P/2NQ4/PPP1PPP1/R1B1KBNR b KQkq - 0 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "e7e5"
+    ],
+    "black_mat_variants": 1
+  },
+  "28_2": {
+    "idx": 28,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B g1N h1R a2P b2P c2P e2P f2P g2P c3N d4Q h4P",
+    "count": 209,
+    "min_plies": 7,
+    "max_plies": 8,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "e7e5",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "e5d4",
+      "d1d4"
+    ],
+    "sample_fen": "rnbqk1nr/pppp1ppp/8/8/1b1Q3P/2N5/PPP1PPP1/R1B1KBNR b KQkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "a4",
+      "b4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "a3",
+      "a4",
+      "b4"
+    ],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 4
+  },
+  "29_2": {
+    "idx": 29,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B g1N h1R a2P b2P c2P e2P f2P g2P h2P c3N d4Q",
+    "count": 2,
+    "min_plies": 6,
+    "max_plies": 6,
+    "sample_start": "c7c5",
+    "sample_moves": [
+      "c7c5",
+      "d2d4",
+      "d8a5",
+      "b1c3",
+      "c5d4",
+      "d1d4"
+    ],
+    "sample_fen": "rnb1kbnr/pp1ppppp/8/q7/3Q4/2N5/PPP1PPPP/R1B1KBNR b KQkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "c7c5"
+    ],
+    "black_mat_variants": 1
+  },
+  "30_2": {
+    "idx": 30,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B g1N h1R a2P b2P c2P e2Q f2P g2P c3N d4P h4P",
+    "count": 6,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "c7c6",
+    "sample_moves": [
+      "c7c6",
+      "d2d4",
+      "d8a5",
+      "b1c3",
+      "a5a6",
+      "h2h4",
+      "a6e2",
+      "d1e2"
+    ],
+    "sample_fen": "rnb1kbnr/pp1ppppp/2p5/8/3P3P/2N5/PPP1QPP1/R1B1KBNR b KQkq - 0 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "c7c5",
+      "c7c6"
+    ],
+    "black_mat_variants": 1
+  },
+  "31_2": {
+    "idx": 31,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B g1N h1R a2P b2P c2Q e2P f2P g2P c3N d4P h4P",
+    "count": 3,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "c7c6",
+    "sample_moves": [
+      "c7c6",
+      "d2d4",
+      "d8a5",
+      "b1c3",
+      "a5f5",
+      "h2h4",
+      "f5c2",
+      "d1c2"
+    ],
+    "sample_fen": "rnb1kbnr/pp1ppppp/2p5/8/3P3P/2N5/PPQ1PPP1/R1B1KBNR b KQkq - 0 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "c7c5",
+      "c7c6"
+    ],
+    "black_mat_variants": 1
+  },
+  "32_2": {
+    "idx": 32,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B h1R a2P b2P c2P d2Q e2P f2P g2P c3N h3N d4P",
+    "count": 18,
+    "min_plies": 10,
+    "max_plies": 10,
+    "sample_start": "g8f6",
+    "sample_moves": [
+      "g8f6",
+      "d2d4",
+      "f6e4",
+      "h2h4",
+      "e4d2",
+      "d1d2",
+      "e7e6",
+      "g1h3",
+      "d8h4",
+      "b1c3"
+    ],
+    "sample_fen": "rnb1kb1r/pppp1ppp/4p3/8/3P3q/2N4N/PPPQPPP1/R1B1KB1R b KQkq - 1 6",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "h4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "h4"
+    ],
+    "b_pawns_r14_union": [
+      "h4"
+    ],
+    "starts": [
+      "e7e6",
+      "g7g5",
+      "g7g6",
+      "g8f6"
+    ],
+    "black_mat_variants": 3
+  },
+  "33_2": {
+    "idx": 33,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4Q h4P",
+    "count": 1324,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g8h6",
+      "h2h4",
+      "c7c5",
+      "g1h3",
+      "c5d4",
+      "d1d4",
+      "d8a5",
+      "b1c3"
+    ],
+    "sample_fen": "rnb1kb1r/pp1ppppp/7n/q7/3Q3P/2N4N/PPP1PPP1/R1B1KB1R b KQkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a3",
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a3",
+      "b4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "c4",
+      "e4",
+      "f4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 3
+  },
+  "34_2": {
+    "idx": 34,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B h1R a2P b2P c2P e2Q f2P g2P c3N h3N d4P h4P",
+    "count": 36,
+    "min_plies": 10,
+    "max_plies": 10,
+    "sample_start": "e7e6",
+    "sample_moves": [
+      "e7e6",
+      "h2h4",
+      "d8f6",
+      "d2d4",
+      "f6e5",
+      "g1h3",
+      "e5e2",
+      "d1e2",
+      "f8b4",
+      "b1c3"
+    ],
+    "sample_fen": "rnb1k1nr/pppp1ppp/4p3/8/1b1P3P/2N4N/PPP1QPP1/R1B1KB1R b KQkq - 2 6",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "b7b6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6"
+    ],
+    "black_mat_variants": 2
+  },
+  "35_2": {
+    "idx": 35,
+    "cat": "2",
+    "desc": "a1R c1B e1K f1B h1R a2P b2P c2Q e2P f2P g2P c3N h3N d4P h4P",
+    "count": 51,
+    "min_plies": 10,
+    "max_plies": 10,
+    "sample_start": "b8c6",
+    "sample_moves": [
+      "b8c6",
+      "d2d4",
+      "c6b4",
+      "h2h4",
+      "e7e6",
+      "g1h3",
+      "b4c2",
+      "d1c2",
+      "f8b4",
+      "b1c3"
+    ],
+    "sample_fen": "r1bqk1nr/pppp1ppp/4p3/8/1b1P3P/2N4N/PPQ1PPP1/R1B1KB1R b KQkq - 2 6",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6"
+    ],
+    "black_mat_variants": 3
+  },
+  "36_2": {
+    "idx": 36,
+    "cat": "2",
+    "desc": "a1R c1Q e1K f1B g1N h1R a2P b2P c2P e2P f2P g2P c3N d4P h4P",
+    "count": 42,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "g7g6",
+    "sample_moves": [
+      "g7g6",
+      "d2d4",
+      "f8h6",
+      "h2h4",
+      "h6c1",
+      "d1c1",
+      "g8f6",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqk2r/pppppp1p/5np1/8/3P3P/2N5/PPP1PPP1/R1Q1KBNR b KQkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4",
+      "e4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [
+      "e4"
+    ],
+    "starts": [
+      "c7c6",
+      "e7e5",
+      "e7e6",
+      "g7g6"
+    ],
+    "black_mat_variants": 2
+  },
+  "37_2": {
+    "idx": 37,
+    "cat": "2",
+    "desc": "a1R c1Q e1K f1B h1R a2P b2P c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 2168,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "g7g6",
+      "h2h4",
+      "f8h6",
+      "g1h3",
+      "h6c1",
+      "d1c1",
+      "g8f6",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqk2r/pppppp1p/5np1/8/3P3P/2N4N/PPP1PPP1/R1Q1KB1R b KQkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "b4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "b4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 3
+  },
+  "38_2": {
+    "idx": 38,
+    "cat": "2",
+    "desc": "a1R d1Q e1K f1B g1N h1R a2P b2B c2P e2P f2P g2P c3N d4P h4P",
+    "count": 54,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "e7e6",
+    "sample_moves": [
+      "e7e6",
+      "h2h4",
+      "f8b4",
+      "b1c3",
+      "b4a3",
+      "d2d4",
+      "a3b2",
+      "c1b2"
+    ],
+    "sample_fen": "rnbqk1nr/pppp1ppp/4p3/8/3P3P/2N5/PBP1PPP1/R2QKBNR b KQkq - 0 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "c4",
+      "e4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [
+      "c4",
+      "e4"
+    ],
+    "starts": [
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "e7e5",
+      "e7e6"
+    ],
+    "black_mat_variants": 2
+  },
+  "39_2": {
+    "idx": 39,
+    "cat": "2",
+    "desc": "a1R d1Q e1K f1B h1R a2P b2B c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 2407,
+    "min_plies": 9,
+    "max_plies": 10,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "e7e6",
+      "h2h4",
+      "f8a3",
+      "g1h3",
+      "a3b2",
+      "c1b2",
+      "g8e7",
+      "b1c3"
+    ],
+    "sample_fen": "rnbqk2r/ppppnppp/4p3/8/3P3P/2N4N/PBP1PPP1/R2QKB1R b KQkq - 2 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "b_knights_r14_union": [
+      "b4",
+      "e4",
+      "g4"
+    ],
+    "b_sliders_r14_union": [
+      "a4",
+      "b4",
+      "g4"
+    ],
+    "b_pawns_r14_union": [
+      "a4",
+      "b4",
+      "c4",
+      "e4",
+      "g4"
+    ],
+    "starts": [
+      "-",
+      "a7a5",
+      "a7a6",
+      "b7b5",
+      "b7b6",
+      "b8a6",
+      "b8c6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 5
+  },
+  "40_2": {
+    "idx": 40,
+    "cat": "2",
+    "desc": "c1B d1Q e1K f1B g1N h1R a2R b2P c2P e2P f2P g2P c3N d4P h4P",
+    "count": 114,
+    "min_plies": 7,
+    "max_plies": 8,
+    "sample_start": "-",
+    "sample_moves": [
+      "d2d4",
+      "c7c6",
+      "h2h4",
+      "d8a5",
+      "b1c3",
+      "a5a2",
+      "a1a2"
+    ],
+    "sample_fen": "rnb1kbnr/pp1ppppp/2p5/8/3P3P/2N5/RPP1PPP1/2BQKBNR b Kkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "c4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [
+      "c4"
+    ],
+    "starts": [
+      "-",
+      "a7a6",
+      "b7b5",
+      "b8a6",
+      "c7c5",
+      "c7c6",
+      "d7d5",
+      "d7d6",
+      "e7e5",
+      "e7e6",
+      "f7f5",
+      "f7f6",
+      "g7g5",
+      "g7g6",
+      "g8f6",
+      "g8h6",
+      "h7h5",
+      "h7h6"
+    ],
+    "black_mat_variants": 1
+  },
+  "41_2": {
+    "idx": 41,
+    "cat": "2",
+    "desc": "c1B d1Q e1K f1B g1N h1R a2R b2P c2P e2P f2P g2P h2P c3N d4P",
+    "count": 2,
+    "min_plies": 6,
+    "max_plies": 6,
+    "sample_start": "c7c6",
+    "sample_moves": [
+      "c7c6",
+      "d2d4",
+      "d8a5",
+      "b1c3",
+      "a5a2",
+      "a1a2"
+    ],
+    "sample_fen": "rnb1kbnr/pp1ppppp/2p5/8/3P4/2N5/RPP1PPPP/2BQKBNR b Kkq - 0 4",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "c7c5",
+      "c7c6"
+    ],
+    "black_mat_variants": 1
+  },
+  "42_2": {
+    "idx": 42,
+    "cat": "2",
+    "desc": "c1B d1Q e1K f1B h1R a2R b2P c2P e2P f2P g2P c3N h3N d4P h4P",
+    "count": 18,
+    "min_plies": 10,
+    "max_plies": 10,
+    "sample_start": "b8c6",
+    "sample_moves": [
+      "b8c6",
+      "d2d4",
+      "c6b4",
+      "h2h4",
+      "e7e6",
+      "g1h3",
+      "b4a2",
+      "a1a2",
+      "f8b4",
+      "b1c3"
+    ],
+    "sample_fen": "r1bqk1nr/pppp1ppp/4p3/8/1b1P3P/2N4N/RPP1PPP1/2BQKB1R b Kkq - 2 6",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [
+      "b4"
+    ],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [
+      "b4"
+    ],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "b8a6",
+      "b8c6",
+      "e7e5",
+      "e7e6"
+    ],
+    "black_mat_variants": 2
+  },
+  "43_K": {
+    "idx": 43,
+    "cat": "K",
+    "desc": "a1R b1N c1B d1K f1B h1R a2P b2P c2P e2P f2P g2P h3N d4P h4P",
+    "count": 4,
+    "min_plies": 8,
+    "max_plies": 8,
+    "sample_start": "g8h6",
+    "sample_moves": [
+      "g8h6",
+      "d2d4",
+      "h6f5",
+      "h2h4",
+      "f5e3",
+      "g1h3",
+      "e3d1",
+      "e1d1"
+    ],
+    "sample_fen": "rnbqkb1r/pppppppp/8/8/3P3P/7N/PPP1PPP1/RNBK1B1R b kq - 0 5",
+    "b_occ_r12_union": [],
+    "b_occ_r14_union": [],
+    "b_knights_r14_union": [],
+    "b_sliders_r14_union": [],
+    "b_pawns_r14_union": [],
+    "starts": [
+      "g8f6",
+      "g8h6"
+    ],
+    "black_mat_variants": 1
+  }
+}

@@ -1,0 +1,16 @@
+r0:BL,Pa,Pa,n,pa|PASS:a:5 4
+r0:BD,Pa,Pa,n,pa|PASS:a:5 1
+r0:BD,Pb,Pb,n,pb|PASS:b:5 3
+r0:BL,Pc,Pc,n,pc|PASS:c:5 1
+r0:BD,Pd,Pd,n,pd|PASS:d:5 2
+r0:BL,Pe,Pe,n,pe|PASS:e:5 2
+r0:BD,Pf,Pf,n,pf|PASS:f:5 1
+r0:BL,Pg,Pg,n,pg|PASS:g:5 3
+r0:BD,Ph,Ph,n,ph|PASS:h:5 3
+r0:BL,Ph,Ph,n,ph|PASS:h:5 1
+r0:BL,N,N,Pg,n,pg 2
+r0:BD,N,N,Pb,n,pb 2
+r0:BD,BL,N,Pf,n,ph 1
+r0:BD,BL,N,Pc,n,pa 1
+r0:BL,N,Pa,Pc,n,pc 1
+r0:BD,N,Pf,Ph,n,pf 1
