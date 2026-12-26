@@ -78,7 +78,7 @@ In the two games below, the pawns restrict which pieces can move, and the kings 
 
 **Conjecture (open).** Across all 16 castling-right masks, White-winning and Black-winning Chiral Mates cancel exactly, giving `W = B` in clockless full-state chess (`V_leg`). Every other mate already has a mirror partner, so any uncancelled difference would be a permanent net imbalance in the full count.
 
-How many distinct castling-right masks can reach each mating board? The distribution of this **multiplicity** by winning color remains open. Counting each board once gives the proved board-only equality. Weighting each board by its multiplicity gives the full-state totals at issue.
+The stronger [Chiral Balance Conjecture](CHIRAL_MATES.md) asks whether `N(a, b) = N(b, a)`, where `N` counts mirror pairs with `a` reachable White-winning masks and `b` Black-winning masks. For `M_KQkq_30`, [replay and retrograde analysis](scripts/verify_chiral_balance.py) give **14/16 for White and 16/16 for Black**. Whether the full distribution balances remains open.
 
 ## Theorem 1: Universal Board-Only `W(n, p) = B(n, p)` & Exact Global Parity
 
