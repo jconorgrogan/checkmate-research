@@ -1,0 +1,182 @@
+'Checkmate.CageExitCutset.cardP_congr' depends on axioms: [propext]
+'Checkmate.CageExitCutset.cardP_involution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.CageExitCutset.SymGameGraph.tau_edge_iff' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.tau_mateB' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.tau_mate' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.Walk.noCastle_append' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.Walk.start_mem_vertices' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.Walk.end_mem_vertices' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.reach_refl' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.reach_step' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.reach_trans' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.reach_snoc' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.reach_tau' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.reach_tau_iff' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.reach_tau_s0_iff' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.walk_mem_reach_split' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.paired_iff_tau_reach' depends on axioms: [propext]
+'Checkmate.CageExitCutset.SymGameGraph.unpaired_iff_not_tau_reach' depends on axioms: [propext]
+'Checkmate.CageExitCutset.SymGameGraph.paired_disjoint_unpaired' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.paired_step' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.paired_reach_closed' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.paired_tau_iff' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.forward_closed_reach' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.walk_noCastle_of_inside' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.walk_noCastle_of_forward_sink' does not depend on any axioms
+'Checkmate.CageExitCutset.SymGameGraph.shadowReach_iff_tau_rho' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.PointwiseLe.refl' does not depend on any axioms
+'Checkmate.FideEpochVacuity.PointwiseLe.trans' does not depend on any axioms
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.epochLengths_ne_nil' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.append_length' does not depend on any axioms
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.vertices_append_suffix' does not depend on any axioms
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.nodup_append_right' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.lastResetPly_add_endClock' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.clockBound_iff_epochClockOkFrom' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.rank_le_along' does not depend on any axioms
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.rank_lt_of_hasReset' does not depend on any axioms
+'Checkmate.FideEpochVacuity.EpochGraph.Walk.count_le_one_of_nodup' depends on axioms: [propext, Quot.sound]
+'Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_length' does not depend on any axioms
+'Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_vertices' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.SymEpochGraph.stepClock_tauE' does not depend on any axioms
+'Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_nonFinalClocks' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_endClock' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_resetIndicesFrom' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_lastResetPlyFrom' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_lastResetPly' depends on axioms: [propext]
+'Checkmate.FideEpochVacuity.ply150Tail_endClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Checkmate.FideEpochVacuity.ply150Tail_epochLengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+@SymGameGraph.cage_exit_cutset_implies_wb_eq : ∀ {V : Type} (G : SymGameGraph V) {L : Type} [inst : DecidableEq L]
+  (F : FiniteType V) [inst_1 : DecidablePred (G.Reach G.s0)] [inst_2 : DecidablePred G.isMateW]
+  [inst_3 : DecidablePred G.isMateB] (C Z : V → Prop),
+  C G.s0 →
+    (∀ (v : V), C v → ¬G.isMate v) →
+      (∀ {u v : V}, Z u → G.Edge u v → Z v) →
+        (∀ (v : V), Z v → G.isMate v → G.Reach G.s0 v → G.Paired v) →
+          (∀ {u v : V}, G.Reach G.s0 u → C u → G.Edge u v → ¬C v → G.Paired v ∨ Z v) →
+            ∀ (layer : V → L),
+              (∀ (v : V), layer (G.tau v) = layer v) →
+                (∀ (m : V), G.isMate m → ¬G.Unpaired m) ∧
+                  Nonempty (Bijection { m // G.isMateW m ∧ G.Reach G.s0 m } { m // G.isMateB m ∧ G.Reach G.s0 m }) ∧
+                    ((cardP F fun v => G.isMateW v ∧ G.Reach G.s0 v) = cardP F fun v => G.isMateB v ∧ G.Reach G.s0 v) ∧
+                      ∀ (ℓ : L),
+                        (cardP F fun v => G.isMateW v ∧ G.Reach G.s0 v ∧ layer v = ℓ) =
+                          cardP F fun v => G.isMateB v ∧ G.Reach G.s0 v ∧ layer v = ℓ
+@SymGameGraph.cage_exit_cutset_noCastle_sink : ∀ {V : Type} (G : SymGameGraph V) {L : Type} [inst : DecidableEq L]
+  (F : FiniteType V) [inst_1 : DecidablePred (G.Reach G.s0)] [inst_2 : DecidablePred G.isMateW]
+  [inst_3 : DecidablePred G.isMateB] (C crZero : V → Prop) (isCastle : V → V → Prop),
+  C G.s0 →
+    (∀ (v : V), C v → ¬G.isMate v) →
+      (∀ {u v : V}, C u → G.Edge u v → C v → ¬isCastle u v) →
+        (∀ {u v : V}, crZero u → G.Edge u v → crZero v) →
+          (∀ {u v : V}, crZero u → G.Edge u v → ¬isCastle u v) →
+            (∀ (m : V), G.isMate m → G.NoCastleReach isCastle G.s0 m → G.Paired m) →
+              (∀ {u v : V},
+                  G.NoCastleReach isCastle G.s0 u → C u → G.Edge u v → ¬C v → G.Paired v ∨ ¬isCastle u v ∧ crZero v) →
+                ∀ (layer : V → L),
+                  (∀ (v : V), layer (G.tau v) = layer v) →
+                    (∀ (m : V), G.isMate m → ¬G.Unpaired m) ∧
+                      Nonempty (Bijection { m // G.isMateW m ∧ G.Reach G.s0 m } { m // G.isMateB m ∧ G.Reach G.s0 m }) ∧
+                        ((cardP F fun v => G.isMateW v ∧ G.Reach G.s0 v) =
+                            cardP F fun v => G.isMateB v ∧ G.Reach G.s0 v) ∧
+                          ∀ (ℓ : L),
+                            (cardP F fun v => G.isMateW v ∧ G.Reach G.s0 v ∧ layer v = ℓ) =
+                              cardP F fun v => G.isMateB v ∧ G.Reach G.s0 v ∧ layer v = ℓ
+@SymGameGraph.cage_exit_cutset_imp_mateSystem : ∀ {V : Type} (G : SymGameGraph V) (F : FiniteType V)
+  [inst : DecidablePred (G.Reach G.s0)] [inst_1 : DecidablePred G.isMateW] [DecidablePred G.isMateB] (C Z : V → Prop),
+  C G.s0 →
+    (∀ (v : V), C v → ¬G.isMate v) →
+      (∀ {u v : V}, Z u → G.Edge u v → Z v) →
+        (∀ (v : V), Z v → G.isMate v → G.Reach G.s0 v → G.Paired v) →
+          (∀ {u v : V}, G.Reach G.s0 u → C u → G.Edge u v → ¬C v → G.Paired v ∨ Z v) →
+            ∀ (hAllMate : ∀ (v : V), G.isMate v),
+              have M :=
+                { finite := F, winner := fun v => if G.isMateW v then Color.white else Color.black, J := G.tau,
+                  J_invol := ⋯, J_winner := ⋯, reachable := fun v => decide (G.Reach G.s0 v) };
+              M.UniversalPairing ∧ M.ColorEquality ∧ M.EvenTotal
+terminal_crZero_not_sufficient_without_noCastlingUsed : have crZero := fun v => v = CastCexNode.mW ∨ v = CastCexNode.mB;
+have isCastle := Checkmate.CageExitCutset.castCexEdge✝;
+(∀ {u v : CastCexNode}, crZero u → castCexGraph.Edge u v → crZero v) ∧
+  (∀ {u v : CastCexNode}, crZero u → castCexGraph.Edge u v → ¬isCastle u v) ∧
+    (∀ (m : CastCexNode),
+        castCexGraph.isMate m → castCexGraph.NoCastleReach isCastle CastCexNode.s0W m → castCexGraph.Paired m) ∧
+      (∀ {u v : CastCexNode}, u = CastCexNode.s0W → castCexGraph.Edge u v → v ≠ CastCexNode.s0W → crZero v) ∧
+        castCexGraph.isMate CastCexNode.mW ∧ crZero CastCexNode.mW ∧ castCexGraph.Unpaired CastCexNode.mW
+chess960_rknnbbqr_P1_unpaired : rknnWalk_S0_to_P1.length = 5 ∧
+  ∀ (s : RKNNState),
+    s.wN1 = sqA6 ∧ s.wN2 = sqD1 ∨ s.wN1 = sqD1 ∧ s.wN2 = sqA6 →
+      s.bN1 = sqC8 ∧ s.bN2 = sqB7 ∨ s.bN1 = sqB7 ∧ s.bN2 = sqC8 →
+        s.b7Moved = true → s.turn = Color.black → ¬Nonempty (RKNNWalk rknnS0' s)
+@SymGameGraph.k4_shadow_collapse : ∀ {V : Type} (G : SymGameGraph V) (rho : V → V) {v : V},
+  G.ShadowReach rho v → G.Reach (rho v) v → G.Paired v
+@SplitMateSystem.vampire_conservation_and_mod2 : ∀ {α : Type} (S : SplitMateSystem α) {Sig : Type}
+  [inst : DecidableEq Sig],
+  S.base.W = S.base.B →
+    S.sys0.W = S.sys0.B →
+      ∀ (reqSig : α → Sig) (nonEmptySigs : List Sig),
+        nonEmptySigs.Nodup →
+          (∀ (x : α), S.admitsNoCastleHistory x = false → reqSig x ∈ nonEmptySigs) →
+            S.base.U = S.base.V ∧
+              S.sysCast.W = S.sysCast.B ∧
+                S.sysCast.U = S.sysCast.V ∧
+                  S.sysCast.W % 2 = S.sysCast.B % 2 ∧
+                    2 ∣ S.sysCast.W + S.sysCast.B ∧
+                      (0 < S.base.U → 0 < S.base.V) ∧
+                        (S.sys0.UniversalPairing → S.base.U = S.sysCast.U ∧ S.base.V = S.sysCast.V) ∧
+                          (List.map
+                                (fun sig =>
+                                  S.base.finite.card fun x =>
+                                    S.sysCast.winner x == Color.white && S.sysCast.reachable x &&
+                                        !S.sysCast.reachable (S.sysCast.J x) &&
+                                      reqSig x == sig)
+                                nonEmptySigs).sum =
+                            (List.map
+                                (fun sig =>
+                                  S.base.finite.card fun x =>
+                                    S.sysCast.winner x == Color.black && S.sysCast.reachable x &&
+                                        !S.sysCast.reachable (S.sysCast.J x) &&
+                                      reqSig x == sig)
+                                nonEmptySigs).sum
+@EpochGraph.Walk.simple_path_compression : ∀ {V E R : Type} {G : EpochGraph V E R} [inst : DecidableEq V] {u v : V}
+  (w : G.Walk u v),
+  have w' := w.loopErase;
+  w'.vertices.Nodup ∧
+    (∀ (x : V), w'.repCount x ≤ 1) ∧
+      (∀ (k : Nat), 2 ≤ k → EpochGraph.Walk.KFoldOk k w') ∧
+        w'.resetCount = w.resetCount ∧
+          PointwiseLe w'.epochLengths w.epochLengths ∧
+            (∀ (B : Nat), EpochGraph.Walk.AllEpochsLe B w → EpochGraph.Walk.AllEpochsLe B w') ∧
+              (∀ (B₁ B₂ : Nat), EpochGraph.Walk.EpochClockOk B₁ B₂ w → EpochGraph.Walk.EpochClockOk B₁ B₂ w') ∧
+                w'.length ≤ w.length
+@EpochGraph.fide_kfold_vacuity : ∀ {V E R : Type} (G : EpochGraph V E R) [inst : DecidableEq V] (s0 m : V) (k : Nat),
+  2 ≤ k →
+    (∀ (B : Nat), G.ReachableClockKFold B k s0 m ↔ G.ReachableClockOnly B s0 m) ∧
+      ∀ (B₁ B₂ : Nat), G.ReachableFideKFold B₁ B₂ k s0 m ↔ G.ReachableFideClockOnly B₁ B₂ s0 m
+chessRules_fide_kfold_vacuity : ∀ (R : ChessRules) (starter : Color) (m : R.State) (k : Nat),
+  2 ≤ k →
+    have G := chessRulesEpochGraph R;
+    G.ReachableFideKFold 149 150 k (R.startFor starter) m ↔ G.ReachableFideClockOnly 149 150 (R.startFor starter) m
+@SymEpochGraph.post_reset_150_tau_symmetry : ∀ {V E R : Type} (G : SymEpochGraph V E R) [inst : DecidableEq V] {m : V}
+  (w : G.Walk G.s0 m),
+  have w' := G.mapTau w;
+  EpochGraph.Walk.clockTrace 0 w' = EpochGraph.Walk.clockTrace 0 w ∧
+    w'.epochLengths = w.epochLengths ∧
+      w'.resetIndices = w.resetIndices ∧
+        (∀ (x : V), w'.repCount (G.tau x) = w.repCount x) ∧
+          (∀ (k : Nat), EpochGraph.Walk.KFoldOk k w' ↔ EpochGraph.Walk.KFoldOk k w) ∧
+            (EpochGraph.Walk.ClockBound 149 150 0 w' ↔ EpochGraph.Walk.ClockBound 149 150 0 w) ∧
+              (EpochGraph.Walk.EpochClockOk 149 150 w' ↔ EpochGraph.Walk.EpochClockOk 149 150 w) ∧
+                (EpochGraph.Walk.endClock 0 w' = 150 ↔ EpochGraph.Walk.endClock 0 w = 150) ∧
+                  (EpochGraph.Walk.endClock 0 w = 150 →
+                      w.lastResetPly % 2 = w.length % 2 ∧ w'.lastResetPly % 2 = w'.length % 2) ∧
+                    (G.isMateW m ↔ G.isMateB (G.tau m)) ∧
+                      G.turn (G.tau m) = (G.turn m).flip ∧ (G.mapTau w').vertices = w.vertices
+chessPsi_m8_lemma31 : (∀ (p₁ p₂ w₁ w₂ : Nat) (rw₁ rb₁ rw₂ rb₂ : Int),
+    p₂ < p₁ → Lex3Lt (chessPsi p₁ w₁ rw₁ rb₁) (chessPsi p₂ w₂ rw₂ rb₂)) ∧
+  (∀ (p w₁ w₂ : Nat) (rw₁ rb₁ rw₂ rb₂ : Int), w₂ < w₁ → Lex3Lt (chessPsi p w₁ rw₁ rb₁) (chessPsi p w₂ rw₂ rb₂)) ∧
+    (∀ (p w : Nat) (rw₁ rb₁ rw₂ rb₂ : Int),
+        rw₁ - rb₁ < rw₂ - rb₂ → Lex3Lt (chessPsi p w rw₁ rb₁) (chessPsi p w rw₂ rb₂)) ∧
+      ∀ (p w : Nat) (rw rb : Int), chessPsi p w rw rb = chessPsi p w rw rb

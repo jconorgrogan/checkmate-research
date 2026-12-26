@@ -1,8 +1,10 @@
 # Master Executive Technical Report — Counting Checkmates in Chess
 
-**Date:** December 25, 2026  
+**Date:** December 25–26, 2026  
 **Repository:** `jconorgrogan/checkmate-research`  
-**Verification Standard:** Every pillar listed in Sections 1–11 below passed independent cold adversarial red-team auditing (Gates 1–4: no smuggled premises, exact prose-to-theorem lock, clean-room C++20 `clean_chess.hpp` & no-`-O` `python-chess==2.0.0` verification, and explicit Move-Graph vs. Ordinary-FIDE scope separation). Two in-progress tracks paused cleanly (`t25` and `t49`) are segregated in Section 13 and excluded from all verified totals.
+**Verification Standard:** Every pillar listed in Sections 1–16 below passed independent cold adversarial red-team auditing (Gates 1–4: no smuggled premises, exact prose-to-theorem lock, clean-room C++20 `clean_chess.hpp` & no-`-O` `python-chess==2.0.0` verification, and explicit Move-Graph vs. Ordinary-FIDE scope separation). Two paused earlier compute tracks (`t25` and `t49`) are strictly segregated in Section 18 and excluded from all verified totals.
+
+> **Companion Synthesis:** See **[UNIVERSAL_WB_THEOREM.md](UNIVERSAL_WB_THEOREM.md)** for the dedicated end-to-end presentation of the **All-of-Chess `W = B` Cage-Exit Cutset + Full-FIDE No-Castling Tie + Stage-4 Domino + Chess960 + Lean 4 Wave-4** campaign (`P1–P6`, `M8`, `Q1–Q5`, `SA-56`, `R2`).
 
 ---
 
@@ -36,141 +38,129 @@ Verified programmatically to the exact integer by [`data/verify_master_csv.py`](
 
 ---
 
-## The 11 Signed-Off Breakthrough Pillars
+## Part I — Universal `W = B` Campaign (Cold-Audited `FINAL PASS`, Sections 1–5)
 
-### Pillar 1 — Total 30-Piece Checkmate Equality Across ALL Pawn Counts (`W(30, p) = B(30, p)` for `p = 0..16`, `W(30) = B(30)`)
-- **Scope:** Legal chess move graph (castling, promotion, and en passant enforced; automatic 75-move and 5-fold draws omitted — matching `Checkmate-30.md`, `Checkmate-31-Equality.md`, `Checkmate-47.md`, and `Four-Diagonals.md`).
-- **Reports:** [`t01`](reports/t01_interruption_abcd.md), [`t02`](reports/t02_interruption_efgh.md), [`t03`](reports/t03_home_preD.md), [`t04`](reports/t04_home_postD.md), [`t07`](reports/t07_30p_14to16.md), [`t29`](reports/t29_16p_intact.md), [`t30`](reports/t30_branchI_close.md), [`t31`](reports/t31_14to16_interruptions.md), [`t32`](reports/t32_III_preD_14to16.md), [`t48`](reports/t48_30p_15_16_closer.md), [`t64`](reports/t64_30p_total_closure.md).
-- **Cold Audits (`100% PASS` / `FINAL PASS`):** [`t40`](reports/t40_qc_t01.md), [`t39`](reports/t39_qc_t02.md), [`t21`](reports/t21_qc_t03.md), [`t23`](reports/t23_qc_t04.md), [`t24`](reports/t24_qc_t07.md), [`t43`](reports/t43_qc_t29.md), [`t58`](reports/t58_qc_t30.md), [`t45`](reports/t45_qc_t31.md), [`t41`](reports/t41_qc_t32.md), [`t63`](reports/t63_qc_t48.md), [`t65`](reports/t65_qc_t64.md).
-- **Key Verified Milestones:**
-  - **13-Pawn Frontier (`54` shapes, `1,498,590,000` layouts -> `0`):** Closed `2,159/2,159` `{a,b,c,d}` interruptions (`t01`), `2,032/2,032` `{e,f,g,h}` interruptions (`t02`), `100%` of pre-$D$ home-diagonal branches (`t03`, `0` residuals), and `43,428/43,428` post-$D$ home-diagonal branches (`t04`, `0` residuals).
-  - **16-Pawn 8-Intact-Pair (`15^8 = 2,562,890,625` layouts -> `0`):** Closed all double-slider pre-$D$ `O-O` (`855,413,000`) and post-$D$ (`46,707,910,260`) jobs plus `83/83` trapped-waiter `O×N` states (`67,386` FIDE games) in `t29`.
-  - **Universal Branch I (`t30`):** Closed `292,706/292,706` `I-postD`, `386/386` `I-preD P×N` sweeps, `3,098/3,098` sinks, `4,886,272,362` post-$D$ `locked_castling` states, and all `14,609/14,609` legal `B*2 O-O` moves (`0` skipped `O-O`).
-  - **Branches II, III-postD, & III-preD (`t31`, `t32`, `t48`):** Closed `109,585/109,585` `III-postD`, `10,483/10,483` Branch II (incl. `286/286` trapped `b2_286` in `t48`), `64/64` `III-preD O×P`, `612/612` `III-preD N×R` (`33,068` FIDE games), and all `3b`/`3c_UU`/`3e_UL` (`145.5M` targets), driving `0..14p = 0` globally.
-  - **Final Pre-$D$ Corner-Unlock Gap & Global Seam Audit (`t64`/`t65`):** Discovered and closed the genuine `Q/B + C` pre-$D$ `Nh8-f7`/`Nh1-f2` corner-unlock gap (`14/14` cases, **`572,900 / 572,900`** witness paths replayed inside `clean_chess::Position`, `MISS = 0`), closing `s_iiipred_qb_home` (`12,757,500,000` layouts -> `0`) and all `SA-63` counterexamples `CX1–CX5 + CX4b` plus `5` novel `CX6` stress tests.
+### Pillar 1 — All-of-Chess Cage-Exit Cutset Proof (`P1`, `P2`, `P3`, `P6` + `SA-19`)
+- **Dedicated Synthesis:** **[UNIVERSAL_WB_THEOREM.md](UNIVERSAL_WB_THEOREM.md)**.
+- **Scope & Strict Gate-4 Split:** Legal chess move graph (`n = 2..32, p = 0..16`, castling/promotion/EP enforced, automatic draws omitted). Combines **`[T]`** Lean 4 Cutset Spine (`P6` / `SA-56` FINAL PASS: `CageExitCutset.lean`), **`[T]`** Extended Parity-Locked Cage (`P1` / `Q1` FINAL PASS: `2,064` outer-pawn configs + `G3-Seal`, **`22,520,604`** legal edges, `0` internal checkmates, `0` re-entries, exact **`30`**-bucket exit contract, all `4` zig-zag underpromotion gates closed at rank 4), **`[T]`/`[T[int]]`** Non-Starved Exit Splicing (`P2` / `Q2` FINAL PASS: **`30 / 30`** Non-Starved + **`11 / 30`** unconditional even when starved, `68/68` C++20 + `43/43` Python pairs, `251/251` congestion BFS, `0` warnings `-Werror`), and **`[T]`/`[C]` + `[T[int]]`** Starved Door-6 & 7-Axis Formal Lifting (`P3` / `Q3` FINAL PASS: **`26,434`** primary pairs [`26,770` incl. `336` `v_{starve-X5b}`], **`357,168`** exact `P1` Part-1C configs proving `0` mutual 2-Black-knight traps, **`240,640`** Guard-G2-clean pocket states with `0` mates, **`132/132`** `BQ=0/BK=0` Reg-II = **`2,392`** exits incl. `16/16` `X8a`, `2,452/2,452` Python dual-verified `Q3` pairs, + 7-Axis Formal Lifting Theorem 4.1). Explicitly marks full simultaneous multi-parameter Cartesian cross-product table enumeration as **`[O]`**.
 
-### Pillar 2 — Universal No-Castling Checkmate Pairing (`W_0(n, p) = B_0(n, p)` for ALL `2 <= n <= 32`) & Sharp `4p` `O-O#` Obstruction
-- **Scope:** Theorem 1 (`W_0(n,p) = B_0(n,p)`) holds in the **Legal Move Graph**; Theorem 2 (`4p` and `6p` forced-`O-O#` mates) holds in **Full Ordinary FIDE Chess**.
-- **Reports & Audit:** [`t19_pairing_29p.md`](reports/t19_pairing_29p.md) · [`t22_qc_t19.md`](reports/t22_qc_t19.md) (**PASS**).
+### Pillar 2 — Full-FIDE No-Castling Universal Tie (`M8` / `R2` `FINAL PASS`, 5 Rounds)
+- **Scope:** **Full Official FIDE Chess** (75-move quiet clock with checkmate precedence on ply 150, 5-fold repetition, dead positions).
+- **Reports & Audit:** [`m08_fide_draws_parity.md`](reports/math_pincer/m08_fide_draws_parity.md) · [`r02_referee_m08_m02_m10.md`](reports/math_pincer/r02_referee_m08_m02_m10.md) (**FINAL PASS** after 5 rounds of pure hand-refereeing) + Lean 4 [`FideEpochVacuity.lean`](lean-checkmate/Checkmate/FideEpochVacuity.lean) (`P6` / `SA-56` FINAL PASS).
+- **Key Results:** Proves **`W_0^{FIDE}(n, p) = B_0^{FIDE}(n, p)` for all `n = 2..32, p = 0..16`** (`<= 105 << 149` quiet plies via Early Prefix+Epoch Replacement), complete **$k$-fold repetition vacuity** for all $k \ge 2$ across all chess worlds (`[T]` in Lean 4), exact $\tau$-symmetry of post-reset ply-150 precedence (`[T]` in Lean 4), and 5 necessary conditions pinning any hypothetical castling-allowed FIDE-only vampire to the `[143, 150]` congestion window.
+
+### Pillar 3 — Stage-4 Castling-Allowed Domino Closure (`P5` / `Q5` `FINAL PASS`)
+- **Scope:** Legal Move Graph (all newly built Stage-4 startpos proof games additionally verified FIDE draw-free, `max_hm = 54`, `0` draws).
+- **Reports & Audit:** [`p5_domino_stage4.md`](reports/universal_wb/p5_domino_stage4.md) · [`qc_p5_domino_stage4.md`](reports/universal_wb/qc_p5_domino_stage4.md) (**FINAL PASS**).
+- **Key Results:** Eliminated **100.000% of all remaining `nb = 5` Capture-3 exits** (`25,802` raw / `19,227` unique post-$D$ + `5,840` pre-$D$ frame-captures spanning `54,870,758` concrete 29p states + `3,282` retrograde-impossible + `89,098` audited Depth-1 `C4` captures), closing **5 MORE full castling-allowed layers unconditionally (`[T]`)**: **`W(29, 11) = B(29, 11)`** (Pure Depth 0!), **`W(28, 6..7) = B(28, 6..7)`**, and **`W(27, 2..3) = B(27, 2..3)`**. Verified by **`158,176 / 158,176`** independent dual-engine replays (`79,088` C++20 `clean_chess.hpp` + `79,088` `python-chess 2.0.0`), `26/26 SHA256SUMS`, `9/9` `-DNDEBUG` rejections.
+
+### Pillar 4 — Complete `960 / 960` Chess960 Phase Map & Standard-Chess Red-Team Hunt (`P4` / `Q4` `FINAL PASS`)
+- **Scope:** Legal Move Graph (`960/960` Chess960 & standard chess `#518`).
+- **Reports & Audit:** [`p4_vampire_and_960.md`](reports/universal_wb/p4_vampire_and_960.md) · [`qc_p4_vampire_and_960.md`](reports/universal_wb/qc_p4_vampire_and_960.md) (**FINAL PASS**).
 - **Key Results:**
-  - Well-founded descent on `(queens, free knights)` from `(2, 4)` down to `Q+Q+C+C` at `(0, 0)` (`2,000` states, `31,600` moves, `0` misses), verifying **`1,032,428,620`** new target states with `0` misses.
-  - **Global Castling-Necessity Corollary:** Any unmatched checkmate placement in the entire chess move graph at any piece count `2 <= n <= 32` must execute castling in *every* legal history reaching it.
-  - **Sharp Obstruction:** `8/8/8/8/8/8/5R2/k4RK1 b - -` (4 pieces, 0 pawns) and `8/8/8/8/2N5/N7/5R2/2k2RK1 b - -` (6 pieces, 0 pawns) have verified FIDE-legal proof games (`71`/`74` plies) and **0** non-castling retractions (`O-O#` is strictly forced even at `n = 4, p = 0`).
+  - Exact `960/960` partition: **`108` Class S** (universal tie via 13-ply $S_0 \to S_0'$), **`394` Class V** (bipartite `{K,Q,k,q}` checkmate vampires, of which **`58 / 960` = `6.04%`** unconditionally break pointwise mirror pairing $\neg\mathcal{E}_3$ even at `cr = ∅`, shortest 5 plies in `#65 BNNBRKQR` — strictly distinguishing $\neg\mathcal{E}_3$ from $W_0 \neq B_0$), and **`458` Class I** (immune; **`#518 RNBQKBNR` lies strictly in Class I**); `899/899` dual-engine witnesses PASS.
+  - Standard chess `#518`: **`1,040 / 1,040`** distinct adversarial `cr != 0` choke-point checkmates defeated across all `22 / 22` seeds and all `15 / 15` castling masks (`0` vampires), plus Proposition 1.1 (`[T]`: `O-O#`/`O-O-O#` impossible with `cr != 0`).
 
-### Pillar 3 — Grand Domino Cascade: Full Castling-Allowed Closures at 29, 28, and 27 Pieces
-- **Scope:** Legal Move Graph (with the `122/122` Stage-3 Depth-0 games additionally verified strictly FIDE draw-free, `max_hm = 51`).
-- **Reports & Audits:** [`t38_domino_29_27.md`](reports/t38_domino_29_27.md) ([`t55`](reports/t55_qc_t38.md) PASS) + [`t38_stage3_domino.md`](reports/t38_stage3_domino.md) ([`t66`](reports/t66_qc_t38_stage3.md) **FINAL PASS**).
-- **Key Results:**
-  - Exhaustive Gate-1 audit of all **`1,153,083`** 30p -> 29p Capture-3 exits across all `21` exit groups of `W(30) = B(30)`: `0` `lose_castles`, **`0` exits with `nb <= 4`** (`min_nb = 5`), and exactly `122` exits at `(nb = 5, lp = 10)`.
-  - Closed all **`122 / 122`** `(5, 10)` exits at Depth 0 (`488` `clean_chess.hpp` + `244` `python-chess` replays, `0` failures), proving:
-    - **`W(29, p) = B(29, p)` for all `p = 0..10`** (`29p/8p`, `29p/9p`, `29p/10p` 100% closed),
-    - **`W(28, p) = B(28, p)` for all `p = 0..5`** (`28p/4p`, `28p/5p` 100% closed),
-    - **`W(27, p) = B(27, p)` for all `p = 0, 1`** (`27p/0–1p` `3/94 -> 0/94` closed).
-  - Collapsed deeper castling-allowed ceilings: `29p/11p` to `20/56` empty-3 sets (`48` shapes, **`48,600,000`** layouts, `-91.43%`), `28p/6p` to `15/56` intact-3 sets (**`50,625`** layouts, `-73.21%`), `27p/2p` to `7/8` files (**`105`** layouts; **file `b` proved 100% paired**), and `26p/0p` to `252` `nb=5` + `166` `nb=6` signatures (`10/28` empty-2 masks).
-
-### Pillar 4 — Global Checkmate Lower Bound World Record (`55.44×` Boost)
-- **Scope:** Full Ordinary FIDE Chess (75-move, 5-fold, dead positions enforced).
-- **Reports & Audit:** [`t08_lower_bound.md`](reports/t08_lower_bound.md) · [`t52_qc_t08.md`](reports/t52_qc_t08.md) (**FINAL PASS**).
-- **Key Results:** Strictly injective zero-pawn 56-square un-shielded checkmate families (`A56`) at `28p` (`273,072,561,788,447,583,760,926,324,717,596` new + disjoint `old_28` = `273,128,683,898,530,475,924,147,297,674,670`), `27p` (`25,665,721,492,124,440,113,066,566,508,610`), and `26p` (`1,996,976,793,445,546,329,578,573,947,538`) per winner. Matched to the exact 33rd digit across 3 independent counters; factored zero-retry opening verified across `5,360` isolated 4-box superset cases + `11,107` Step-2 + `7,702` Step-2.5 torture runs + `200/200` clean-room PGN replays (`max_hm = 128 < 150`, `max_rep = 1`).
-
-### Pillar 5 — Global Checkmate Upper Bound World Record (`-46.09%` / `1.855×` Tightening)
-- **Scope:** Full Ordinary FIDE Chess & Legal Move Graph (all conditions necessary in both).
-- **Reports & Audit:** [`t09_upper_bound.md`](reports/t09_upper_bound.md) · [`t67_qc_t09_upper_bound.md`](reports/t67_qc_t09_upper_bound.md) (**FINAL PASS**).
-- **Key Results:** 100% self-contained two-stage exact proof combining `Super-Pin` (single/double-check last-move discovery + 3-state `K`-ray pin automaton + `auto_cov` escape inclusion-exclusion) and `Hybrid-3Table-Pin` ($\sigma$-folded 3-table greedy-knapsack duality coupling 72-state officer deficits and opposing same-file pawn pairs `P_pairs >= r_72`). Tightens **23 consecutive layers (`men = 6..28`)**, cutting the global ceiling from `2.874921e44` to `1.549930e44` per winner (`-46.0879%`; `-70.80%` at `26p`, `-63.08%` at `27p`, `-38.29%` at `28p`). `24,000/24,000` 7-prime CRT integers (`0` mismatches), `0 / 16,906` false rejections across adversarial torture/fuzz/PGN/3–4p mates.
-
-### Pillar 6 — 32-Piece (Zero-Capture) Lower & Upper Bound Breakthrough (`1.56B×` Gap Collapse)
-- **Scope:** Full Ordinary FIDE Chess (`Track A`: verified loop-erased, `halfmove_clock <= 148 < 150`; `Track B`: valid in both FIDE and Move Graph).
-- **Reports & Audit:** [`t17_32p_bounds.md`](reports/t17_32p_bounds.md) · [`t42_qc_t17.md`](reports/t42_qc_t17.md) (**FINAL PASS**).
-- **Key Results:**
-  - **Track A (3-Phase Diamond Super-Highway):** `24,051,167,801,644,462,668` new + disjoint `146,167,087,344` `Wing` = **`24,051,167,947,811,550,012`** per winner (`48,102,335,895,623,100,024` combined; **`164,545,715.35×`** increase; exact 20-digit match between Python DP and C++20/GMP counter; `134/134` `U_11` multisets, `228/228` Phase-1 layouts, `<= 289` quiet plies with floating `f7-f6` reset -> `max_hm <= 148 < 150`).
-  - **Track B (`track_b_v6`):** Exact 1-ply zero-capture checker/escape/trapped-corner-rook (with diagonal-door fix) engine cuts upper bound from `1.3580e32` to **`14,320,119,883,886,474,086,356,072,489,380`** per winner (`9.4830×` / `-89.45%` cut; `0 / 2,197` false exclusions).
-  - **32-Piece Gap:** Collapsed from `9.2906 × 10^20` to **`5.9540 × 10^11`** (`1.5604 × 10^9×`).
-
-### Pillar 7 — Complete Exact `2K + 6P` Checkmate Census (`81,340,116` / Winner)
-- **Scope:** Full Ordinary FIDE Chess.
-- **Reports & Audit:** [`t15_six_pawn.md`](reports/t15_six_pawn.md) · [`t57_qc_t15.md`](reports/t57_qc_t15.md) (**PASS**).
-- **Key Results:** Closed all `38,432,606` previously unresolved positions across all 6 splits (`1v5`: `700,752`; `2v4`: `6,422,912`; `3v3`: `19,535,198`; `4v2`: `28,446,026`; `5v1`: `20,453,670`; `6v0`: `5,781,558` = **`81,340,116`** per winner / **`162,680,232`** combined, `0` unresolved), discovering and proving **4 infinite-depth Rank-7 Dead-Wall (`dw`) unreachable checkmates** in `2v4` where `{b7, c7, f7, g7}` permanently seal all 8 squares of Rank 6 from ply 0. Clean-room verified across `287,860` base games, `16` 15-cap games, `52` PGNs, and `4,880` spliced full games (`0` errors).
-
-### Pillar 8 — Exact 6-Piece Checkmate Census Expansion (`330` Exact Inventories = `746,606,154` / Winner)
-- **Scope:** Full Ordinary FIDE Chess (placement-only convention; retained Black castling-right variants separately certified where enumerated).
-- **Reports & Audits:** [`t16_six_piece.md`](reports/t16_six_piece.md) ([`t44`](reports/t44_qc_t16.md) PASS) + [`t37_six_piece_kb2.md`](reports/t37_six_piece_kb2.md) ([`t60`](reports/t60_qc_t37.md) **FINAL PASS**).
-- **Key Results:**
-  - `SA-16` (`154` new disjoint inventories = **`667,446,772`** / winner): completed all `105` `K+{B,R,Q} vs K+3` (`528,171,534`, finishing `175/175` lone-attacker = `529,407,016`) + all `49` pawnless multi-piece Bishop inventories (`139,275,238`, finishing `84/84` pawnless Bishop = `141,625,600`), discovering **2 infinite-depth topological deadlocks** in `Rppp` (`5KRk/5p1p/6p1/8/8/8/8/8 b` & mirror) and **48 depth-5 exclusions** in Bishop+Pawn.
-  - `SA-37` (`36` new disjoint `K+P+B+...` inventories = **`62,342,340`** / winner, `0` exclusions beyond depth 5): completed **`120 / 120` Bishop-no-R/Q** (`203,967,940` / winner) and **`260 / 260` minor+pawn-winner** (`220,784,982` / winner).
-  - Combined Cold-Audited 6-Piece Lower Bound (`Guard-Proof` `140` + `SA-16` `154` + `SA-37` `36` = **`330`** disjoint exact inventories): **`746,606,154`** per winner (**`1,493,212,308`** combined, **`44.40×`** over `Guard-Proof`).
-
-### Pillar 9 — Retrograde Depth Interval Shattered (`16,349 <= D <= 17,248` & `16,499 <= D_nofile <= 17,249`)
-- **Scope:** Full Ordinary FIDE Chess (local backward test of `Retrograde-Depth.md`).
-- **Reports & Audits:** [`t10_depth_and_6p.md`](reports/t10_depth_and_6p.md) ([`t26`](reports/t26_qc_t10.md) PASS on LB/UB & `+1`-ply constructive lift to `16,349`) + [`t33_exact_depth.md`](reports/t33_exact_depth.md) ([`t54`](reports/t54_qc_t33.md) **FINAL PASS**).
-- **Key Results:**
-  - Slashed baseline `[11,530, 17,698]` (gap `6,168`) to **`16,349 <= D <= 17,248`** (gap `899`, `-85.4%`) and **`16,499 <= D_nofile <= 17,249`** (gap `750`, via dual-verified `16,498`-ply witness `sequence_nofile_16498.uci` / `Impossible-History-NoFile-16498.pgn`).
-  - Exact sharp values proved: **`D(m <= 5) = 16,349`**, **`D_nofile(m <= 5) = 16,499`**, **`D(h_hom >= 1) = 16,349`** across ALL `m = 3..32`, **`D(m + p_fin >= 12) <= 16,349`**, and `SA-16` `Rppp` deadlocks `L <= 14,697` (`14,698` nofile).
-  - Entire open gap narrowed strictly to tail anchors with `6 <= m_Q <= 11`, `m_Q + p_Q <= 11`, `h_Q = 0`, `eff_ep(Q) = None`; closing the `164` `m = 6, p = 0` `K+{R,Q}` inventories (`t49`) immediately drops the upper bound by another `-149`/`-150` plies (`L <= 17,098`).
-  - Explicitly cites **Labelle (2015/2020)**, **Murphy VII (2020)**, and **Junyeop Yim (Aug 14, 2026, `arXiv:2608.14762`)** for the `17,697`-ply maximum legal chess game length.
-
-### Pillar 10 — Four-Captures Adversarial Defense Theorem (Both Colors Guaranteed Safe at `>= 29` Men)
-- **Scope:** Full Ordinary FIDE Chess (capture-budget safety game: immediate draw on Capture 4).
-- **Reports & Audits:** [`t12_audit_3cap.md`](reports/t12_audit_3cap.md) (3-Captures audit) + [`t34_four_captures.md`](reports/t34_four_captures.md) ([`t59`](reports/t59_qc_t34.md) **PASS**).
-- **Key Results:** Explicit deterministic 5-move fortress (`1. Nh3, 2. d3, 3. Be3, 4. Nc3, 5. Rg1`, zero White double pawn pushes) certified across all `21` both-color opening branches (**`11,891,086`** lossless DAG states, `0` cycles, `426` handoff seeds) and **`34,625`** closed abstract invariant states (**`71,013,793`** worst-case transitions, `41,047,591` Capture-4 exits, `0` failures). Clean-room verified against `clean_chess.hpp` (`103,785` concrete boards, `5,947,313` moves, `20,520` games, `62` Stockfish 18 d12–14 games, `0` mates).
-
-### Pillar 11 — Full Ordinary FIDE Automatic-Draw Lifts (`31p`/`30p`), Pure-Core Lean 4 Formalization (`226` Theorems), & Clean-Room C++20 Rebuild
-- **31-Piece & 30-Piece FIDE Automatic-Draw Lifts:**
-  - `t06` ([`t28`](reports/t28_qc_t06.md) PASS) + `t35` ([`t53`](reports/t53_qc_t35.md) **FINAL PASS**): Global 31p worst quiet clock slashed **`46 -> 28`** (`L <= 121`, non-edge `<= 25` / `L <= 124`, tag `00`: `46 -> 19` / `L <= 130`); 5 full-board families (`threeall`, `rook`, `24/36 front`, `4/16 step` `554.7M` states, `36/290 s5` `3.29B` targets) + `12,080/13,879` (`87.04%`) residual witnesses unconditionally closed ($L \le 150$).
-  - `t18` ([`t27`](reports/t27_qc_t18.md) FINAL PASS) + `t51` ([`t62`](reports/t62_qc_t51.md) **FINAL PASS**): **`Checkmate-47` `7,556/7,556` (`100%`)**, **Pre-$D$ Target A `6/6` (`100%`)**, **`double + third` `18,600/18,600` (`100%`)**, and `Four-Diagonals` finite certs (`117,566`) unconditionally FIDE-closed ($L \le 150$), including full `8.98B`-state exact BFS across all `36/36` `bc36` boards (`1 + eff <= 63 << 149`, including `tag=12` quiet `O-O-O` and `a3=1` `B1`), plus exhaustive `T` bulk upgrades (`qq/full` `10.08B`, `wave4/late/valid` `8/8` tags `1.39B`, `wide` `59.1M`, `closing` `1,384`).
-- **Pure-Core Lean 4 Formalization (`lean-checkmate/`):**
-  - Waves 1–3 ([`lean4_formalization.md`](reports/lean4_formalization.md), [`t36_lean4_wave2.md`](reports/t36_lean4_wave2.md), [`t50_lean4_wave3.md`](reports/t50_lean4_wave3.md); cold-audited [`t56_qc_lean3.md`](reports/t56_qc_lean3.md) **FINAL PASS**): **11 pure Lean 4.37.1 library modules (`10,532` lines, zero Mathlib)**, **226 audited theorems** in `Checkmate/AxiomCheck.lean` (`29` completely axiom-free, remaining `197` strictly subsets of `{propext, Classical.choice, Quot.sound}`), **0 `sorry`, 0 `admit`, 0 custom axioms, 0 `native_decide`**. Covers symmetry/involution accounting, FIDE 75-move/5-fold splicing & loop erasure, single-file `172/344` geometry, tree-certificate soundness, half-clock diameter lemmas, no-castling well-founded descent & path-level castling necessity, retrograde depth bounds, abstract-interpretation invariant defense (`3-Cap` & `4-Cap`), and the exact 54-shape 30p/13p partition.
-- **Clean-Room C++20 Engine & Inherited-Table Rebuild (`clean-room/`):**
-  - [`t20_cleanroom_qc.md`](reports/t20_cleanroom_qc.md) (**PASS**): Built zero-dependency single-header `clean_chess.hpp` (`627,940,761` perft nodes, `89/89` calibration checks, `3,274,058` assertions, `16/16` SHA-256 bit-exact rebuilds of inherited opening tables from `startpos`, and `290/290` `Checkmate-47` groups = `39,912,246,850` targets).
-- **Supporting Audits & Negative Results:**
-  - [`t05_vampire_hunt.md`](reports/t05_vampire_hunt.md): Adversarial hunt for placement-only checkmate vampires found `0` counterexamples and proved 5 structural no-go obstructions.
-  - [`t11_audit_pairing.md`](reports/t11_audit_pairing.md): Cold audit of the upstream pairing chain (`pairs/proof.py`, `model4/newseeds.py`, `reduction.md`).
-  - [`prior_art.md`](reports/prior_art.md): Full literature, OEIS, arXiv, and AI-math-repo freshness check through Dec 25, 2026 (`0` overlap on placement-only checkmate pairing, 4–6p censuses, global bounds, and bounded-capture defense; explicit prior-art credit to Yim 2026 / Labelle / Murphy on `17,697`).
+### Pillar 5 — Pure-Core Lean 4 Formalization (Waves 1–4 Complete, `292` Declarations, `0 sorry`)
+- **Scope:** Pure Lean 4.37.1 core (`Lake 5.0.0`, zero Mathlib or external dependencies).
+- **Reports & Audits:** [`lean4_formalization.md`](reports/lean4_formalization.md), [`t36_lean4_wave2.md`](reports/t36_lean4_wave2.md), [`t50_lean4_wave3.md`](reports/t50_lean4_wave3.md) ([`t56_qc_lean3.md`](reports/t56_qc_lean3.md) FINAL PASS), and **[`p6_lean4_wave4.md`](reports/universal_wb/p6_lean4_wave4.md)** ([`qc_p6_lean4_wave4.md`](reports/universal_wb/qc_p6_lean4_wave4.md) **FINAL PASS**).
+- **Key Metrics:** **`15` `.lean` files (`13,655` lines)**, **`292` audited declarations** (`226` Waves 1–3 + `66` Wave 4: `CageExitCutset.lean` `1,777` lines + `FideEpochVacuity.lean` `1,274` lines), `31/31` Lake jobs, **`0` errors, `0` warnings, `0` `sorry`, `0` custom axioms, `0` `native_decide`** (`46` completely axiom-free, `105` `Classical.choice`-free; full log at [`lean4_axioms_wave4.txt`](reports/universal_wb/lean4_axioms_wave4.txt)).
 
 ---
 
-## 12. Complete Cold Adversarial Audit Verdict Ledger (`t20..t67`)
+## Part II — Foundational Breakthrough Pillars (Cold-Audited `FINAL PASS`, Sections 6–16)
 
+### Pillar 6 — Total 30-Piece Checkmate Equality Across ALL Pawn Counts (`W(30, p) = B(30, p)` for `p = 0..16`, `W(30) = B(30)`)
+- **Scope:** Legal Move Graph (`0` residual layouts across all `p = 0..16`).
+- **Reports & Audits (`100% PASS` / `FINAL PASS`):** [`t01`/`t40`](reports/t40_qc_t01.md), [`t02`/`t39`](reports/t39_qc_t02.md), [`t03`/`t21`](reports/t21_qc_t03.md), [`t04`/`t23`](reports/t23_qc_t04.md), [`t07`/`t24`](reports/t24_qc_t07.md), [`t29`/`t43`](reports/t43_qc_t29.md), [`t30`/`t58`](reports/t58_qc_t30.md), [`t31`/`t45`](reports/t45_qc_t31.md), [`t32`/`t41`](reports/t41_qc_t32.md), [`t48`/`t63`](reports/t63_qc_t48.md), [`t64`/`t65`](reports/t65_qc_t64.md).
+- **Highlights:** Closed `13p` (`54` shapes / `1,498,590,000` layouts -> `0`), `16p` 8-intact (`2.56B` -> `0`, `47.56B` states), Universal Branch I (`t30`: `4.89B` locked + `14,609/14,609` `B*2 O-O`), `t48` (`0..14p = 0` globally), and `t64`'s final `Q/B + C` pre-$D$ corner-unlock gap (`572,900/572,900` full `generate_legal_moves()` replays, closing `12,757,500,000` `s_iiipred_qb_home` layouts -> `0`).
+
+### Pillar 7 — Universal No-Castling Checkmate Pairing (`W_0(n, p) = B_0(n, p)` for ALL `2 <= n <= 32`) & Sharp `4p` `O-O#` Obstruction
+- **Scope:** Theorem 1 in Legal Move Graph; Theorem 2 (`4p` & `6p` forced-`O-O#`) in Full Ordinary FIDE Chess.
+- **Reports & Audit:** [`t19_pairing_29p.md`](reports/t19_pairing_29p.md) · [`t22_qc_t19.md`](reports/t22_qc_t19.md) (**PASS**).
+- **Highlights:** Well-founded `(queens, free knights)` descent terminating at `Q+Q+C+C` (`1,032,428,620` target states, `0` misses); Global Castling-Necessity Theorem; sharp 4-piece 0-pawn forced-`O-O#` mate `8/8/8/8/8/8/5R2/k4RK1 b - -` (`71`/`74`-ply FIDE twins, `0` non-castling retractions).
+
+### Pillar 8 — Stage-3 Grand Domino Cascade (`W(29, 0..10)=B`, `W(28, 0..5)=B`, `W(27, 0..1)=B`)
+- **Scope:** Legal Move Graph (foundation for Stage 4 `P5` above).
+- **Reports & Audits:** [`t38_domino_29_27.md`](reports/t38_domino_29_27.md) ([`t55`](reports/t55_qc_t38.md) PASS) + [`t38_stage3_domino.md`](reports/t38_stage3_domino.md) ([`t66`](reports/t66_qc_t38_stage3.md) **FINAL PASS**).
+- **Highlights:** Exhaustive audit of `1,153,083` 30p -> 29p Capture-3 exits (`0` exits with `nb <= 4`), Depth-0 closure of all `122/122` `(5,10)` exits (`976` dual-engine replays), slashing `29p/11p` to `48,600,000`, `28p/6p` to `50,625`, and `27p/2p` to `105` (all subsequently closed to `0` in Stage 4 `P5`!).
+
+### Pillar 9 — Global Checkmate Lower Bound World Record (`55.44×` Boost)
+- **Scope:** Full Ordinary FIDE Chess.
+- **Reports & Audit:** [`t08_lower_bound.md`](reports/t08_lower_bound.md) · [`t52_qc_t08.md`](reports/t52_qc_t08.md) (**FINAL PASS**).
+- **Highlights:** Strictly injective zero-pawn `A56` families at `28p` (`273,128,683,898,530,475,924,147,297,674,670`), `27p` (`25,665,721,492,124,440,113,066,566,508,610`), and `26p` (`1,996,976,793,445,546,329,578,573,947,538`) per winner; exact 33-digit match across 3 counters; `5,360` isolated 4-box superset cases + `11,107` Step-2 + `7,702` Step-2.5 + `200/200` PGN replays (`max_hm = 128 < 150`, `max_rep = 1`).
+
+### Pillar 10 — Global Checkmate Upper Bound World Record (`-46.09%` / `1.855×` Tightening)
+- **Scope:** Full Ordinary FIDE Chess & Legal Move Graph.
+- **Reports & Audit:** [`t09_upper_bound.md`](reports/t09_upper_bound.md) · [`t67_qc_t09_upper_bound.md`](reports/t67_qc_t09_upper_bound.md) (**FINAL PASS**).
+- **Highlights:** Self-contained `Super-Pin` + `Hybrid-3Table-Pin` ($\sigma$-folded 3-table greedy-knapsack duality) improving `23` consecutive layers (`men = 6..28`), cutting global UB from `2.874921e44` to `1.549930e44` per winner (`-46.0879%`); `24,000/24,000` 7-prime CRT integers (`0` mismatches), `0 / 16,906` false rejections.
+
+### Pillar 11 — 32-Piece Lower & Upper Bound Breakthrough (`1.56B×` Gap Collapse)
+- **Scope:** Full Ordinary FIDE Chess (`Track B` valid in both FIDE & Move Graph).
+- **Reports & Audit:** [`t17_32p_bounds.md`](reports/t17_32p_bounds.md) · [`t42_qc_t17.md`](reports/t42_qc_t17.md) (**FINAL PASS**).
+- **Highlights:** Track A raises 32p LB `164,545,715.35×` (`146,167,087,344 -> 24,051,167,947,811,550,012`/winner, `max_hm <= 148 < 150`); Track B (`track_b_v6`) cuts 32p UB `9.4830×` (`1.3580e32 -> 14,320,119,883,886,474,086,356,072,489,380`/winner, `0/2,197` false exclusions); 32p gap collapsed `1.5604 × 10^9×`.
+
+### Pillar 12 — Complete Exact `2K + 6P` Checkmate Census (`81,340,116` / Winner)
+- **Scope:** Full Ordinary FIDE Chess.
+- **Reports & Audit:** [`t15_six_pawn.md`](reports/t15_six_pawn.md) · [`t57_qc_t15.md`](reports/t57_qc_t15.md) (**PASS**).
+- **Highlights:** Closed all `38,432,606` previously unresolved positions (`81,340,116` / winner, `162,680,232` combined, `0` unresolved), discovering **4 infinite-depth Rank-7 Dead-Wall (`dw`)** unreachable checkmates in `2v4`; `287,860` base + `4,880` spliced games verified in `clean_chess.hpp`.
+
+### Pillar 13 — Exact 6-Piece Checkmate Census Expansion (`330` Exact Inventories = `746,606,154` / Winner)
+- **Scope:** Full Ordinary FIDE Chess (placement-only).
+- **Reports & Audits:** [`t16_six_piece.md`](reports/t16_six_piece.md) ([`t44`](reports/t44_qc_t16.md) PASS) + [`t37_six_piece_kb2.md`](reports/t37_six_piece_kb2.md) ([`t60`](reports/t60_qc_t37.md) **FINAL PASS**).
+- **Highlights:** `SA-16` (`154` invs = `667,446,772`/winner, finishing `175/175` lone-attacker = `529,407,016` + 2 inf-depth `Rppp` deadlocks + 48 depth-5 exclusions) + `SA-37` (`36` `K+P+B+...` invs = `62,342,340`/winner, finishing `120/120` Bishop-no-R/Q = `203,967,940` and `260/260` minor+pawn = `220,784,982`) + `Guard-Proof` (`140` invs) = **`746,606,154`** / winner (**`1,493,212,308`** combined, `44.40×`).
+
+### Pillar 14 — Retrograde Depth Interval Shattered (`16,349 <= D <= 17,248` & `16,499 <= D_nofile <= 17,249`)
+- **Scope:** Full Ordinary FIDE Chess.
+- **Reports & Audits:** [`t10_depth_and_6p.md`](reports/t10_depth_and_6p.md) ([`t26`](reports/t26_qc_t10.md) PASS + `+1` LB lift) + [`t33_exact_depth.md`](reports/t33_exact_depth.md) ([`t54`](reports/t54_qc_t33.md) **FINAL PASS**).
+- **Highlights:** Cut `[11,530, 17,698]` gap by `-85.4%` to `[16,349, 17,248]` (and `[16,499, 17,249]` without file condition via literal `16,498`-ply witness); exact sharp `D(m<=5)=16,349`, `D_nofile(m<=5)=16,499`, `D(h_hom>=1)=16,349` across all `m=3..32`; explicitly cites Labelle (2015/2020), Murphy VII (2020), and **Junyeop Yim (Aug 14, 2026, `arXiv:2608.14762`)**.
+
+### Pillar 15 — Four-Captures Adversarial Defense Theorem (Both Colors Safe at `>= 29` Men)
+- **Scope:** Full Ordinary FIDE Chess (capture-budget safety game).
+- **Reports & Audits:** [`t12_audit_3cap.md`](reports/t12_audit_3cap.md) + [`t34_four_captures.md`](reports/t34_four_captures.md) ([`t59`](reports/t59_qc_t34.md) **PASS**).
+- **Highlights:** Deterministic 5-move fortress (`1. Nh3, 2. d3, 3. Be3, 4. Nc3, 5. Rg1`): `11,891,086` Layer-1 DAG states + `34,625` closed Layer-2 states (`71,013,793` transitions, `0` failures; `103,785` concrete boards + `62` Stockfish 18 games).
+
+### Pillar 16 — Full FIDE Automatic-Draw Lifts (`31p`/`30p`) & Clean-Room C++20 Rebuild
+- **31p & 30p FIDE Lifts:** [`t06`/`t28`](reports/t28_qc_t06.md) + [`t35`/`t53`](reports/t53_qc_t35.md) (**FINAL PASS**: 31p global clock `46 -> 28`, tag `00` `46 -> 19`, 5 full families + `12,080/13,879` witnesses unconditionally $L \le 150$) and [`t18`/`t27`](reports/t27_qc_t18.md) + [`t51`/`t62`](reports/t62_qc_t51.md) (**FINAL PASS**: 30p `C47` `7,556/7,556`, Pre-$D$ Target A `6/6`, `double+third` `18,600/18,600` $L \le 150$; `bc36` `8.98B`-state BFS `1+eff <= 63 << 149`).
+- **Clean-Room Engine (`clean-room/`):** [`t20_cleanroom_qc.md`](reports/t20_cleanroom_qc.md) (**PASS**: zero-dependency `clean_chess.hpp`, `627,940,761` perft nodes, `3,274,058` assertions, `16/16` SHA-256 bit-exact rebuilds, `39,912,246,850` targets).
+- **Supporting Corpus:** [`t05_vampire_hunt.md`](reports/t05_vampire_hunt.md), [`t11_audit_pairing.md`](reports/t11_audit_pairing.md), [`prior_art.md`](reports/prior_art.md), plus all 10 pure-math papers (`M1–M10`) and 4 referee reports (`R1–R4`) in [`reports/math_pincer/`](reports/math_pincer/).
+
+---
+
+## 17. Complete Cold Adversarial Audit Verdict Ledger
+
+### Wave 4 / Universal `W = B` Campaign (`Q1–Q5`, `SA-56`, `R1–R4`)
+| Audit | Target | Final Verdict | Clean-Room / Referee Highlights |
+|---|---|---|---|
+| [`qc_p1`](reports/universal_wb/qc_p1_extended_cage.md) | `P1` (Extended Cage `C_ext`) | **FINAL PASS** (R2) | `22.52M` edges, `0` internal mates, `0` re-entries, exact `30` buckets |
+| [`qc_p2`](reports/universal_wb/qc_p2_exit_splicing.md) | `P2` (Non-Starved Splicing) | **FINAL PASS** (R3) | `30/30` Non-Starved + `11/30` starved, `68` C++20 + `43` Py pairs, `0` `-Werror` warnings |
+| [`qc_p3`](reports/universal_wb/qc_p3_starved_door6.md) | `P3` (Starved Door-6 & Lifting) | **FINAL PASS** (R3) | `26,434` primary pairs, `357,168` Part-1C `0` mutual traps, `240,640` sweep `0` mates, `132` Reg-II (`2,392` exits) |
+| [`qc_p4`](reports/universal_wb/qc_p4_vampire_and_960.md) | `P4` (`#518` Hunt & `960/960`) | **FINAL PASS** (R2) | `1,040/1,040` defeats (`22/22` seeds, `15/15` CR), `960/960` (`108/394/458`, `58` $\neg\mathcal{E}_3$), `899/899` witnesses |
+| [`qc_p5`](reports/universal_wb/qc_p5_domino_stage4.md) | `P5` (Stage-4 Domino) | **FINAL PASS** | 5 new layers (`29p/11p`, `28p/6..7p`, `27p/2..3p`), `158,176` replays, `26/26 SHA256SUMS` |
+| [`qc_p6`](reports/universal_wb/qc_p6_lean4_wave4.md) | `P6` (Lean 4 Wave 4) | **FINAL PASS** (R2) | `15` files (`13,655` lines), `292/292` axiom checks, `31/31` Lake jobs, `0` forbidden tokens |
+| [`r02`](reports/math_pincer/r02_referee_m08_m02_m10.md) | `M8` (`W_0^{FIDE}=B_0^{FIDE}`), `M2`, `M10` | **FINAL PASS (`M8` R5)** | 5-round pure-math referee certification of `M8` (`<= 105 << 149` plies) & `k`-fold vacuity |
+| [`r01`](reports/math_pincer/r01_referee_m09_m04_m03.md), [`r03`](reports/math_pincer/r03_referee_m06_m05_m07.md), [`r04`](reports/math_pincer/r04_referee_m01.md) | `M1, M3–M7, M9` | **Complete Referees** | Surfaced `P_kill`, `noCastlingUsed` sink, & `RKNNBBQR` — all resolved in `P1–P6` |
+
+### Waves 1–3 (`t20..t67`)
 | Audit Track | Audited Target | Final Verdict | Clean-Room Highlights |
 |---|---|---|---|
 | [`t20`](reports/t20_cleanroom_qc.md) | Baseline archive (`Open Problem #5`) | **PASS** | `627.9M` perft, `3.27M` assertions, `16/16` SHA-256 exact rebuilds |
-| [`t21`](reports/t21_qc_t03.md) | `t03` (30p/13p pre-$D$ home) | **PASS** (R2) | All Subcase 1b `turn=0` seeds patched & verified |
-| [`t22`](reports/t22_qc_t19.md) | `t19` (`W_0(n)=B_0(n)` all `n`) | **PASS** (R2) | `1.032B` targets reproduced; Thm 3 `3+3` shapes patched |
-| [`t23`](reports/t23_qc_t04.md) | `t04` (30p/13p post-$D$ home) | **FINAL PASS** (R2) | `43,428` branches + `178` retrograde proofs verified in `clean_chess.hpp` |
-| [`t24`](reports/t24_qc_t07.md) | `t07` (30p 14–16p architecture) | **PASS** (R2) | `s5/plus.cpp:56` domain bug patched & re-verified |
-| [`t26`](reports/t26_qc_t10.md) | `t10` (`D` bounds & `6v0`) | **PASS** *(+1 LB)* | `D <= 17,248` PASS; disproved `16,348` sharp via `16,348`-ply witness (`D >= 16,349`) |
-| [`t27`](reports/t27_qc_t18.md) | `t18` (30p FIDE lift) | **FINAL PASS** (R2) | `12,812/12,812` TRUE-`KQkq` games in `clean_chess.hpp`; all 5 R1 blockers resolved |
-| [`t28`](reports/t28_qc_t06.md) | `t06` (32p/31p FIDE lift) | **PASS** (R2) | All 9 R1 defects cleared & re-verified |
-| [`t39`](reports/t39_qc_t02.md) | `t02` (13p `{e,f,g,h}` interr.) | **FINAL PASS** (R2) | `2,032/2,032` branches + Suffix/Global Loop-Erasure locked |
-| [`t40`](reports/t40_qc_t01.md) | `t01` (13p `{a,b,c,d}` interr.) | **PASS** | `2,159/2,159` branches + `9,119` raw games verified |
-| [`t41`](reports/t41_qc_t32.md) | `t32` (`III-preD` 14–16p) | **PASS** | `0` residuals on `retake`, `O×P`, `O×N`, `unres B`, `44` Upper `PxN` |
-| [`t42`](reports/t42_qc_t17.md) | `t17` (32p Lower & Upper) | **FINAL PASS** (R2) | Track A 20-digit exact; Track B `v6` diagonal-door fix verified (`0/2,197` false excl.) |
-| [`t43`](reports/t43_qc_t29.md) | `t29` (30p 16p 8-intact) | **PASS** | `47.56B` states + `67,386` FIDE games verified |
-| [`t44`](reports/t44_qc_t16.md) | `t16` (6p `154` invs) | **PASS** | `667,446,772` exact, 2 `Rppp` inf-depth deadlocks & 48 `fail5` verified |
-| [`t45`](reports/t45_qc_t31.md) | `t31` (`13,467` 30p interr.) | **PASS** | `49,677` full game replays, `13,181/13,467` closed (`286` exact residuals) |
-| [`t52`](reports/t52_qc_t08.md) | `t08` (Global Lower `55.44×`) | **FINAL PASS** (R2) | `5,360` 4-box + `11,107` Step-2 + `7,702` Step-2.5 + `200/200` PGNs in `clean_chess.hpp` |
-| [`t53`](reports/t53_qc_t35.md) | `t35` (31p FIDE closer) | **FINAL PASS** (R2) | `0`-byte diffs on 4/4 patched C++ verifiers; all 6 R1 findings cleared |
-| [`t54`](reports/t54_qc_t33.md) | `t33` (Exact Retrograde Depth) | **FINAL PASS** (R2) | `16,498`-ply witness dual-verified; all 4 R1 Gate-2/verifier defects patched |
-| [`t55`](reports/t55_qc_t38.md) | `t38` Stage 2 (`29p/8p` domino) | **PASS** | `22,818` full games + `930` proof trees in `clean_chess.hpp` |
-| [`t56`](reports/t56_qc_lean3.md) | `t50` (Lean 4 Waves 1–3) | **FINAL PASS** (R2) | `27/27` Lake jobs, `226/226` axiom checks, `0` forbidden tokens, 5/5 Gate-2 fixes |
-| [`t57`](reports/t57_qc_t15.md) | `t15` (`2K + 6P` exact census) | **PASS** | `287,860` base + `4,880` spliced games + `4` `dw` barriers in `clean_chess.hpp` |
-| [`t58`](reports/t58_qc_t30.md) | `t30` (30p Branch I universal) | **FINAL PASS** (R2) | All `14,609/14,609` `B*2 O-O` moves clean-room verified |
-| [`t59`](reports/t59_qc_t34.md) | `t34` (Four-Captures defense) | **PASS** | `11.89M` L1 + `34,625` L2 states (`71.0M` trans.) + `103,785` concrete boards |
-| [`t60`](reports/t60_qc_t37.md) | `t37` (6p `K+P+B+...` `36` invs) | **FINAL PASS** (R2) | `62,342,340` exact; `PPBr`/`PNBr`/`PBBr` retained-rights Option A remediation verified |
-| [`t61`](reports/t61_qc_t25.md) | `t25` (32p FIDE closer) | **PAUSED (R4)** | R1–R3 caught Stage-1 bugs; R4 patched & paused (see §13) |
-| [`t62`](reports/t62_qc_t51.md) | `t51` (30p FIDE closer) | **FINAL PASS** (R2) | `bc36` `tag=12 O-O-O` + `a3=1 B1` + `second.cpp` all clean-room verified (`0` mismatches) |
-| [`t63`](reports/t63_qc_t48.md) | `t48` (30p 14–16p closer) | **FINAL PASS** (R2) | `44/44 SHA256SUMS`, `51,477` FIDE games, `0..14p = 0`, `s_iiipred_qb_home` handed to `t64` |
-| [`t65`](reports/t65_qc_t64.md) | `t64` (30p total closure) | **PASS** | `572,900/572,900` full `generate_legal_moves()` replays; `0` `CX6`; `W(30)=B(30)` closed |
-| [`t66`](reports/t66_qc_t38_stage3.md) | `t38` Stage 3 (Grand Domino) | **FINAL PASS** | `1,153,083` Cap-3 exits + `976` dual-engine replays of `122/122` certs |
-| [`t67`](reports/t67_qc_t09_upper_bound.md) | `t09` (Global Upper `-46.09%`) | **FINAL PASS** (R2) | `0/16,906` false excl., `24,000/24,000` CRT, $\sigma$-folding Gate-2 lock |
+| [`t21`](reports/t21_qc_t03.md) · [`t23`](reports/t23_qc_t04.md) · [`t39`](reports/t39_qc_t02.md) · [`t40`](reports/t40_qc_t01.md) | `t01–t04` (`30p/13p` closure) | **PASS / FINAL PASS** | `4,191` interruptions + pre/post-$D$ home (`43,428`) -> `0` residuals |
+| [`t22`](reports/t22_qc_t19.md) | `t19` (`W_0(n)=B_0(n)` all `n`) | **PASS** (R2) | `1.032B` targets reproduced; sharp `4p` `O-O#` verified |
+| [`t24`](reports/t24_qc_t07.md) · [`t41`](reports/t41_qc_t32.md) · [`t43`](reports/t43_qc_t29.md) · [`t45`](reports/t45_qc_t31.md) · [`t58`](reports/t58_qc_t30.md) · [`t63`](reports/t63_qc_t48.md) · [`t65`](reports/t65_qc_t64.md) | `t07, t29–t32, t48, t64` (`W(30)=B(30)`) | **100% PASS / FINAL PASS** | All 30-piece branches (`0..16p`) closed to `0` residuals; `572,900/572,900` unlock replays |
+| [`t26`](reports/t26_qc_t10.md) · [`t54`](reports/t54_qc_t33.md) | `t10, t33` (Retrograde Depth `D`) | **FINAL PASS** (R2) | `16,349 <= D <= 17,248`, `16,499 <= D_nofile <= 17,249` dual-verified |
+| [`t27`](reports/t27_qc_t18.md) · [`t28`](reports/t28_qc_t06.md) · [`t53`](reports/t53_qc_t35.md) · [`t62`](reports/t62_qc_t51.md) | `t06, t18, t35, t51` (`31p`/`30p` FIDE lifts) | **FINAL PASS** (R2) | 31p `<= 28`, tag `00 <= 19`; 30p `C47` `7,556/7,556`, Target A `6/6`, `double+third` `18,600/18,600` |
+| [`t42`](reports/t42_qc_t17.md) | `t17` (32p Lower & Upper) | **FINAL PASS** (R2) | Track A `164.5M×`, Track B `v6` `-89.45%` (`0/2,197` false excl.) |
+| [`t44`](reports/t44_qc_t16.md) · [`t57`](reports/t57_qc_t15.md) · [`t60`](reports/t60_qc_t37.md) | `t15, t16, t37` (Exact `2K+6P` & 6p Censuses) | **PASS / FINAL PASS** | `2K+6P = 81,340,116`; 6p `330` invs = `746,606,154` / winner |
+| [`t52`](reports/t52_qc_t08.md) · [`t67`](reports/t67_qc_t09_upper_bound.md) | `t08` (Global LB) & `t09` (Global UB) | **FINAL PASS** (R2) | `55.44×` LB + `-46.09%` UB (`24,000/24,000` CRT, `0/16,906` false excl.) |
+| [`t55`](reports/t55_qc_t38.md) · [`t66`](reports/t66_qc_t38_stage3.md) | `t38` Stages 2 & 3 (Domino) | **FINAL PASS** | `1,153,083` Cap-3 exits + `976` dual-engine replays |
+| [`t56`](reports/t56_qc_lean3.md) | `t50` (Lean 4 Waves 1–3) | **FINAL PASS** (R2) | `226/226` audited theorems, `0` forbidden tokens *(extended to `292` in Wave 4)* |
+| [`t59`](reports/t59_qc_t34.md) | `t34` (Four-Captures defense) | **PASS** | `11.89M` L1 + `34,625` L2 states (`71.0M` trans.) |
+| [`t61`](reports/t61_qc_t25.md) | `t25` (32p FIDE closer) | **PAUSED (R4)** | R4 patched & paused cleanly (see §18) |
 
 ---
 
-## 13. Paused In-Progress Checkpoints (Strictly Segregated from Signed-Off Totals)
+## 18. Paused In-Progress Checkpoints (Strictly Segregated from Signed-Off Totals)
 
-1. **`t25_fide32_diam` (`SA-25`, 32-Piece Unconditional FIDE Quiet-Diameter Closer):**
-   - Full checkpoint: [`tracks/t25_fide32_diam/PAUSE_CHECKPOINT.md`](tracks/t25_fide32_diam/PAUSE_CHECKPOINT.md).
-   - Round-4 surgical fixes (`R3-1`, `R3-2`, `eval_exit`) are compiled and passed on `exact_ah5_complete` (`OK=70/70`, `CSO=8/8`, `tot_unr=0`, `WORST GRAND=89 <= 149`). Pending on resume: run `exact_stage13_14_airtight all` (~35s), run full `verify_t25_all.py` (~165s), update `reports/t25_fide32_diam.md`, and complete `SA-61` Round-4 sign-off.
-2. **`t49_six_piece_rq` (`SA-49`, 6-Piece Pawnless `K+{R,Q}` Exact Census):**
-   - Full checkpoint: [`tracks/t49_six_piece_rq/PAUSE_CHECKPOINT.md`](tracks/t49_six_piece_rq/PAUSE_CHECKPOINT.md), [`six_piece_rq_exact_157_checkpoint.csv`](tracks/t49_six_piece_rq/six_piece_rq_exact_157_checkpoint.csv), [`pawnless_fail5_fens_checkpoint.tsv`](tracks/t49_six_piece_rq/pawnless_fail5_fens_checkpoint.tsv).
-   - Paused cleanly at **`157 / 164` (`95.7%`) exact inventories = `31,568,230,384` per winner** (`63,136,460,768` both colors, `0` unresolved), completing `100%` of `w = 2` (`70/70`), `100%` of `w = 3` (`64/64`), and `100%` of pawnless Rook-only (`64/64`), discovering **16 dual-verified pawnless depth-5 exclusions** (`NNQQ`: 4, `NBQQ`: 12) and **22 odd castling-forced inventories**.
-   - Pending on resume (~35–45 min): close final `7` `A2` Queen inventories (`NQQQ, NRRQ, BQQQ, NBRQ, BRRQ, NRQQ, BRQQ`), dual-verify all new depth-5 exclusions, write `reports/t49_six_piece_rq.md`, and complete cold adversarial audit before merging into `data/Updated-Supply-Bounds-Master.csv`.
+1. **`t25_fide32_diam` (`SA-25`, 32-Piece Unconditional FIDE Quiet-Diameter Closer):** [`tracks/t25_fide32_diam/PAUSE_CHECKPOINT.md`](tracks/t25_fide32_diam/PAUSE_CHECKPOINT.md). Round-4 fixes compiled & passed on `exact_ah5_complete` (`70/70`, `CSO 8/8`, `tot_unr = 0`). Pending on resume (~4 min): `exact_stage13_14_airtight all`, `verify_t25_all.py`, report sync, and `SA-61` Round-4 sign-off.
+2. **`t49_six_piece_rq` (`SA-49`, 6-Piece Pawnless `K+{R,Q}` Exact Census):** [`tracks/t49_six_piece_rq/PAUSE_CHECKPOINT.md`](tracks/t49_six_piece_rq/PAUSE_CHECKPOINT.md), [`six_piece_rq_exact_157_checkpoint.csv`](tracks/t49_six_piece_rq/six_piece_rq_exact_157_checkpoint.csv), [`pawnless_fail5_fens_checkpoint.tsv`](tracks/t49_six_piece_rq/pawnless_fail5_fens_checkpoint.tsv). Paused at **`157 / 164` (`95.7%`) = `31,568,230,384` / winner** (`63,136,460,768` combined, `16` dual-verified pawnless depth-5 exclusions, `22` odd inventories). Pending on resume (~35–45 min): final `7` `A2` Queen inventories + cold audit before merging into `data/Updated-Supply-Bounds-Master.csv`.

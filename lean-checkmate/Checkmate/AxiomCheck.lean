@@ -1,11 +1,11 @@
 /-
   Checkmate/AxiomCheck.lean
 
-  Exhaustive `#print axioms` verification of every main theorem across all eleven
+  Exhaustive `#print axioms` verification of every main theorem across all thirteen
   modules (`Symmetry`, `Splicing`, `SingleFile`, `TreeCert`, `HalfClock`,
   `NoCastleDescent`, `RetrogradeDepth`, `FideLoopErasure`, `InvariantDefense`,
-  `CastlingNecessity`, `Partition30p13p`), confirming ZERO `sorryAx`, ZERO
-  `native_decide`, and ZERO custom axioms.
+  `CastlingNecessity`, `Partition30p13p`, `CageExitCutset`, `FideEpochVacuity`),
+  confirming ZERO `sorryAx`, ZERO `native_decide`, and ZERO custom axioms.
 -/
 
 import Checkmate
@@ -257,3 +257,73 @@ import Checkmate
 #print axioms Checkmate.Partition30p13p.partial_quadrant_eliminations
 #print axioms Checkmate.Partition30p13p.four_quadrant_closure_imp_30p13p_colorEquality
 #print axioms Checkmate.Partition30p13p.q3_q4_exact_ledger_identities
+
+-- 12. Checkmate/CageExitCutset.lean
+#print axioms Checkmate.CageExitCutset.SymGameGraph.paired_forward_closed
+#print axioms Checkmate.CageExitCutset.SymGameGraph.unpaired_step_backward
+#print axioms Checkmate.CageExitCutset.SymGameGraph.unpaired_backward_closed
+#print axioms Checkmate.CageExitCutset.SymGameGraph.walk_exit_cutset_dec
+#print axioms Checkmate.CageExitCutset.SymGameGraph.walk_exit_cutset
+#print axioms Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_no_vampires_dec
+#print axioms Checkmate.CageExitCutset.SymGameGraph.tauBijectionOfNoVampires
+#print axioms Checkmate.CageExitCutset.SymGameGraph.wb_eq_of_all_mates_paired
+#print axioms Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_implies_wb_eq
+#print axioms Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_noCastle_sink
+#print axioms Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_pure_P
+#print axioms Checkmate.CageExitCutset.SymGameGraph.separator_iff_no_vampires
+#print axioms Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_imp_mateSystem
+#print axioms Checkmate.CageExitCutset.SymGameGraph.k4_composition_invol
+#print axioms Checkmate.CageExitCutset.SymGameGraph.k4_shadow_collapse
+#print axioms Checkmate.CageExitCutset.SymGameGraph.k4_sym_hub_collapse
+#print axioms Checkmate.CageExitCutset.SymGameGraph.k4_regime_dichotomy
+#print axioms Checkmate.CageExitCutset.SymGameGraph.k4_shuttle_lift
+#print axioms Checkmate.CageExitCutset.SymGameGraph.bipartite_parity_cage_sound
+#print axioms Checkmate.CageExitCutset.knightMove_flips_sqColor
+#print axioms Checkmate.CageExitCutset.knightPairParity_swap
+#print axioms Checkmate.CageExitCutset.knightPairParity_step
+#print axioms Checkmate.CageExitCutset.rknnPhi_step_invariant
+#print axioms Checkmate.CageExitCutset.rknnPhi_walk_invariant
+#print axioms Checkmate.CageExitCutset.chess960_rknnbbqr_P1_unpaired
+#print axioms Checkmate.CageExitCutset.SplitMateSystem.W_decompose
+#print axioms Checkmate.CageExitCutset.SplitMateSystem.B_decompose
+#print axioms Checkmate.CageExitCutset.SplitMateSystem.U_decompose
+#print axioms Checkmate.CageExitCutset.SplitMateSystem.V_decompose
+#print axioms Checkmate.CageExitCutset.SplitMateSystem.vampire_conservation_and_mod2
+#print axioms Checkmate.CageExitCutset.SplitMateSystem.vampire_conservation_indexed_by_castling_requirement
+#print axioms Checkmate.CageExitCutset.sigma_parity_law
+#print axioms Checkmate.CageExitCutset.k4_sigma_parity_and_mod4
+#print axioms Checkmate.CageExitCutset.toy_cage_cutset_nonvacuity
+#print axioms Checkmate.CageExitCutset.toy_cage_cutset_mateSystem_nonvacuity
+#print axioms Checkmate.CageExitCutset.terminal_crZero_not_sufficient_without_noCastlingUsed
+
+-- 13. Checkmate/FideEpochVacuity.lean
+#print axioms Checkmate.FideEpochVacuity.PointwiseLe.length_eq
+#print axioms Checkmate.FideEpochVacuity.PointwiseLe.all_le
+#print axioms Checkmate.FideEpochVacuity.PointwiseLe.epochClockOk_mono
+#print axioms Checkmate.FideEpochVacuity.epochClockOkFrom_zero_iff
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.epochLengths_length
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.lastResetPly_add_endClock_zero
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.clockBound_iff_epochClockOk
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.cycle_hasReset_false
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.disjoint_across_reset
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.epochLengths_append_quiet
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.pointwiseLe_drop_quiet
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.pointwiseLe_cons
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.loopErase_spec
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.Walk.simple_path_compression
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.fide_kfold_vacuity
+#print axioms Checkmate.FideEpochVacuity.EpochGraph.fide_kfold_vacuity_card
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_clockTrace
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_epochLengths
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_resetIndices
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_repCount
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_kFoldOk
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_clockBound
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_vertices_invol
+#print axioms Checkmate.FideEpochVacuity.SymEpochGraph.post_reset_150_tau_symmetry
+#print axioms Checkmate.FideEpochVacuity.lex3Lt_irrefl
+#print axioms Checkmate.FideEpochVacuity.lex3Lt_trans
+#print axioms Checkmate.FideEpochVacuity.chessPsi_m8_lemma31
+#print axioms Checkmate.FideEpochVacuity.chessRules_fide_kfold_vacuity
+#print axioms Checkmate.FideEpochVacuity.demo_fivefold_compression_and_tau_witness
+#print axioms Checkmate.FideEpochVacuity.demo_ply150_tau_symmetry_witness

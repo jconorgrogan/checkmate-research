@@ -1,0 +1,14 @@
+import Checkmate
+#print axioms Checkmate.CageExitCutset.finiteSubtype
+#print axioms Checkmate.CageExitCutset.card_finiteSubtype
+#print axioms Checkmate.CageExitCutset.SymGameGraph.mateSystemOf
+#check @Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_imp_mateSystem
+#check @Checkmate.CageExitCutset.toy_cage_cutset_mateSystem_nonvacuity
+#check @Checkmate.CageExitCutset.SplitMateSystem.W_decompose
+#check @Checkmate.CageExitCutset.SplitMateSystem.B_decompose
+#check @Checkmate.CageExitCutset.SplitMateSystem.U_decompose
+#check @Checkmate.CageExitCutset.SplitMateSystem.V_decompose
+#check @Checkmate.CageExitCutset.SplitMateSystem.vampire_conservation_and_mod2
+#check @Checkmate.CageExitCutset.SplitMateSystem.vampire_conservation_indexed_by_castling_requirement
+#check @Checkmate.CageExitCutset.k4_sigma_parity_and_mod4
+#check @Checkmate.FideEpochVacuity.chessPsi_m8_lemma31

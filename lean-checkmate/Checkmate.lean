@@ -9,3 +9,5 @@ import Checkmate.FideLoopErasure
 import Checkmate.InvariantDefense
 import Checkmate.CastlingNecessity
 import Checkmate.Partition30p13p
+import Checkmate.CageExitCutset
+import Checkmate.FideEpochVacuity
