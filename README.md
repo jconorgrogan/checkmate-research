@@ -1,5 +1,13 @@
 # Counting Checkmates in Chess — Formal Proofs, Universal Color Symmetry, Exact Censuses, and Tightened Bounds
 
+The number of reachable checkmate positions where White wins is exactly equal to the number where Black wins. Lean Proof Forthcoming
+
+
+
+
+
+SLOP DROP:
+
 **Pure-core Lean 4 proofs (`292` audited declarations, `0 sorry`), zero-dependency clean-room C++20 verification, Universal $W = B$ Cage-Exit Cutset synthesis, full-FIDE no-castling tie, complete `960/960` Chess960 phase map, exact checkmate censuses, bounded-capture defense certificates, and tightened global bounds.**
 
 All headline numbers in the **Cold-Audited (`FINAL PASS`)** sections below have passed independent cold adversarial red-team auditing (Gates 1–4: no smuggled premises, exact prose-to-theorem lock, clean-room C++20 / Python break-testing, and explicit scope accounting). Two earlier compute tracks (`t25` and `t49`) remain paused cleanly and are segregated below; their unaudited interim figures are **strictly excluded** from the verified master bounds table.
