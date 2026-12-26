@@ -16,6 +16,16 @@ Pair each White-winning board and turn with its Black-winning reflection, counti
 2. **Distributional symmetry (Chiral Balance Conjecture, open)** says **`N(a, b) = N(b, a)`** for every pair of multiplicities. This implies directional symmetry and global full-state equality because `W − B = Σ (a − b) N(a, b)`. Each term cancels its transpose. Global equality alone would allow different gap sizes to offset one another.
 3. **Structural symmetry** would give every reachable mask its exact color-swapped counterpart on the reflected board. This forces `a = b` on each pair and implies level 2. The example below disproves level 3.
 
+### Generalized Hidden-History Chirality (Beyond 8×8 Chess)
+
+**Setup.** Consider any finite, deterministic, alternating-turn system whose rules respect a mirror involution τ that exchanges players. The only initial asymmetry is one bit specifying who moves first. Each full state `x = (v, h)` consists of a visible state `v` and history bits `h` that are causally inert at termination.
+
+**What can an observer infer?** Fix a starter and an observation π that respects reflection. A terminal observation `π(x)` is chiral if it is reachable from that start but `τ(π(x))` is not. Seeing it alone identifies the starter. **Hidden-history chirality** occurs when no visible terminal state `v` is chiral (visible erasure), yet some full terminal state `(v, h)` is chiral (hidden survival).
+
+**Open question.** Mirror symmetry alone cannot guarantee balance. In a two-move game, the first mover locks a bit recording their identity and the second must pass. If the visible result names the first mover as winner, a Player 1 start gives one reachable history for a Player 1 win and none for its mirror (`1 vs 0`).
+
+After visible erasure, let `a` and `b` count distinct reachable histories on the two sides of each visible mirror pair, ordered by player as above. **Which structural conditions on the transition graph force global conservation of distinguishability, `N(a, b) = N(b, a)`, even when `a ≠ b` locally?** In higher dimensions, exhaustive search for balance or optimal play can become impractical, motivating structural invariants. In unbounded systems capable of simulating arbitrary computations, both decision problems can be undecidable.
+
 ## One board pair, 32 states
 
 For **`M_KQkq_30`** the Black-winning board and turn are
