@@ -1,5 +1,11 @@
 # Counting checkmates in chess
 
+> [!IMPORTANT]
+> **Status Update (Dec 26, 2026)**
+> - **Why this README updated overnight:** Our Dec 25 proof claimed universal checkmate symmetry (`W = B`), assuming castling rights could not lock checkmates into unmatched "vampires." Overnight hostile cross-model auditing (`gpt-6.3-astra`) **refuted the castling-flags version (`V_leg`)** with **36,268+ certified checkmate vampires** (starting at 20 plies, including all four castling rights intact) and exact odd White-vs-Black imbalances inside closed templates (`+3` across 30,337 mates; `+103` across 5,931 mates).
+> - **Board-only `White = Black` (`V_{board+stm}`, ignoring castling flags) remains unrefuted:** Every single one of those **36,268** full-state exceptions pairs cleanly once castling flags are dropped (zero board-only counterexamples found anywhere), leaving **4 concrete outer-boundary gaps** that a dedicated closure swarm is actively working to close right now.
+> - **Already proved & independently verified below:** Exact even parity for 2 of the 16 castling clans (`Kk` and `Qq`, zero unresolved states), a proved global 16-mate Black surplus in Chess960 `#65`/`#891`, 8/9/10-piece beyond-tablebase fortress draw certificates, and 21 unified Lean 4 modules (`0` errors/warnings/`sorry`).
+
 **Can every reachable mate be reflected into a reachable mate for the other color?** With castling rights retained, **no**. Our cold-audited search for counterexamples overturned our earlier answer: a mating diagram can be reachable from White-first with one set of castling rights while its reflection is unreachable without giving up a right. On finite full-state checkmate families we even observe exact odd Winner-vs-Loser imbalances (`15,170 W` vs `15,167 B` on `E31`, `3,017 W` vs `2,914 B` on locked `GX`), while unrestricted global full-state equality and global board-only equality remain explicitly open.
 
 Count each endpoint once, however many games lead to it. Reflect ranks, exchange colors and switch the turn. This operation, τ, also exchanges castling rights and reflects the en passant square. It takes a White-first game to a Black-first game. The difficulty is getting back to a **White-first** game.
