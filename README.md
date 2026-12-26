@@ -40,6 +40,46 @@ Like the Four-Color Theorem and the Boolean Pythagorean Triples proof, this resu
 
 ---
 
+## Chiral Mates (Hidden-History Asymmetry)
+
+A **Chiral Mate** (called a *checkmate vampire* in [earlier reports](VAMPIRE_PARITY_REPORT.md)) is a reachable checkmate whose mirror is unreachable when we track unused castling rights. To mirror a position, flip the ranks, swap colors and the side to move, and give each castling right to the opposite color. Nobody can castle after mate, yet those four invisible bits can still tell us who moved first.
+
+In the two games below, the pawns restrict which pieces can move, and the kings and rooks tied to the surviving rights must stay home, leaving no way to spend the extra turn the mirror needs. Forget the rights at mate and every board pairs again against its mirror, sometimes by a different route.
+
+| Black wins in 20 plies · `KQkq` | White wins in 29 plies · `Kkq` |
+|---|---|
+| [![Black queen on g3 mates White on e1](assets/chiral_mate_kqkq_20ply.png)](assets/chiral_mate_kqkq_20ply.svg) | [![White queen on g6 mates Black on e8](assets/chiral_mate_mvamp30_29ply.png)](assets/chiral_mate_mvamp30_29ply.svg) |
+
+*Pieces by Cburnett via python-chess ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)). Click either board for the SVG.*
+
+**`M_KQkq_30`** retains all four rights and ties for shortest [in the searched families](VAMPIRE_PARITY_REPORT.md#3-shortest-found-full-state-vampires-20-plies-in-searched-families-a04). The unrestricted minimum remains open.
+
+```pgn
+1. Na3 Nf6 2. Nc4 Ne4 3. Nb6 axb6 4. Nf3 Nc6 5. Ne5 Na7 6. Nc4 Nc3
+7. Na5 Ncb5 8. Nc6 dxc6 9. f3 Qd6 10. h3 Qg3# 0-1
+```
+
+**`M_VAMP_30`** is the original 29-ply example. Its [mirror board is reachable in 38 plies](VAMPIRE_PARITY_REPORT.md#one-mate-two-questions) with only `k`, while the exact mirror requires `KQk`.
+
+```pgn
+1. Na3 Na6 2. Rb1 Nc5 3. Nc4 Nb3 4. Na5 Na1 5. Nc6 Nf6 6. Nxd8 Ne4
+7. Ne6 Nc5 8. Nf3 Ne4 9. Nfd4 Nc5 10. Nb5 Ne4 11. Nc3 Nc5 12. Na4 Ncb3
+13. cxb3 f6 14. Qc2 h6 15. Qg6# 1-0
+```
+
+### Global Chiral Symmetry / Cancellation Conjecture
+
+**Local symmetry already fails.** The [A04 audit](reports/phase3/a04_astra_psi_and_vleg_checkmate_audit.md) found odd imbalances in two closed families.
+
+| Family | White wins | Black wins | Δ (White − Black) |
+|---|---:|---:|---:|
+| Complete `E31` | 15,170 | 15,167 | +3 |
+| Locked `GX` (30 pieces, 15 pawns) | 3,017 | 2,914 | +103 |
+
+**Conjecture (open).** Across all 16 castling-right masks, White-winning and Black-winning Chiral Mates cancel exactly, giving `W = B` in clockless full-state chess (`V_leg`). Every other mate already has a mirror partner, so any uncancelled difference would be a permanent net imbalance in the full count.
+
+How many distinct castling-right masks can reach each mating board? The distribution of this **multiplicity** by winning color remains open. Counting each board once gives the proved board-only equality. Weighting each board by its multiplicity gives the full-state totals at issue.
+
 ## Theorem 1: Universal Board-Only `W(n, p) = B(n, p)` & Exact Global Parity
 
 **Statement:** Under clockless standard legal chess rules (legal moves, castling, legal effective en passant, and promotions enforced), count each reachable checkmate board `(board, side-to-move)` once, forgetting unused castling flags at the terminal board. For every piece count `n` (`2 <= n <= 32`) and every pawn count `p` (`0 <= p <= 16`), the reachable checkmate sets are mirror-identical (`Mate k -> Mate (rev k)`) and **`W(n, p) = B(n, p)`**. Moreover, both the pure no-castling reachable set and the standard board-plus-turn reachable set have **ODD** cardinality (`|R_{0,leg}(s_0)| mod 2 = 1` and `|R_{board+stm}(s_0)| mod 2 = 1`), with exact White-start-only cardinality **`2,079,173,445`**.
