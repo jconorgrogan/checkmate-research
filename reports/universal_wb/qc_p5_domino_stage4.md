@@ -1,3 +1,5 @@
+> Historical Archive Notice (Dec 25, 2026): This referee log predates the Dec 26 Phase 3 refutations of full-state E_3 / Psi and the Dec 26 C1-C15 hybrid board-only closure. See README.md, MASTER_EXECUTIVE_REPORT.md, and reports/closure/c15_independent_cleanroom_verifier.md for authoritative current status.
+
 # Cold Adversarial Red-Team Audit (`Q5`) of `P5`: Stage-4 Castling Domino Closure ($W(29, 11) = B(29, 11)$, $W(28, 6..7) = B(28, 6..7)$, $W(27, 2..3) = B(27, 2..3)$)
 
 - **Auditor:** `Q5` (Cold Adversarial Red-Team, Gates 1–4 QC)

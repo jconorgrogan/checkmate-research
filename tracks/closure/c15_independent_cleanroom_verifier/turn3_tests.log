@@ -1,0 +1,50 @@
+test_missing_root (test_verify_closure_master.Boundary.test_missing_root) ... ok
+test_parent_bound (test_verify_closure_master.Boundary.test_parent_bound) ... ok
+test_short_boundary (test_verify_closure_master.Boundary.test_short_boundary) ... ok
+test_wrong_parent (test_verify_closure_master.Boundary.test_wrong_parent) ... ok
+test_black_overlap_with_complete_white_ids (test_verify_closure_master.Frames.test_black_overlap_with_complete_white_ids) ... ok
+test_gap (test_verify_closure_master.Frames.test_gap) ... ok
+test_good (test_verify_closure_master.Frames.test_good) ... ok
+test_one_off_both (test_verify_closure_master.Frames.test_one_off_both) ... ok
+test_one_off_white (test_verify_closure_master.Frames.test_one_off_white) ... ok
+test_overlap (test_verify_closure_master.Frames.test_overlap) ... ok
+test_per_frame_drift (test_verify_closure_master.Frames.test_per_frame_drift) ... ok
+test_unverified (test_verify_closure_master.Frames.test_unverified) ... ok
+test_assumed (test_verify_closure_master.Graph.test_assumed) ... ok
+test_complete (test_verify_closure_master.Graph.test_complete) ... ok
+test_dropped_ep (test_verify_closure_master.Graph.test_dropped_ep) ... ok
+test_missing_checkpoint (test_verify_closure_master.Graph.test_missing_checkpoint) ... ok
+test_sampling (test_verify_closure_master.Graph.test_sampling) ... ok
+test_unclosed (test_verify_closure_master.Graph.test_unclosed) ... ok
+test_wrong_branch (test_verify_closure_master.Graph.test_wrong_branch) ... ok
+test_duplicate_key (test_verify_closure_master.Lock.test_duplicate_key) ... ok
+test_forbidden (test_verify_closure_master.Lock.test_forbidden) ... ok
+test_lean_local (test_verify_closure_master.Lock.test_lean_local) ... ok
+test_missing_file (test_verify_closure_master.Lock.test_missing_file) ... ok
+test_no_output (test_verify_closure_master.Lock.test_no_output) ... ok
+test_prose (test_verify_closure_master.Lock.test_prose) ... ok
+test_signature (test_verify_closure_master.Lock.test_signature) ... ok
+test_standard (test_verify_closure_master.Lock.test_standard) ... ok
+test_truncated (test_verify_closure_master.Lock.test_truncated) ... ok
+test_dual_castle (test_verify_closure_master.Replay.test_dual_castle) ... ok
+test_dual_mate (test_verify_closure_master.Replay.test_dual_mate) ... ok
+test_ep_pinned (test_verify_closure_master.Replay.test_ep_pinned) ... ok
+test_ep_wrong_square (test_verify_closure_master.Replay.test_ep_wrong_square) ... ok
+test_false_mate (test_verify_closure_master.Replay.test_false_mate) ... ok
+test_illegal (test_verify_closure_master.Replay.test_illegal) ... ok
+test_mirror_alone_not_pair (test_verify_closure_master.Replay.test_mirror_alone_not_pair) ... ok
+test_missing_black (test_verify_closure_master.Replay.test_missing_black) ... ok
+test_missing_ep_column (test_verify_closure_master.Replay.test_missing_ep_column) ... ok
+test_null (test_verify_closure_master.Replay.test_null) ... ok
+test_null_tau (test_verify_closure_master.Replay.test_null_tau) ... ok
+test_phantom_ep (test_verify_closure_master.Replay.test_phantom_ep) ... ok
+test_pinned_ep_loss_in_replay (test_verify_closure_master.Replay.test_pinned_ep_loss_in_replay) ... ok
+test_promotion (test_verify_closure_master.Replay.test_promotion) ... ok
+test_tampered_tau (test_verify_closure_master.Replay.test_tampered_tau) ... ok
+test_wrong_rights (test_verify_closure_master.Replay.test_wrong_rights) ... ok
+test_wrong_start (test_verify_closure_master.Replay.test_wrong_start) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 1.019s
+
+OK

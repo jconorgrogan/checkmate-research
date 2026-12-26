@@ -1,0 +1,20 @@
+V9Strippers da5b6eaf23f5f5e2a057febb80da0104261b247de81fa0d2369ada31b36ca147
+Trajectory 9a68de0833ccae4944c4c40b6fb1685293540337962660b5456f9dbb5c4019bf
+Reach fdb3af78e18c3c30cc15ec75bbeaedbfe827b1e3b59b46011526dda7c9758f02
+Branches 4f6ec88d60a65100d2a1f1430d19c3b365dff1200fe6e75068ef543b6dd0fd33
+Cage e6ac4f92aaffc9cdc0fda21c0efc9fdd9785d9372b72e0e502d976d974d8e5d9
+CageDefense 0dd2a2c3329d8582d18b04a5f3b413db58e0317acc5f9b504a4e92d344179cc4
+BoardOnlyMasterReduction 466fac17a53e9315f60e037141c914717f66786fcd78527c13018e8c6f0612ad
+AxiomCheckC13 08336a8b56a7979d4504dacfff96eed154744a4fbf98c78ec3b28d367126a61e
+requests 1302 1302 3c84ec6f0e9be553aa6d3d12901d4109e8275721d282eb86863305aa68a334e7
+uilt Checkmate.Branches (342ms)
+✔ [53/61] Built Checkmate.Cage (262ms)
+✔ [55/61] Built Checkmate.CageDefense (313ms)
+✔ [57/61] Built Checkmate.BoardOnlyMasterReduction (202ms)
+✔ [59/61] Built Checkmate (162ms)
+Build completed successfully (61 jobs).
+
+both C13 queries agree
+all 1302 Counter({'propext': 883, 'Quot.sound': 474, 'Classical.choice': 257})
+C13 70 Counter({'propext': 57, 'Quot.sound': 47}) Checkmate.Chess.C13.board_only_master ['propext', 'Quot.sound']
+verified 1302 70 types 70

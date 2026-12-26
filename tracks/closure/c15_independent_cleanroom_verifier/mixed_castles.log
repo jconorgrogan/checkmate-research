@@ -1,0 +1,8 @@
+delta.final 120
+ext.final 75155
+dense.final 31784
+beyond 4724
+branch.final 184
+roots2 16
+Counter({('ext.final', 'exterior', '0', 'e1g1'): 37414, ('ext.final', 'exterior', '1', 'e1g1'): 37405, ('dense.final', 'rest', '0', 'e1g1'): 15580, ('dense.final', 'rest', '1', 'e1g1'): 15564, ('beyond', 'beyond', '1', 'e1g1'): 2364, ('beyond', 'beyond', '0', 'e1g1'): 2360, ('dense.final', 'V5', '1', 'e1g1'): 320, ('dense.final', 'V5', '0', 'e1g1'): 320, ('ext.final', 'EP', '0', 'e1g1'): 160, ('ext.final', 'EP', '1', 'e1g1'): 160, ('delta.final', 'delta', '0', 'e8c8'): 52, ('delta.final', 'delta', '1', 'e8c8'): 52, ('branch.final', 'retained', '0', 'e8c8'): 52, ('branch.final', 'retained', '1', 'e8c8'): 52, ('branch.final', 'pending', '1', 'e1g1'): 23, ('branch.final', 'pending', '0', 'e8c8'): 16, ('branch.final', 'pending', '1', 'e8c8'): 16, ('branch.final', 'pending', '0', 'e1g1'): 9, ('delta.final', 'delta', '0', 'e1g1'): 8, ('delta.final', 'delta', '1', 'e1g1'): 8, ('ext.final', 'frontier', '1', 'e1g1'): 8, ('ext.final', 'frontier', '0', 'e1g1'): 8, ('branch.final', 'retained', '0', 'e1g1'): 8, ('branch.final', 'retained', '1', 'e1g1'): 8, ('roots2', 'frontier', '1', 'e1g1'): 8, ('roots2', 'frontier', '0', 'e1g1'): 8})
+direct table Counter({'6': 242123752, '9': 242123200}) total effective Counter({'e8g8': 242177209, 'e1g1': 242176682, 'e8c8': 52, 'e1c1': 52}) 484353995

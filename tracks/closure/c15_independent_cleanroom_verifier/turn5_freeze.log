@@ -1,0 +1,30 @@
+evidence 586 of 586
+difference turn3_snapshot reports/closure/c04_k_pair_castle_exits.md c90b8a8c3cea1ca13ce7687738937a5ab084a00e14a643af5a8f2d2d95c6b725 51ade9570c79a53f69558b969c8746d28e57256466c3ef72b55a045cde881066
+turn3_snapshot 118 of 119
+C4 report superseded at Turn 4, exact old and new hashes verified
+turn4_inputs 88 of 88
+Lean 34 of 34
+SHA256SUMS f4ac41083df640a648773f298b47b646ca7a9ff39e432ae309c994766903c6a4
+reconcile.log 06fd722a2b075e540a032cc6844ff316e83f9f895455c12d711e73617110308d
+exterior_replay.log 6de41c1b75f32422bfa06250596bba3836de4ebd0a565ffbf2250bd0c507ec64
+report 51ade9570c79a53f69558b969c8746d28e57256466c3ef72b55a045cde881066
+tracks/closure/c01_kq_qk_exact/out/SHA256SUMS 22 of 22
+tracks/closure/c02_q_pair_exact/results/local_data.sha256 21 of 21
+tracks/closure/c02_q_pair_exact/results/sources.sha256 14 of 14
+tracks/closure/c03_k_pair_exact/out/SHA256SUMS 7 of 7
+tracks/closure/c04_k_pair_castle_exits/SHA256SUMS 21 of 21
+tracks/closure/c05_kk_qq_castle_exits/out/manifest.sha256 68 of 68
+tracks/closure/c06_kq_qk_castle_exits/out/SHA256SUMS 167 of 167
+tracks/closure/c07_cr0_engine_and_shard1/unified/manifest.sha256 16 of 16
+tracks/closure/c07_cr0_engine_and_shard1/audit/physical_sha256.txt 10 of 10
+tracks/closure/c07_cr0_engine_and_shard1/audit/sha256.txt 22 of 22
+tracks/closure/c12_hostile_board_only_hunter/SHA256SUMS 12 of 12
+manifest rows 380
+release files 2179 61f384846d7a35c0be51d12c9271da06a3c547dd6ed467fc08b5a35b56ef192a
+SHA-256 values in reports located, distinct per track 45
+reproduced turn5_duals
+reproduced turn5_frames
+reproduced turn5_prior
+reproduced turn5_clocks
+reproduced turn5_mates
+unexpected differences 0

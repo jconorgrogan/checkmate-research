@@ -1,0 +1,19 @@
+mixed.bin 1eaab507ce5fd0568a5800f9062f6f7d9182fad0ec5a0a6f101bb423fc186d86
+Kq.bin ebf9cc4810f82c8124e20aebbd04365bffcddfe7a528789303c720f77a9cc7a5
+Qk.bin 58e5e86b9f919aa5113721fb54ab74f1b51374f6c663a02549b7b9056fc3a2ae
+Kq.tsv 30b8cf8f1a648f15f3b05c2766ad22e2d851dd9f4bae5999c4ac6ccb078f8723
+Qk.tsv 181f6bc47c506c79083ebe268c81919b037c90e70eeeb517a2892316768247ef
+castle_sources.tsv 36d84630cc7f8711babf20737532beb5657daa9d97b9a01b0cf39766339399d3
+baseline.bin 2026-12-26T08:10:01.810754 b0bff948d39ecbc8f766184ae425b10ca282cb547b174044c8d3dc4f9228caf7
+delta.bin 2026-12-26T08:28:04.439057 2e481bd334f2f1b5cfde9252d02dae06a639ee3b19273f9ae492ece4bd8481c2
+delta.final.tsv 2026-12-26T08:28:05.130228 983bcd878015ec5314cfd9de888d26e01ce9d1efbaab09e12cb12e574c36e93f
+ingest.final.log 2026-12-26T08:28:05.559566 700138352a841bc25f834e105cc8aeecca508ebfd23e9138c7f4842012942a4c
+V5 preserved 37888
+100000 1976584
+200000 3880666
+300000 5764153
+400000 7721220
+500000 9827767
+600000 11690635
+keys, preserved 638906 12168541 ep Counter({('9', 'b6'): 160, ('9', 'd6'): 160, ('6', 'b3'): 160, ('6', 'd3'): 160, ('6', 'c6'): 160, ('6', 'e6'): 160, ('9', 'c3'): 160, ('9', 'e3'): 160}) castles Counter({('ext', '9', 'e1g1', False): 37414, ('ext', '6', 'e8g8', False): 37405, ('ext', '9', 'e1g1', True): 160, ('ext', '6', 'e8g8', True): 160, ('delta', '6', 'e1c1', False): 52, ('delta', '9', 'e8c8', False): 52, ('delta', '6', 'e8g8', False): 8, ('delta', '9', 'e1g1', False): 8})
+All sparse edges matched C6

@@ -1,0 +1,3841 @@
+{
+  "inputs": {
+    "lean-toolchain": "8fb7c58358b1b6d48fcc33c9b1346e0b3e1e0fca517e1e3c0f8d36860b75c205",
+    "lake-manifest.json": "73a1f70defa863307e6dc41da4fe2958b3d4542896413dd2c00b441b591f1b38",
+    "lakefile.toml": "b11fc7c1155e51c7ae1ee9cb0f16ed85ba695370c876d784e41b08d88d90b7c9",
+    "Checkmate.lean": "18057da0522d190b8c8e6a20d1cd7f305c908b02bb645122d99ab903efee83e4",
+    "Checkmate/AxiomCheck.lean": "3c84ec6f0e9be553aa6d3d12901d4109e8275721d282eb86863305aa68a334e7",
+    "Checkmate/AxiomCheckC13.lean": "08336a8b56a7979d4504dacfff96eed154744a4fbf98c78ec3b28d367126a61e",
+    "Checkmate/BoardOnlyMasterReduction.lean": "466fac17a53e9315f60e037141c914717f66786fcd78527c13018e8c6f0612ad",
+    "Checkmate/Branches.lean": "4f6ec88d60a65100d2a1f1430d19c3b365dff1200fe6e75068ef543b6dd0fd33",
+    "Checkmate/Cage.lean": "e6ac4f92aaffc9cdc0fda21c0efc9fdd9785d9372b72e0e502d976d974d8e5d9",
+    "Checkmate/CageDefense.lean": "0dd2a2c3329d8582d18b04a5f3b413db58e0317acc5f9b504a4e92d344179cc4",
+    "Checkmate/CageExitCutset.lean": "813a9552e3e810d65e23ede7ad708021510cdf4852bc3d09ace92b77d671bb4f",
+    "Checkmate/CastlingNecessity.lean": "294d6605c4fcdf4794ca7d5aa24a84cb60e660d1c609819f686e409cd908f508",
+    "Checkmate/Chess/Attacks.lean": "60c19168afb932e621ec82e47f0b8725bc0d171bd7531c0f3d10d647fb2b6a7f",
+    "Checkmate/Chess/Basic.lean": "f268952dd6be0e45d9632cdffada8bffb50b39d2d19eddf9f59dd6cd0581dfd1",
+    "Checkmate/Chess/Rules.lean": "5f6bc168a32b1ccd56bd2e5aaadfd0dbbafc01f5f28ab78f4ba5567188154412",
+    "Checkmate/Chess960Parity.lean": "5ea76792f837c9382167c5ac130ff8db8cd0a09899940bfce9a22487a72fb39e",
+    "Checkmate/FideCutset.lean": "c28939eb6f963d03751c9ccdc938f8edf807378f1ca01d6d93299eb3f7b8c777",
+    "Checkmate/FideEpochVacuity.lean": "742c703e1c5a1c2939eb8418cce3e8422a4502a05d54ee5f43a2fe7dd6bb2875",
+    "Checkmate/FideLoopErasure.lean": "418681176dd12b2ef44ddf30044d15ef6994f327df82a1bdb21b5fe1c7006a8f",
+    "Checkmate/FideValueVacuity.lean": "156b2fed54524d3a795d3d4b9d62b0e204af5f605aee21407ef4069b09fc15e9",
+    "Checkmate/HalfClock.lean": "e041dd2f9d538de3dc118083d1f3e9be57e14096e9bf4ee51a6b3d59276e87aa",
+    "Checkmate/InvariantDefense.lean": "7482fdcc38917a867d6156ec91addc6846142259d75ebb4e2e79ac5ddae2fc05",
+    "Checkmate/NoCastleDescent.lean": "342e98340f9b1080d0300c34dd9d73aa27ca13c655f1e41e60107685f72dfce5",
+    "Checkmate/Partition30p13p.lean": "c2341a59c62b5d72dad8b8cc70aa4d7fcb3200f1171ccd8842f759dcaafa615b",
+    "Checkmate/Reach.lean": "fdb3af78e18c3c30cc15ec75bbeaedbfe827b1e3b59b46011526dda7c9758f02",
+    "Checkmate/RetrogradeDepth.lean": "4cf2c3e7453dd6664030fc5512208f6d11e52126afb7c7396e168e9fe2554921",
+    "Checkmate/SingleFile.lean": "d3096fb472d659c0e034a2b0bd9d1ec8b334cb512d4bc88d9b82a44570a54010",
+    "Checkmate/Splicing.lean": "c096b015991476291286279dbaa15792cfc775ac8f48b81e4b078853a20cb3c1",
+    "Checkmate/Symmetry.lean": "54a2d8482b8358fd026b9d9786fbde60abe6f873378777e36a457a169a0b2157",
+    "Checkmate/Trajectory.lean": "9a68de0833ccae4944c4c40b6fb1685293540337962660b5456f9dbb5c4019bf",
+    "Checkmate/TreeCert.lean": "fb3b96f943862f4fe014afa52d94b1a9e7779b00ec003869149d500d93beb01e",
+    "Checkmate/V9Strippers.lean": "da5b6eaf23f5f5e2a057febb80da0104261b247de81fa0d2369ada31b36ca147",
+    "Checkmate/VampireInvolutionTower.lean": "de8b34e7c272a4cf97fbebab67630d5d89aef5ccc6434ce14601942cf4e78aa7",
+    "Checkmate/VampireParity.lean": "65a73901ebd8cda21d4b2fa6c73eb2155a82724bafe2194776a81f3d7f09143f"
+  },
+  "axioms": {
+    "Checkmate.Color.flip_white": [],
+    "Checkmate.Color.flip_black": [],
+    "Checkmate.Color.flip_flip": [],
+    "Checkmate.Color.flip_ne": [],
+    "Checkmate.Color.eq_white_or_black": [
+      "propext"
+    ],
+    "Checkmate.FiniteType.length_filter_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FiniteType.card_split": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FiniteType.card_congr": [
+      "propext"
+    ],
+    "Checkmate.FiniteType.card_eq_zero_iff": [
+      "propext"
+    ],
+    "Checkmate.FiniteType.filter_map_eq": [
+      "propext"
+    ],
+    "Checkmate.FiniteType.card_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FiniteType.even_length_of_fpf_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FiniteType.even_card_of_fpf_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.J_fpf": [],
+    "Checkmate.MateSystem.W_eq_P_add_U": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.P_eq_black_indexed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.V_eq_black_indexed": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.B_eq_P_add_V": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.total_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.diff_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.total_reachable_eq_W_add_B": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.universalPairing_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.colorEquality_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.evenTotal_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.universalPairing_imp_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.colorEquality_imp_evenTotal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.even_reachable_of_universalPairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.colorEquality_of_exclusive_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.sep_colorEquality_not_universalPairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.sep_evenTotal_not_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.sep_not_evenTotal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.no_placement_twin_imp_no_full_twin": [],
+    "Checkmate.no_full_twin_not_imp_no_placement_twin": [],
+    "Checkmate.Rights.mirror_mirror": [],
+    "Checkmate.Rights.sub_refl": [],
+    "Checkmate.Rights.sub_trans": [],
+    "Checkmate.Rights.sub_antisymm": [
+      "propext"
+    ],
+    "Checkmate.Rights.empty_sub": [
+      "propext"
+    ],
+    "Checkmate.Rights.sub_all": [
+      "propext"
+    ],
+    "Checkmate.Rights.union_empty_left": [],
+    "Checkmate.Rights.union_empty_right": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_all_left": [],
+    "Checkmate.Rights.inter_all_right": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_empty_left": [],
+    "Checkmate.Rights.inter_empty_right": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_assoc": [
+      "propext"
+    ],
+    "Checkmate.Rights.union_assoc": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_sub_left": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_sub_right": [
+      "propext"
+    ],
+    "Checkmate.Rights.diff_sub_left": [
+      "propext"
+    ],
+    "Checkmate.Rights.sub_inter": [
+      "propext"
+    ],
+    "Checkmate.Rights.sub_union_left": [
+      "propext"
+    ],
+    "Checkmate.Rights.sub_union_right": [
+      "propext"
+    ],
+    "Checkmate.Rights.union_sub": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_mono": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_eq_left_of_sub": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_union_distrib_right": [
+      "propext"
+    ],
+    "Checkmate.Rights.inter_comm": [
+      "propext"
+    ],
+    "Checkmate.Rights.diff_inter_right": [
+      "propext"
+    ],
+    "Checkmate.Rights.diff_diff_eq_of_sub": [
+      "propext"
+    ],
+    "Checkmate.Rights.sub_diff_of_disjoint": [
+      "propext"
+    ],
+    "Checkmate.Rights.mirror_sub_iff": [],
+    "Checkmate.ChessRules.mirrorState_invol": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.mirrorState_inj": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.startBlack_turn": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.startFor_white": [],
+    "Checkmate.ChessRules.startFor_black": [],
+    "Checkmate.ChessRules.mirrorState_startFor": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.stepClock_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.stepClock_mirror": [],
+    "Checkmate.ChessRules.Walk.castEnd_moves": [],
+    "Checkmate.ChessRules.Walk.castEnd_length": [],
+    "Checkmate.ChessRules.Walk.castEnd_firstResetDist": [],
+    "Checkmate.ChessRules.Walk.castEnd_endClock": [],
+    "Checkmate.ChessRules.Walk.castEnd_clockBound": [],
+    "Checkmate.ChessRules.Walk.castStart_clockBound": [],
+    "Checkmate.ChessRules.Walk.castStart_fiveFoldOk": [],
+    "Checkmate.ChessRules.Walk.append_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.append_endClock": [],
+    "Checkmate.ChessRules.Walk.states_head_mem": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.states_last_mem": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.states_append": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.states_mirror": [],
+    "Checkmate.ChessRules.Walk.endClock_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.endClock_mirror": [],
+    "Checkmate.ChessRules.Walk.clockBound_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.clockBound_mirror": [],
+    "Checkmate.ChessRules.Walk.clockBound_append": [],
+    "Checkmate.ChessRules.Walk.clockBound_replace_tail": [],
+    "Checkmate.ChessRules.Walk.clockBound_split_right": [],
+    "Checkmate.ChessRules.Walk.clockBound_of_firstResetDist": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.clockBound_of_allQuiet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.repCount_mirror": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.fiveFoldOk_mirror": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.count_le_one_of_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.fiveFoldOk_of_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.mate_occurs_once": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.progress_le_along": [],
+    "Checkmate.ChessRules.Walk.no_reset_in_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.endClock_of_allQuiet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.cycle_endClock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.erase_cycle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.twoSided_loop_erasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.walk_rights": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.usedRights_disjoint_keepMask": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.usedRights_disjoint_terminal": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.epCompat_of_eq": [],
+    "Checkmate.ChessRules.not_isDead_of_walk_to_mate": [],
+    "Checkmate.ChessRules.mirror_isDead": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.FIDEMateGame.no_dead_state": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.moveGraph_prefix_replacement": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.clockBound_of_clockAdequate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.fide_direct_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.fide_splicing_with_loop_erasure": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.f3_clock_corollary": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.exact_terminal_rights_eq": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.fide_exact_rights_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.downward_closure_terminal_rights": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.downward_closure_terminal_mate_rights": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.fide_downward_closure_terminal_rights": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.N_values": [],
+    "Checkmate.SingleFile.N_total_172": [],
+    "Checkmate.SingleFile.N_both_colors_344": [],
+    "Checkmate.SingleFile.geomFormula_total_176": [],
+    "Checkmate.SingleFile.Sq.ext": [
+      "propext"
+    ],
+    "Checkmate.SingleFile.PawnMask.b2n_le_one": [],
+    "Checkmate.SingleFile.PawnMask.count_le_six": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.wp_attacks_no_bk_neighbor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.neighbor_covered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.wk_defends_wp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.bk_on_edge_file": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.flipFile_flipFile": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.flipSq_flipSq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.flipCfg_flipCfg": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.isSingleFileMateGeom_flip": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.aFile_classification": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.mem_allSquares": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.isSingleFileMateGeom_of_checkGeomBool": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.mem_allGeomMates_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.allGeomMates_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.allGeomMates_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.geomCount_eq_formula": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.nodup_length_le_of_lt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.sum_ge_triangular_of_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.edgeFileCaptures_lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.six_pawn_capture_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.six_pawn_exceeds_budget": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.mem_allAdmissibleMates_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.allAdmissibleMates_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.admissibleCount_eq_N": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.allAdmissibleMates_length": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.bothWinners_admissible_total": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.geom_count_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.SingleFile.wk_not_checked_by_bp": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.append_assoc_clockBound": [],
+    "Checkmate.ChessRules.Walk.castStart_endClock": [],
+    "Checkmate.ChessRules.step_reserved_invariant": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.certTree_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.root_family_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.step_exact_reserved_invariant": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.certTree_exactRights_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.toyRules_inhabited_fide_mate": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.toyRules_certTree_demo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.toyRules_certTree_sound_demo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.append_assoc_clockBound_hc": [],
+    "Checkmate.ChessRules.Walk.allQuiet_iff_firstResetDist_none": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.allQuiet_append_iff": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.firstResetDist_append_reset": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.clockBound_149_of_allQuiet": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.not_isMate_of_nonempty": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.onePly_imp_twoPlyQuietClosed": [],
+    "Checkmate.ChessRules.onePlyQuietClosed_walk": [],
+    "Checkmate.ChessRules.twoPlyQuietClosed_walk": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.quietClosed_splicing_149": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.quietClosed_halfClock_75": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.twoPlyQuietClosed_splicing_148": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.twoPlyQuietClosed_halfClock_73": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.forcedEarlyReset_fide_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.quietDiameter_fide_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.quietDiameter_uniform_fide_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.quietEccentricity_fide_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.lexLt_wf": [
+      "Classical.choice"
+    ],
+    "Checkmate.lexLt_minimal_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.linearMeasure_strict_descent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.mirrorPreservesNoCastle_of_eq": [],
+    "Checkmate.ChessRules.Walk.isNoCastle_nil": [],
+    "Checkmate.ChessRules.Walk.union_eq_empty_iff": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.isNoCastle_cons_iff": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.usedRights_append": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.isNoCastle_append_iff": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.isNoCastle_castStart": [],
+    "Checkmate.ChessRules.Walk.isNoCastle_mirror": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.usedRights_eq_of_moves_eq": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.noCastleMateReachable_imp_moveGraph": [],
+    "Checkmate.ChessRules.noCastle_prefix_replacement": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.noCastleJoinable_imp_pairedExit": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.base_layer_no_descent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.noCastle_layer_descent": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.ChessRules.noCastle_universal_pairing": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.ChessRules.global_castling_necessity": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.ChessRules.fide_global_castling_necessity": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.MateSystem.stratum_universalPairing_and_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.all_n_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.MateSystem.all_n_p_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.noCastle_descent_imp_all_n_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.sa19Edge_strict_descent": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.sa19_terminal_layers_empty": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.sa19_universal_noCastle_pairing": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.sa19_global_castling_necessity": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.RetrogradeDepth.fide_switch_bound_aux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.fide_switch_length_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.fide_switch_length_bound_sub": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.fide_switch_bound_nonfinal_aux": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.fideClockOk_append_singleton_nonfinal": [],
+    "Checkmate.RetrogradeDepth.fide_switch_length_bound_terminal_reset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.clockBound_imp_fideClockOk": [],
+    "Checkmate.RetrogradeDepth.walk_switch_length_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.allFiles_length": [],
+    "Checkmate.RetrogradeDepth.mem_allFiles": [
+      "propext"
+    ],
+    "Checkmate.RetrogradeDepth.list_pigeonhole": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.file_pigeonhole_collisions": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.file_pigeonhole_seven": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.pawn_push_bound_general": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.pawn_push_bound_frozen_home": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.opposing_file_push_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.opposing_file_eq_11_forces": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.eight_file_sum_88_forces_all_promote": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.corner_file_a_le_10": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.corner_obstruction_32_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.corner_obstruction_31_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.split_first_switch": [
+      "propext"
+    ],
+    "Checkmate.RetrogradeDepth.runs_of_switchCount_le_1": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.runs_of_switchCount_le_2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.capturesBy_append": [
+      "propext"
+    ],
+    "Checkmate.RetrogradeDepth.capturesBy_eq_zero_of_all_other": [
+      "propext"
+    ],
+    "Checkmate.RetrogradeDepth.min_side_captures_ge_11_32_6": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.min_side_captures_ge_11_31_5": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.forced_three_switches_R114": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.forced_two_switches_of_high_W": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.m_le_5_length_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.R_114_forces_tight_params": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.m_ge_6_length_bound_17247": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.m_ge_6_nofile_length_bound_17248": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.retrograde_depth_upper_bound_17248": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.retrograde_depth_nofile_upper_bound_17249": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.end_to_end_m_ge_6_sequence_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.end_to_end_m_le_5_sequence_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.end_to_end_m_ge_6_fileCondition_17247": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.end_to_end_m_ge_6_nofile_sequence_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.fide_switch_bound_sharp_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.RetrogradeDepth.retrograde_interval_summary": [],
+    "Checkmate.listMax_nil": [],
+    "Checkmate.listMax_cons": [],
+    "Checkmate.le_listMax_of_mem": [
+      "propext"
+    ],
+    "Checkmate.listMax_le_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.listMax_append": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.clocks_eq_nonFinalClocks_append_endClock": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.maxClock_eq_max_nonFinal_end": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.nonFinalClocks_append": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.maxNonFinalClock_append": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.maxNonFinalClock_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.maxClock_mono": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.maxNonFinalClock_mirror": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.castStart_maxNonFinalClock": [],
+    "Checkmate.ChessRules.Walk.castStart_endClock_fide": [],
+    "Checkmate.ChessRules.Walk.castStart_length": [],
+    "Checkmate.ChessRules.Walk.castStart_states": [],
+    "Checkmate.ChessRules.Walk.length_mirror": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.clockBound_iff_clocks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.clockBound_iff_maxNonFinal_and_end": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.fide75_iff_explicit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.nonFinal_150_violates_fide75": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.repCount_le_maxRep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.maxRep_le_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.maxRep_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.fiveFoldOk_iff_maxRep_lt_five": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.nodup_iff_maxRep_le_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.nodup_iff_maxRep_eq_one": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.maxRep_mirror": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.castStart_maxRep": [],
+    "Checkmate.ChessRules.Walk.resetSegments_ne_nil": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.flatten_resetSegments": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.progress_bounds_of_mem_states": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.disjoint_states_across_reset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.resetSegments_all_nonempty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.nodup_iff_all_resetSegments_nodup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.maxNonFinalClock_le_cons": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.splitAtMem_maxNonFinalClock_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.eraseAllLoops_maxNonFinalClock_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.eraseAllLoops_maxClock_le": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.eraseAllLoops_maxRep_and_segments": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.eraseAllLoops_strictly_shorter_of_dup": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.eraseAllLoops_fide_mate_game": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.suffixLoopErase_properties": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.suffixLoopErase_fiveFoldOk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.FIDEMateGame.mirror_length": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.FIDEMateGame.mirror_maxRep": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.fide_suffix_loop_erasure_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.fide_suffix_loop_erasure_exactRights_splicing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.fide_global_loop_erasure_splicing_complete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.DemoPlace.mirror_invol": [],
+    "Checkmate.DemoMove.mirror_invol": [],
+    "Checkmate.verbatim_splice_fivefold_counterexample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChainPlace.mirror_invol": [],
+    "Checkmate.ChainMove.mirror_invol": [],
+    "Checkmate.ply150_mate_precedence_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.SafetyGame.not_isDefeat_of_drawExit": [],
+    "Checkmate.InvariantDefense.SafetyGame.not_isDefeat_of_defStep": [],
+    "Checkmate.InvariantDefense.SafetyGame.drawExit_att_closed": [],
+    "Checkmate.InvariantDefense.SafetyGame.drawExit_def_closed": [],
+    "Checkmate.InvariantDefense.SafetyGame.drawExit_mono": [],
+    "Checkmate.InvariantDefense.SafetyGame.isDefeat_anti": [],
+    "Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeAtt_of_drawExit": [],
+    "Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeDef_of_drawExit": [],
+    "Checkmate.InvariantDefense.SafetyGame.safeFromAtt_mono_horizon": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.SafetyGame.safeFromAtt_mono_threshold": [],
+    "Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeAtt_mono_threshold": [],
+    "Checkmate.InvariantDefense.SafetyGame.infiniteHorizonSafeDef_mono_threshold": [],
+    "Checkmate.InvariantDefense.SafetyGame.strategy_sound_imp_safeFromAtt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.SafetyGame.strategy_infinite_sound_imp_safe": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.SafetyGame.concreteInvariant_infinite_horizon": [],
+    "Checkmate.InvariantDefense.SafetyGame.concretePolicyInvariant_strategy_sound": [],
+    "Checkmate.InvariantDefense.abstract_coarsening_strengthens_adversary": [],
+    "Checkmate.InvariantDefense.abstractBFS_infinite_horizon": [],
+    "Checkmate.InvariantDefense.abstractBFS_stateful_strategy_sound": [],
+    "Checkmate.InvariantDefense.opening_plus_abstractBFS_infinite_horizon_att": [],
+    "Checkmate.InvariantDefense.opening_plus_abstractBFS_infinite_horizon_def": [],
+    "Checkmate.InvariantDefense.mirror_transfer_safeFromAtt": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.both_colors_defense_of_mirror": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.threeCaptures_both_colors_infinite_horizon": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.fourCaptures_both_colors_and_implies_threeCaptures": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.toySafety_infinite_horizon_demo": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.attackerStrategyWinsInf_imp_winsInf": [],
+    "Checkmate.InvariantDefense.closedFortress_no_attacker_win_inf": [],
+    "Checkmate.InvariantDefense.closedFortress_no_attacker_win_inf_def": [],
+    "Checkmate.InvariantDefense.closedFortress_no_attacker_strategy_inf": [],
+    "Checkmate.InvariantDefense.closedFortress_infinite_horizon_safe_att": [],
+    "Checkmate.InvariantDefense.closedFortress_infinite_horizon_safe_def": [],
+    "Checkmate.InvariantDefense.fideAttackerWins_imp_inf": [],
+    "Checkmate.InvariantDefense.fideAttackerWinsDef_imp_infDef": [],
+    "Checkmate.InvariantDefense.closedFortress_no_attacker_win_fide": [],
+    "Checkmate.InvariantDefense.closedFortress_no_attacker_win_fide_def": [],
+    "Checkmate.InvariantDefense.closedFortress_master_fide_safety": [],
+    "Checkmate.InvariantDefense.listAllBool_mem": [],
+    "Checkmate.InvariantDefense.finListMem_imp_mem": [],
+    "Checkmate.InvariantDefense.finAllAux_spec": [],
+    "Checkmate.InvariantDefense.finAllBool_spec": [],
+    "Checkmate.InvariantDefense.miniKQvsKRP_cert_valid": [],
+    "Checkmate.InvariantDefense.miniKQvsKRP_bad_policy_loses": [],
+    "Checkmate.InvariantDefense.miniKQvsKRP_master_safety": [],
+    "Checkmate.ChessRules.isCastlingMoveB_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.isNoCastle_iff_forall_moves": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.walk_executesCastle_iff_usedRights_ne_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.walk_not_executesCastle_iff_isNoCastle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.walk_executesCastle_iff_castleCount_pos": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.moves_append": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.walk_executesCastle_iff_hasCastlingSplit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.noCastle_descent_imp_all_n_p_equality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.sa19_imp_all_n_p_equality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.global_castling_necessity_from_stratified_noCastle": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.noCastle_descent_path_castling_necessity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.sa19_path_castling_necessity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.fide_path_castling_necessity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CoupledMateSystem.full_W_B_decompose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CoupledMateSystem.asymmetry_reduces_to_castlingForced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CoupledMateSystem.unmatched_implies_castlingForced": [
+      "propext"
+    ],
+    "Checkmate.CoupledMateSystem.full_universalPairing_iff_castlingForced_paired": [
+      "propext"
+    ],
+    "Checkmate.CoupledMateSystem.stratum_asymmetry_reduces_to_castlingForced": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.castlingForced_nonempty_compatible_with_universalPairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.noCastle_pairing_not_sufficient_for_full_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.length_flatMap_eq_sum": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.filter_flatMap": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.nodup_flatMap_of_disjoint": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.File.eqB_eq_true_iff": [],
+    "Checkmate.Partition30p13p.File.all_complete": [],
+    "Checkmate.Partition30p13p.File.all_nodup": [],
+    "Checkmate.Partition30p13p.File.abcd_efgh_partition": [],
+    "Checkmate.Partition30p13p.File.abcd_efgh_disjoint": [],
+    "Checkmate.Partition30p13p.Shape13.eqB_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.Shape13.memB_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.Shape13.nodup_of_nodupB": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.Shape13.allValid_length": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.Shape13.allEmptyPairs_nodup": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.Shape13.allValid_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.Shape13.allValid_all_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.Shape13.mem_allEmptyPairs_iff": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.Shape13.mem_allValid_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.homeClassA_count": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.homeClassB_count": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.homeClassA_disjoint_B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.homeShapes_derived_count": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.all54_valid_and_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.all54_entries_consistent": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.homeShapes54_eq_derived": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.interruption_shape_partition": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.interruption_branch_partition": [],
+    "Checkmate.Partition30p13p.fiftyFour_shape_exact_decompositions": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.layout_ceiling_accounting": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.flagship_abd_exact": [
+      "propext"
+    ],
+    "Checkmate.Partition30p13p.quadrant_partition_exhaustive_disjoint": [],
+    "Checkmate.Partition30p13p.every_30p13p_history_in_54_shapes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.quadrant_shape_membership": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.exclusive_shape_quadrant_forcing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.four_quadrant_closure_imp_full_30p13p_closure": [],
+    "Checkmate.Partition30p13p.partial_quadrant_eliminations": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.four_quadrant_closure_imp_30p13p_colorEquality": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.Partition30p13p.q3_q4_exact_ledger_identities": [],
+    "Checkmate.CageExitCutset.cardP_congr": [
+      "propext"
+    ],
+    "Checkmate.CageExitCutset.cardP_involution": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.card_finiteSubtype": [
+      "propext"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.tau_edge_iff": [],
+    "Checkmate.CageExitCutset.SymGameGraph.tau_mateB": [],
+    "Checkmate.CageExitCutset.SymGameGraph.tau_mate": [],
+    "Checkmate.CageExitCutset.SymGameGraph.Walk.noCastle_append": [],
+    "Checkmate.CageExitCutset.SymGameGraph.Walk.start_mem_vertices": [],
+    "Checkmate.CageExitCutset.SymGameGraph.Walk.end_mem_vertices": [],
+    "Checkmate.CageExitCutset.SymGameGraph.reach_refl": [],
+    "Checkmate.CageExitCutset.SymGameGraph.reach_step": [],
+    "Checkmate.CageExitCutset.SymGameGraph.reach_trans": [],
+    "Checkmate.CageExitCutset.SymGameGraph.reach_snoc": [],
+    "Checkmate.CageExitCutset.SymGameGraph.reach_tau": [],
+    "Checkmate.CageExitCutset.SymGameGraph.reach_tau_iff": [],
+    "Checkmate.CageExitCutset.SymGameGraph.reach_tau_s0_iff": [],
+    "Checkmate.CageExitCutset.SymGameGraph.walk_mem_reach_split": [],
+    "Checkmate.CageExitCutset.SymGameGraph.paired_iff_tau_reach": [
+      "propext"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.unpaired_iff_not_tau_reach": [
+      "propext"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.paired_disjoint_unpaired": [],
+    "Checkmate.CageExitCutset.SymGameGraph.paired_step": [],
+    "Checkmate.CageExitCutset.SymGameGraph.paired_reach_closed": [],
+    "Checkmate.CageExitCutset.SymGameGraph.paired_tau_iff": [],
+    "Checkmate.CageExitCutset.SymGameGraph.paired_forward_closed": [],
+    "Checkmate.CageExitCutset.SymGameGraph.unpaired_step_backward": [],
+    "Checkmate.CageExitCutset.SymGameGraph.unpaired_backward_closed": [],
+    "Checkmate.CageExitCutset.SymGameGraph.walk_exit_cutset_dec": [],
+    "Checkmate.CageExitCutset.SymGameGraph.walk_exit_cutset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.forward_closed_reach": [],
+    "Checkmate.CageExitCutset.SymGameGraph.walk_noCastle_of_inside": [],
+    "Checkmate.CageExitCutset.SymGameGraph.walk_noCastle_of_forward_sink": [],
+    "Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_no_vampires_dec": [],
+    "Checkmate.CageExitCutset.SymGameGraph.wb_eq_of_all_mates_paired": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_implies_wb_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_noCastle_sink": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_pure_P": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.separator_iff_no_vampires": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_imp_mateSystem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.shadowReach_iff_tau_rho": [
+      "propext"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.k4_composition_invol": [],
+    "Checkmate.CageExitCutset.SymGameGraph.k4_shadow_collapse": [],
+    "Checkmate.CageExitCutset.SymGameGraph.k4_sym_hub_collapse": [],
+    "Checkmate.CageExitCutset.SymGameGraph.k4_regime_dichotomy": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.k4_shuttle_lift": [],
+    "Checkmate.CageExitCutset.SymGameGraph.bipartite_parity_cage_sound": [],
+    "Checkmate.CageExitCutset.knightMove_flips_sqColor": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.knightPairParity_swap": [],
+    "Checkmate.CageExitCutset.knightPairParity_step": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.rknnPhi_step_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.rknnPhi_walk_invariant": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.chess960_rknnbbqr_P1_unpaired": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SplitMateSystem.W_decompose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SplitMateSystem.B_decompose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SplitMateSystem.U_decompose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SplitMateSystem.V_decompose": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SplitMateSystem.vampire_conservation_and_mod2": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SplitMateSystem.vampire_conservation_indexed_by_castling_requirement": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.sigma_parity_law": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.k4_sigma_parity_and_mod4": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.toy_cage_cutset_nonvacuity": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.CageExitCutset.toy_cage_cutset_mateSystem_nonvacuity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.terminal_crZero_not_sufficient_without_noCastlingUsed": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.FideEpochVacuity.PointwiseLe.refl": [],
+    "Checkmate.FideEpochVacuity.PointwiseLe.trans": [],
+    "Checkmate.FideEpochVacuity.PointwiseLe.length_eq": [],
+    "Checkmate.FideEpochVacuity.PointwiseLe.all_le": [],
+    "Checkmate.FideEpochVacuity.PointwiseLe.epochClockOk_mono": [],
+    "Checkmate.FideEpochVacuity.epochClockOkFrom_zero_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.epochLengths_ne_nil": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.epochLengths_length": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.append_length": [],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.vertices_append_suffix": [],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.nodup_append_right": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.lastResetPly_add_endClock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.lastResetPly_add_endClock_zero": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.clockBound_iff_epochClockOkFrom": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.clockBound_iff_epochClockOk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.rank_le_along": [],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.rank_lt_of_hasReset": [],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.cycle_hasReset_false": [],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.disjoint_across_reset": [],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.epochLengths_append_quiet": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.pointwiseLe_drop_quiet": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.pointwiseLe_cons": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.count_le_one_of_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.loopErase_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.Walk.simple_path_compression": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.fide_kfold_vacuity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.EpochGraph.fide_kfold_vacuity_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_length": [],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_vertices": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.stepClock_tauE": [],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_clockTrace": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_nonFinalClocks": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_endClock": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_epochLengths": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_resetIndicesFrom": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_resetIndices": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_lastResetPlyFrom": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_lastResetPly": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_repCount": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_kFoldOk": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_clockBound": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.mapTau_vertices_invol": [
+      "propext"
+    ],
+    "Checkmate.FideEpochVacuity.SymEpochGraph.post_reset_150_tau_symmetry": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.lex3Lt_irrefl": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.lex3Lt_trans": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.chessPsi_m8_lemma31": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.chessRules_fide_kfold_vacuity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.demo_fivefold_compression_and_tau_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.ply150Tail_endClock": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.ply150Tail_epochLengths": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideEpochVacuity.demo_ply150_tau_symmetry_witness": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.File.toNat_lt": [],
+    "Checkmate.Chess.File.ofNat?_toNat": [],
+    "Checkmate.Chess.File.ofInt?_toNat": [],
+    "Checkmate.Chess.File.toNat_ofNat?": [],
+    "Checkmate.Chess.File.ofNat?_eq_some_iff": [],
+    "Checkmate.Chess.File.ofInt?_eq_some_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.File.toNat_inj": [
+      "propext"
+    ],
+    "Checkmate.Chess.File.mirror_mirror": [],
+    "Checkmate.Chess.File.toNat_mirror": [],
+    "Checkmate.Chess.File.all_nodup": [],
+    "Checkmate.Chess.File.mem_all": [
+      "propext"
+    ],
+    "Checkmate.Chess.Rank.toNat_lt": [],
+    "Checkmate.Chess.Rank.ofNat?_toNat": [],
+    "Checkmate.Chess.Rank.ofInt?_toNat": [],
+    "Checkmate.Chess.Rank.toNat_ofNat?": [],
+    "Checkmate.Chess.Rank.ofNat?_eq_some_iff": [],
+    "Checkmate.Chess.Rank.ofInt?_eq_some_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.Rank.toNat_inj": [
+      "propext"
+    ],
+    "Checkmate.Chess.Rank.flip_flip": [],
+    "Checkmate.Chess.Rank.flip_inj": [],
+    "Checkmate.Chess.Rank.toNat_flip": [],
+    "Checkmate.Chess.Rank.toNat_flip_int": [],
+    "Checkmate.Chess.Rank.ofInt?_seven_sub": [
+      "propext"
+    ],
+    "Checkmate.Chess.Rank.all_nodup": [],
+    "Checkmate.Chess.Rank.mem_all": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.flipRank_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.flipRank_inj": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.mirrorFile_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.offset?_eq_some_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.offset?_zero": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.offset?_flipRank": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.offset?_add": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.offset?_rev": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.offset?_ne_self": [
+      "propext"
+    ],
+    "Checkmate.Chess.Sq.all_length": [],
+    "Checkmate.Chess.Sq.all_nodup": [],
+    "Checkmate.Chess.Sq.mem_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.PieceKind.all_nodup": [],
+    "Checkmate.Chess.PieceKind.mem_all": [
+      "propext"
+    ],
+    "Checkmate.Chess.PromoKind.toPieceKind_ne_pawn": [],
+    "Checkmate.Chess.PromoKind.toPieceKind_ne_king": [],
+    "Checkmate.Chess.PromoKind.all_nodup": [],
+    "Checkmate.Chess.PromoKind.mem_all": [
+      "propext"
+    ],
+    "Checkmate.Chess.Piece.flip_flip": [
+      "propext"
+    ],
+    "Checkmate.Chess.Piece.flip_inj": [
+      "propext"
+    ],
+    "Checkmate.Chess.Piece.all_nodup": [],
+    "Checkmate.Chess.Piece.mem_all": [
+      "propext"
+    ],
+    "Checkmate.Chess.optPiece_map_flip_flip": [
+      "propext"
+    ],
+    "Checkmate.Chess.optPiece_map_flip_beq_some": [
+      "propext"
+    ],
+    "Checkmate.Chess.Row.get_empty": [],
+    "Checkmate.Chess.Row.get_set_same": [],
+    "Checkmate.Chess.Row.get_set_ne": [],
+    "Checkmate.Chess.Row.ext": [],
+    "Checkmate.Chess.Row.set_get": [],
+    "Checkmate.Chess.Row.set_set_same": [],
+    "Checkmate.Chess.Row.set_set_comm": [],
+    "Checkmate.Chess.Row.mirror_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess.Row.get_mirror": [],
+    "Checkmate.Chess.Row.set_mirror": [],
+    "Checkmate.Chess.Row.sumCells_set": [],
+    "Checkmate.Chess.Row.get_weight_le_sumCells": [],
+    "Checkmate.Chess.Row.sumCells_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Row.sumCells_le": [
+      "propext"
+    ],
+    "Checkmate.Chess.Row.findFile_some": [],
+    "Checkmate.Chess.Row.findFile_none_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.get_eq_getRow_get": [],
+    "Checkmate.Chess.Board.get_empty": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.get_set_same": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.get_set_ne": [],
+    "Checkmate.Chess.Board.ext": [],
+    "Checkmate.Chess.Board.set_get": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.set_set_same": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.set_set_comm": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.mirror_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.mirror_inj": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.get_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.set_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.startBoard_mirror": [],
+    "Checkmate.Chess.anyFile_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.anyFile_eq_false_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.anySq_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.anySq_eq_false_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.anySq_congr": [
+      "propext"
+    ],
+    "Checkmate.Chess.anySq_flipRank": [
+      "propext"
+    ],
+    "Checkmate.Chess.boolNat_le": [],
+    "Checkmate.Chess.pieceWeight_flip": [],
+    "Checkmate.Chess.pawnWeight_flip": [],
+    "Checkmate.Chess.colorWeight_flip": [],
+    "Checkmate.Chess.kingWeight_flip": [],
+    "Checkmate.Chess.pawnAdvWeight_flip": [],
+    "Checkmate.Chess.pieceWeight_le": [],
+    "Checkmate.Chess.pawnWeight_le": [],
+    "Checkmate.Chess.colorWeight_le": [],
+    "Checkmate.Chess.pawnAdvWeight_le": [],
+    "Checkmate.Chess.Board.sumCells_set": [],
+    "Checkmate.Chess.Board.get_weight_le_sumCells": [],
+    "Checkmate.Chess.Board.sumCells_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.sumCells_le": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.findSq_some": [],
+    "Checkmate.Chess.Board.findSq_none_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pieceCount_le": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pawnCount_le": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pieceCountColor_le": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pawnAdvance_le": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pieceCount_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pawnCount_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pieceCountColor_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.kingCount_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.hasSingleKing_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pawnAdvance_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.progressNat_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.pieceCount_set": [],
+    "Checkmate.Chess.Board.pawnCount_set": [],
+    "Checkmate.Chess.Board.pieceCountColor_set": [],
+    "Checkmate.Chess.Board.kingCount_set": [],
+    "Checkmate.Chess.Board.pawnAdvance_set": [],
+    "Checkmate.Chess.Board.pieceCount_move": [],
+    "Checkmate.Chess.Board.pawnCount_move": [],
+    "Checkmate.Chess.Board.pawnAdvance_move": [],
+    "Checkmate.Chess.Board.progressNat_lt_of_pieceCount_lt": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.progressNat_lt_of_pawnCount_lt": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.progressNat_lt_of_pawnAdvance_lt": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.progressNat_le": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.isKingOf_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.kingSq?_some_get": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.kingSq?_eq_some_of_unique": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.hasSingleKing_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.kingSq?_some_of_hasSingleKing": [
+      "propext"
+    ],
+    "Checkmate.Chess.Board.kingSq?_mirror_of_hasSingleKing": [
+      "propext"
+    ],
+    "Checkmate.Chess.startBoard_pieceCount": [],
+    "Checkmate.Chess.startBoard_pawnCount": [],
+    "Checkmate.Chess.startBoard_pawnAdvance": [],
+    "Checkmate.Chess.startBoard_kingSq?_white": [],
+    "Checkmate.Chess.startBoard_kingSq?_black": [],
+    "Checkmate.Chess.startBoard_hasSingleKing": [],
+    "Checkmate.Chess.hasPieceAt_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.pawnAttackDr_flip": [],
+    "Checkmate.Chess.pawnAttackedBy_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.knightAttackedBy_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.kingAttackedBy_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.isSliderAttacker_flip": [],
+    "Checkmate.Chess.rayAttackedByAux_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedBy_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.sliderAttackedBy_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.sqAttackedBy_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.inCheck_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.inCheck_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.inCheck_eq_false_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.inCheck_eq_sqAttackedBy_of_unique_king": [
+      "propext"
+    ],
+    "Checkmate.Chess.inCheck_eq_kingSq?_of_hasSingleKing": [
+      "propext"
+    ],
+    "Checkmate.Chess.hasPieceAt_eq_true_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.hasPieceAt_eq_false_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.rayAttackedBy_offboard_step1": [],
+    "Checkmate.Chess.rayAttackedBy_blocked_step1": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedBy_step1_attacker": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedBy_step1_empty": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedByAux_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedBy_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedBy_false_of_blocker": [
+      "propext"
+    ],
+    "Checkmate.Chess.pawnAttackedBy_eq_true_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.not_pawnAttackedBy_of_squares": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.pawnAttackedBy_white_r1": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.pawnAttackedBy_black_r8": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.chebyshevDist_comm": [
+      "propext"
+    ],
+    "Checkmate.Chess.chebyshevDist_flipRank": [
+      "propext"
+    ],
+    "Checkmate.Chess.kingAttackedBy_eq_true_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.not_kingAttackedBy_of_far": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.knightAttackedBy_eq_true_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.not_knightAttackedBy_of_squares": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.not_inAttackZone_self": [],
+    "Checkmate.Chess.hasPieceAt_local_eq": [],
+    "Checkmate.Chess.rayAttackedByAux_local_eq": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedBy_local_eq": [
+      "propext"
+    ],
+    "Checkmate.Chess.sqAttackedBy_local_eq": [
+      "propext"
+    ],
+    "Checkmate.Chess.sqAttackedBy_set_outside": [
+      "propext"
+    ],
+    "Checkmate.Chess.sqAttackedBy_set_self": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayAttackedByAux_empty": [
+      "propext"
+    ],
+    "Checkmate.Chess.sqAttackedBy_empty": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.inCheck_empty": [
+      "propext"
+    ],
+    "Checkmate.Chess.startBoard_not_inCheck": [],
+    "Checkmate.Chess.startBoard_e3_attacked_white": [],
+    "Checkmate.Chess.startBoard_e6_attacked_black": [],
+    "Checkmate.Chess.startBoard_e4_not_attacked_white": [],
+    "Checkmate.Chess.startBoard_e5_not_attacked_black": [],
+    "Checkmate.Chess.tau_involutive": [
+      "propext"
+    ],
+    "Checkmate.Chess.tau_inj": [
+      "propext"
+    ],
+    "Checkmate.Chess.tau_flips_stm": [],
+    "Checkmate.Chess.fide_chess_startpos_not_tau_fixed": [],
+    "Checkmate.Chess.RichMove.mirror_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess.RichMove.mirror_inj": [
+      "propext"
+    ],
+    "Checkmate.Chess.RichMove.isReset_mirror": [],
+    "Checkmate.Chess.RichMove.isEpCapture_mirror": [],
+    "Checkmate.Chess.RichMove.usedRights_mirror": [],
+    "Checkmate.Chess.RichMove.rights_mirror_inter": [],
+    "Checkmate.Chess.RichMove.sq_flipRank_beq": [
+      "propext"
+    ],
+    "Checkmate.Chess.RichMove.sqKeepMask_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.RichMove.touchKeepMask_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.RichMove.keepMask_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.RichMove.used_cleared": [],
+    "Checkmate.Chess.isResetMove_mirror": [],
+    "Checkmate.Chess.pawnStepDr_flip": [],
+    "Checkmate.Chess.pawnStartRank_flip": [],
+    "Checkmate.Chess.pawnPromoRank_flip": [],
+    "Checkmate.Chess.epFromRank_flip": [],
+    "Checkmate.Chess.epTargetRank_flip": [],
+    "Checkmate.Chess.doublePushEpSq_flip": [],
+    "Checkmate.Chess.pawnAttackDr_eq_neg_pawnStepDr": [],
+    "Checkmate.Chess.applyBoard_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.isEpPseudoLegal_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.isEpCaptureLegal_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.checkEpFrom_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.hasLegalEpCapture_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.effectiveEp?_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.hasLegalEpCapture_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess.applyMove_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.targetOk_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.knightStep_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.kingStep_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayReachesAux_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.rayReaches_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.orthoReaches_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.diagReaches_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.castlePseudoLegal_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.pawnMoveGeom_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.isPseudoLegal_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.isLegalMove_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.tau_legalMoveStep": [
+      "propext"
+    ],
+    "Checkmate.Chess.tau_legalStep": [
+      "propext"
+    ],
+    "Checkmate.Chess.tau_isReset": [
+      "propext"
+    ],
+    "Checkmate.Chess.mem_pseudoLegalMoves_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.mem_legalMoves_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.legalMoves_isEmpty_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.legalMoves_isEmpty_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.tau_isCheckmate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.tau_isStalemate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.rayReachesAux_offset_exists": [
+      "propext"
+    ],
+    "Checkmate.Chess.legalMoves_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fide_chess_kfold_vacuity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fide_chess_erase_loops_constructive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fide_chess_fideReach_kfold_eq_75only": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fide_chess_post_reset_150_tau_symmetry": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fide_chess_cage_exit_cutset_pairing": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.perft1_startPos": [],
+    "Checkmate.Chess.perft2_startPos": [],
+    "Checkmate.Chess.startPos_not_checkmate": [],
+    "Checkmate.Chess.startPos_not_stalemate": [],
+    "Checkmate.Chess.foolsMate_fide_witness": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.pocket_mate_paired": [
+      "Classical.choice"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_B3_implies_wb_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.cage_exit_cutset_B3_imp_mateSystem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.walk_append_assoc": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.walk_append_cons_eq_snoc": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.clockBound_prefix_of_append_cons": [],
+    "Checkmate.FideCutset.clockBound_mono_final": [],
+    "Checkmate.FideCutset.kFoldOk_iff_forall_repCount": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.kFoldOk_five_iff_fiveFoldOk": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.isMateW_disjoint_isMateB": [],
+    "Checkmate.FideCutset.isMate_iff_isMateW_or_isMateB": [],
+    "Checkmate.FideCutset.mirror_isMateW": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.mirror_isMateB": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.fideReach_iff_explicit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fideReach_five_iff_fideFullMateReachable": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_reach_generic_kfold_eq_75only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_reach_kfold_eq_75only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_reachB_kfold_eq_75only": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fideReach_iff_epochGraph_reach": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fideReach75_flip_iff_mirror": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.fideReach_flip_iff_mirror": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fideReachB_iff_fideReachW_mirror": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fideReachB_75only_iff_fideReachW_75only_mirror": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.channelB1aZero_imp_channelB1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.channelB1aZero_of_reset_end": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_channel_B1a_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_channel_B4_epochEnd_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.channelB1b_imp_channelB4EpochEnd": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.channelB1b_of_uniform_ecc": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.channelB1b_of_forced_early_reset": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_channel_B1b_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.walk_isNoCastle_of_rights_empty": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.walk_isNoCastle_of_inside_cage": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.fide_channel_B2_noCastle_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.forward_closed_walk": [],
+    "Checkmate.FideCutset.fide_channel_B2_sink_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_direct_exit_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.channelB3_of_state_pocket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.channelB3_of_noCastle_state_pocket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_channel_B3_pocket_sound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.walk_first_exit_chess_dec": [
+      "propext"
+    ],
+    "Checkmate.FideCutset.walk_first_exit_chess": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_cage_exit_cutset_pairing": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_cage_exit_cutset_implies_wb_eq": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.fide_cage_exit_cutset_imp_mateSystem": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.ToyPlace.mirror_invol": [],
+    "Checkmate.FideCutset.ToyMove.mirror_invol": [
+      "propext",
+      "Classical.choice"
+    ],
+    "Checkmate.FideCutset.toyFideCutset_all_channels_nonvacuity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.toy_b1b_strictly_fails_B1a": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.toy_symGraph_B3_nonvacuity": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.neg_neg": [],
+    "Checkmate.FideValueVacuity.GameVal.neg_draw": [],
+    "Checkmate.FideValueVacuity.GameVal.neg_whiteWin": [],
+    "Checkmate.FideValueVacuity.GameVal.neg_blackWin": [],
+    "Checkmate.FideValueVacuity.GameVal.neg_eq_whiteWin_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.neg_eq_blackWin_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.neg_eq_draw_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.neg_max": [],
+    "Checkmate.FideValueVacuity.GameVal.neg_min": [],
+    "Checkmate.FideValueVacuity.GameVal.bestFor_neg": [],
+    "Checkmate.FideValueVacuity.GameVal.bestFor_draw_flip_draw": [],
+    "Checkmate.FideValueVacuity.GameVal.max_eq_whiteWin_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.max_eq_blackWin_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.min_eq_blackWin_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.min_eq_whiteWin_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.ContractLe.refl": [],
+    "Checkmate.FideValueVacuity.GameVal.ContractLe.draw_left": [],
+    "Checkmate.FideValueVacuity.GameVal.ContractLe.trans": [],
+    "Checkmate.FideValueVacuity.GameVal.ContractLe.antisymm": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.ContractLe.neg": [],
+    "Checkmate.FideValueVacuity.GameVal.contractLe_iff_wins": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.contractLe_iff_abs_and_eq": [],
+    "Checkmate.FideValueVacuity.GameVal.contractLe_whiteWin": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.contractLe_blackWin": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.contractLe_eq_draw_of_right_draw": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestWhite_eq_whiteWin_iff": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestWhite_eq_blackWin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestWhite_map_neg": [],
+    "Checkmate.FideValueVacuity.GameVal.bestBlack_map_neg": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestList_flip_map_neg": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestBlack_eq_blackWin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestBlack_eq_whiteWin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestWhite_mem_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestBlack_mem_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestList_mem_congr": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.GameVal.bestList_contractLe": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.measure_pos_of_lt": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.measure_step_lt": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.measure_mono_clock": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.measure_mono_cap": [],
+    "Checkmate.FideValueVacuity.EpochGame.hitRep_mono": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDrawFuel_eq_of_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDrawFuel_def": [],
+    "Checkmate.FideValueVacuity.EpochGame.valDraw_unfold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDrawFuel_flipColor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDraw_flipColor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDraw_contract_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDraw_sign_invariance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_flipColor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valNoRep_flipColor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_none_hist_irrel": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valNoRep_unfold": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_clock_cap_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_rep_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valNoRep_clock_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_eq_valKEpoch_of_rank_le": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_eq_valKEpoch_emptyHist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valClaimRespFuel_eq_of_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_le_valClaimResp_le_valNoRep": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valClaimFullFuel_eq_of_ge": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valClaimFullFuel_def": [],
+    "Checkmate.FideValueVacuity.EpochGame.valClaimFull_eq_valK_of_not_triggered": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.maxWinClockAux_le": [],
+    "Checkmate.FideValueVacuity.EpochGame.maxWinClockW_le_K": [],
+    "Checkmate.FideValueVacuity.EpochGame.le_maxWinClockAux": [],
+    "Checkmate.FideValueVacuity.EpochGame.valNoRep_at_maxWinClockAux": [],
+    "Checkmate.FideValueVacuity.EpochGame.hm_lt_K_of_valNoRep_whiteWin": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.le_maxWinClockW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valNoRep_at_maxWinClockW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.maxWinClockW_lt_K": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.phiW_strict_ascent": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_twoFold_whiteWin_of_phiW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_twoFold_eq_valNoRep_emptyHist": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.fide_2player_kfold_value_vacuity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.fide_2player_fullClaim_kfold_vacuity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.fide_2player_kfold_vacuity_2_3_5_inf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winStratW_forces_nodup_mate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winStepW_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInW_succ": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInW_mono": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInW_disjoint_winInB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInW_stabilizes_of_finiteType": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInB_stabilizes_of_finiteType": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valInf_eq_whiteWin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valInf_eq_blackWin_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valInf_flipColor": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDraw_whiteWin_imp_winInW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valDraw_contractLe_valInf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valK_contractLe_valInf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInWKFold_imp_winInW": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInWKFold_mono_k": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInWKFold_mono_n": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.dtmW_spec": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.winInW_imp_winInWKFold_two": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.valInfKFold_eq_valInf": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.universal_contraction_toward_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.EpochGame.fide_50_75_inf_master_chain": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.abstract_tau_fixed_point_draw": [],
+    "Checkmate.FideValueVacuity.SymEpochGame.tau_fpf": [],
+    "Checkmate.FideValueVacuity.SymEpochGame.tau_isMateB": [],
+    "Checkmate.FideValueVacuity.SymEpochGame.tau_inj": [],
+    "Checkmate.FideValueVacuity.SymEpochGame.count_map_tau": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.hitRep_tau": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.measure_tau": [],
+    "Checkmate.FideValueVacuity.SymEpochGame.valK_tau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.winInW_tau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.valInf_tau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.strategy_stealing_onePly_pass": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.sole_pass_move_draw": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.strategy_stealing_forced_tau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.strategy_stealing_forced_tau_clock": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.SymEpochGame.parity_cage_blocks_tau_reach": [],
+    "Checkmate.FideValueVacuity.witness1_cyclic_kfold_vacuity": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.witness1_winStratW_simple_mate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideValueVacuity.witness2_ghi_mid_epoch_counterexample": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.witness3_strict_contraction": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.classSFoil_cooperative_reach_tau": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.classSWhiteWinFoil_cooperative_reach_tau": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.witness4_tau_and_classS_foil": [
+      "propext"
+    ],
+    "Checkmate.FideValueVacuity.witness5_claimable_triggered_root_foil": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.cardP_congr_iff": [],
+    "Checkmate.VampireParity.cardP_finiteType_independent": [],
+    "Checkmate.VampireParity.cardP_split": [],
+    "Checkmate.VampireParity.cardP_eq_zero_of_forall_not": [],
+    "Checkmate.VampireParity.cardP_involution_dec": [],
+    "Checkmate.VampireParity.cardP_even_of_involution_no_fix": [],
+    "Checkmate.VampireParity.involution_three_way_decomp": [],
+    "Checkmate.VampireParity.vampire_iff_unpaired": [],
+    "Checkmate.VampireParity.tau_fpf_of_turn_flip": [],
+    "Checkmate.VampireParity.fullState_mirror_fpf": [],
+    "Checkmate.VampireParity.no_vampires_of_reach_tau_s0": [],
+    "Checkmate.VampireParity.reach_tau_s0_iff_no_vampires": [],
+    "Checkmate.VampireParity.card_reachable_filter_mod2_eq_vampires_filter_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.card_reachable_mod2_eq_vampires_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.card_reachable_mod2_eq_vampires_mod2_of_turn": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.card_reachable_layer_mod2_eq_vampires_layer_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.card_reachable_even_of_no_vampires": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.card_reachable_layer_even_of_no_vampires": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.card_reachable_even_of_forall_not_vampire": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.cardP_mod2_eq_fixedPoints_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.cardP_disjoint_union_two": [],
+    "Checkmate.VampireParity.cardP_disjoint_union_fin": [],
+    "Checkmate.VampireParity.cardP_vampire_mod2_disjoint_union": [],
+    "Checkmate.VampireParity.cardP_disjoint_union_list": [],
+    "Checkmate.VampireParity.card_reachable_mod2_eq_vampire_disjoint_union": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.toggleCastleBit_invol": [],
+    "Checkmate.VampireParity.toggleCastleBit_ne": [],
+    "Checkmate.VampireParity.toggleRightsMap_invol": [],
+    "Checkmate.VampireParity.toggleRightsMap_fpf": [],
+    "Checkmate.VampireParity.castling_hypercube_mod2_cancellation": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.mem_allRights": [],
+    "Checkmate.VampireParity.freeFiberBit_pickFreeBit": [],
+    "Checkmate.VampireParity.castling_hypercube_auto_cancellation": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.fullState_castling_hypercube_mod2_cancellation": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.unreachable_mate_balance_iff_reachable_mate_balance": [],
+    "Checkmate.VampireParity.unreachable_mate_vampire_duality": [],
+    "Checkmate.VampireParity.unreachable_graph_mate_balance_iff_reachable_mate_balance": [],
+    "Checkmate.VampireParity.unreachable_turn_asymmetry_eq_vampire_turn_asymmetry": [],
+    "Checkmate.VampireParity.unreachable_turn_asymmetry_layer": [],
+    "Checkmate.VampireParity.unreachable_boardLegal_parity_eq_vampires_parity": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.board_only_fixed_point_parity": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.graph_fixed_point_parity": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.witness1_zero_vampires_even_reach": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.witness2_one_vampire_odd_reach": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.witness3_castling_hypercube_cancellation": [
+      "propext"
+    ],
+    "Checkmate.VampireParity.witness3_matches_chess_finiteTypeRights": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireParity.witness4_asymmetric_unreachable_mate_duality": [],
+    "Checkmate.VampireParity.witness5_board_only_fixed_point_parity": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.pigeonhole_list": [],
+    "Checkmate.VampireInvolutionTower.cardP_sub_even_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_prod": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_ofEquiv": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_eq_one_of_unique": [],
+    "Checkmate.VampireInvolutionTower.cardP_true_eq_length": [],
+    "Checkmate.VampireInvolutionTower.finElems_length": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.choose_zero_right": [],
+    "Checkmate.VampireInvolutionTower.choose_zero_succ": [],
+    "Checkmate.VampireInvolutionTower.choose_succ_succ": [],
+    "Checkmate.VampireInvolutionTower.choose_one_right": [],
+    "Checkmate.VampireInvolutionTower.choose_two_succ": [],
+    "Checkmate.VampireInvolutionTower.choose_two_double": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.choose_two_eq": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.card_subsets_1_even": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.card_subsets_2_parity": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.choose_concrete_parities": [],
+    "Checkmate.VampireInvolutionTower.cardP_subsets_1_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_subsets_1_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_subsets_2_eq": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_subsets_2_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.choose_mod2_0": [],
+    "Checkmate.VampireInvolutionTower.choose_mod2_1": [],
+    "Checkmate.VampireInvolutionTower.choose_mod2_2": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.choose_add_two_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.lucas_step_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.v10_lucas_knight_table_c2": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.towerFix_iff": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_mod2_involutionTower": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.towerPreserves_of_commuting": [],
+    "Checkmate.VampireInvolutionTower.cardP_mod2_commutingTower": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_mod2_eq_one_of_unique_towerFix": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_mod2_eq_zero_of_empty_towerFix": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.restrictedCastleToggle_invol": [],
+    "Checkmate.VampireInvolutionTower.restrictedCastleToggle_preserves": [],
+    "Checkmate.VampireInvolutionTower.restrictedCastleToggle_fix_iff": [],
+    "Checkmate.VampireInvolutionTower.seq_castle_hypercube_mod2": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.seq_castle_product_fiber_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.naive_min_toggle_not_invol": [],
+    "Checkmate.VampireInvolutionTower.WingState.mirror_invol": [],
+    "Checkmate.VampireInvolutionTower.WingState.parity_mirror": [],
+    "Checkmate.VampireInvolutionTower.WingState.all_nodup": [],
+    "Checkmate.VampireInvolutionTower.WingState.mem_all": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.QKState.all_nodup": [],
+    "Checkmate.VampireInvolutionTower.QKState.mem_all": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.c0Stratum_valid_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.C0Frame.mirror_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0Frame.cW_mirror": [],
+    "Checkmate.VampireInvolutionTower.C0Frame.cB_mirror": [],
+    "Checkmate.VampireInvolutionTower.C0Frame.tW_mirror": [],
+    "Checkmate.VampireInvolutionTower.C0Frame.tB_mirror": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0Frame.valid_mirror": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0Frame.fW_mirror": [],
+    "Checkmate.VampireInvolutionTower.C0Frame.fB_mirror": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0Frame.seals_eq_tW_add_tB": [],
+    "Checkmate.VampireInvolutionTower.C0Frame.fW_add_fB_of_valid": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.c0Frame_valid_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.sqIdx_inj": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.sqColor_flipRank": [],
+    "Checkmate.VampireInvolutionTower.flipRank_ne_self": [],
+    "Checkmate.VampireInvolutionTower.pairKey_flipRank": [],
+    "Checkmate.VampireInvolutionTower.pairKey_eq_iff": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.isAlwaysFixedSq_flipRank": [],
+    "Checkmate.VampireInvolutionTower.frameOcc_mirror": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.isWkChk_mirror": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.isBkChk_mirror": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.baseMW_mirror": [],
+    "Checkmate.VampireInvolutionTower.baseMB_mirror": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.mkTwo_comm": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.mem_mkTwo": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.card_mkTwo": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.colorParity_mkTwo": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.ext_two": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.two_eq_mkTwo": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.flipRank_mkTwo": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.flipRank_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.card_flipRank": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.mem_flipRank": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.colorParity_flipRank": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.allElems_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.mem_allElems": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.tauBoard_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.mW_tauBoard": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.mB_tauBoard": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0LegalCore_tauBoard": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.mapInj_mkTwo": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.mapInj_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.card_mapInj": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.mem_mapInj_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.colorParity_mapInj_of_pres": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0CheckFree_tauBoard": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0Legal_checkFree_tauBoard": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.swapTwoSqs_invol": [],
+    "Checkmate.VampireInvolutionTower.swapTwoSqs_inj": [],
+    "Checkmate.VampireInvolutionTower.wkCheckSqs_props": [],
+    "Checkmate.VampireInvolutionTower.bkCheckSqs_props": [],
+    "Checkmate.VampireInvolutionTower.invI3_chkSwap_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.invI3_preserves_C0Legal": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.invI3_fix_iff": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.invI3_preserves_stm": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.invI3_preserves_card": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_btm_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.invI6_sealFlip_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.invI6_preserves_tauFix": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.tauFix_and_I6Fix_forces_zeroSeals_22": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.cardP_pairInList_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_20_stm_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_02_stm_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_stm_ne_22_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_wtm_ne_22_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_ne_22_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.invI4_pairSwap_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.wkCheckSet_flipRank": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0Core75_sound": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_core75_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.invV6_kingToggle_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_v6_core_card_25": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_mod2_eq_core75": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_mod2_eq_v6_25": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.swapP3Wing_invol": [],
+    "Checkmate.VampireInvolutionTower.swapK2Wing_invol": [],
+    "Checkmate.VampireInvolutionTower.swapQAlive_invol": [],
+    "Checkmate.VampireInvolutionTower.c0_core27_card": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_core75_unique_uStarW1": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_mod2_eq_core27": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_legal_parity_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.coreFrame5_v10_collapse": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.toList_length": [],
+    "Checkmate.VampireInvolutionTower.KnightSet.mem_toList_iff": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.KnightSet.toList_nodup": [],
+    "Checkmate.VampireInvolutionTower.C0IsGoE_implies_checkFree": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.flipHomePush_invol": [],
+    "Checkmate.VampireInvolutionTower.flipPushCornerHome_invol": [],
+    "Checkmate.VampireInvolutionTower.whiteGoEInvol_invol": [],
+    "Checkmate.VampireInvolutionTower.whiteGoEInvol_preserves_meta": [],
+    "Checkmate.VampireInvolutionTower.goeInvolution_invol": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.goeInvolution_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_goe_btm_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_goe_wtm_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_goe_even_total": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_goe_stm_card_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_reach_btm_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_reach_wtm_ne_22_even": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_w1_parity_odd": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.uStarW1_concrete_verified": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.VampireInvolutionTower.c0_w1_symGameGraph_nonvacuity": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.mirrorState_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.mirrorState_fpf": [],
+    "Checkmate.Chess960Parity.BackRank.toRow_mirror": [],
+    "Checkmate.Chess960Parity.BackRank.startBoard_mirror": [],
+    "Checkmate.Chess960Parity.BackRank.mirrorState_startState": [],
+    "Checkmate.Chess960Parity.standardBackRank_startBoard": [],
+    "Checkmate.Chess960Parity.standardBackRank_castleConfig": [],
+    "Checkmate.Chess960Parity.Move.mirror_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.Move.mem_allPromos": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.Move.mem_all": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.pawnDir_flip": [],
+    "Checkmate.Chess960Parity.pawnStartRank_flip": [],
+    "Checkmate.Chess960Parity.pawnPromoRank_flip": [],
+    "Checkmate.Chess960Parity.homeRank_flip": [],
+    "Checkmate.Chess960Parity.clearRayAux_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.isKnightStep_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.isKingStep_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.isOrthoClear_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.isDiagClear_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.isQueenClear_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.updateRights_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.clearSideRights_mirror": [],
+    "Checkmate.Chess960Parity.canCaptureEpFrom_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.canCaptureEp_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.allFiles_congr": [],
+    "Checkmate.Chess960Parity.stepCastle?_mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.stepNormal?_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.stepMove?_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.hasLegalMove_eq_true_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.no_legal_move_of_hasLegalMove_false": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.hasLegalMove_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.isCheckmate_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.isCheckmate_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.chess960EdgeBool_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.replayMoves?_sound": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.replayQuietPreserving?_imp_replayMoves?": [],
+    "Checkmate.Chess960Parity.mate_wb_eq_of_reach_tau_s0": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.bridge_reach_tau_s0_to_zero_vampires_and_even_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.mvamp30_replay_true": [],
+    "Checkmate.Chess960Parity.mvamp30_replay_false": [],
+    "Checkmate.Chess960Parity.mvamp30_checkmate_true": [],
+    "Checkmate.Chess960Parity.mvamp30_checkmate_false": [],
+    "Checkmate.Chess960Parity.mvamp30_legal_reach_and_checkmate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.mbvamp30_replay_true": [],
+    "Checkmate.Chess960Parity.mbvamp30_replay_false": [],
+    "Checkmate.Chess960Parity.mbvamp30_checkmate_true": [],
+    "Checkmate.Chess960Parity.mbvamp30_checkmate_false": [],
+    "Checkmate.Chess960Parity.mbvamp30_legal_reach_and_checkmate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.tau_mvamp30_board_pair_replay_true": [],
+    "Checkmate.Chess960Parity.tau_mvamp30_board_pair_replay_false": [],
+    "Checkmate.Chess960Parity.tau_mvamp30_board_pair_checkmate_true": [],
+    "Checkmate.Chess960Parity.tau_mvamp30_board_pair_checkmate_false": [],
+    "Checkmate.Chess960Parity.tau_mvamp30_board_only_paired_38ply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.allChess960_length": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.scharnagl_518_eq_standard": [],
+    "Checkmate.Chess960Parity.allChess960_nodup": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.allChess960_all_valid": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.classSBackRanks_length": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.nonClassSBackRanks_length": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.standardBackRank_not_classS": [],
+    "Checkmate.Chess960Parity.mem_classSBackRanks_iff": [
+      "propext"
+    ],
+    "Checkmate.Chess960Parity.replayNonPawnQuiet?_sound": [],
+    "Checkmate.Chess960Parity.all_108_classS_13ply_kernel_check": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.classS_reach_tau_s0_13ply": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.classS_chess960_zero_vampires_and_even_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.all_108_classS_chess960_even_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.eraseAllLoops": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.ChessRules.Walk.transfer": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.FIDEMateGame.mirror": [
+      "propext"
+    ],
+    "Checkmate.ChessRules.Walk.mate_precedence_at_ply_150": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Checkmate.CageExitCutset.SymGameGraph.tauBijectionOfNoVampires": [],
+    "Checkmate.VampireInvolutionTower.C0Legal": [],
+    "Checkmate.VampireInvolutionTower.hasPredInC0": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0IsGoE": [
+      "propext"
+    ],
+    "Checkmate.VampireInvolutionTower.C0ReachModel": [
+      "propext"
+    ],
+    "Checkmate.Chess.effectiveEp?": [],
+    "Checkmate.Chess.canonicalizeEp": [],
+    "Checkmate.Chess.isLegalMove": [],
+    "Checkmate.Chess.legalMoves": [],
+    "Checkmate.Chess.fideChessRules": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fideSymEpochGraph": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fideSymGameGraph": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.fide_chess_mateSystem": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.FideCutset.ChannelB4EpochEnd": [],
+    "Checkmate.FideCutset.ChannelB2NoCastle": [],
+    "Checkmate.FideCutset.DirectExitDischarged": [],
+    "Checkmate.FideValueVacuity.EpochGame.valK": [],
+    "Checkmate.FideValueVacuity.EpochGame.valClaimFull": [],
+    "Checkmate.FideValueVacuity.EpochGame.valInf": [],
+    "Checkmate.Chess960Parity.stepMove?": [],
+    "Checkmate.Chess960Parity.chess960Graph": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess960Parity.instDecidableReachChess960": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.InvariantDefense.SafetyGame.toDefeatFortressGame": [],
+    "Checkmate.InvariantDefense.SeededFortress": [],
+    "Checkmate.InvariantDefense.kFoldTriggered": [],
+    "Checkmate.InvariantDefense.FideAttackerWins": [],
+    "Checkmate.InvariantDefense.FideAttackerWinsDef": [],
+    "Checkmate.InvariantDefense.verifyFinFortressCert": [],
+    "Checkmate.InvariantDefense.verifyFinFortressCert_sound": [],
+    "Checkmate.InvariantDefense.miniKQvsKRP": [],
+    "Checkmate.InvariantDefense.miniKQvsKRP_cert": [],
+    "Checkmate.Chess.C13.Plays.append": [],
+    "Checkmate.Chess.C13.Plays.mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.used_append": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.Plays.restrict": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.run_sound": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.S8_start": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.S8_data": [],
+    "Checkmate.Chess.C13.S8_any": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.S8_tau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.strip_any_order": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.V9_start": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.V9_tau": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.V9_data": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.castle_iff": [],
+    "Checkmate.Chess.C13.step_mask": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.castle_consumes": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.Plays.bounds": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.no_castle_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.no_second_castle": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.castle_tier": [],
+    "Checkmate.Chess.C13.Plays.tier": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.replay": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.trajectory_reduction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.strip_all_iff": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.rev_invol": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.rev_free": [],
+    "Checkmate.Chess.C13.project_tau": [],
+    "Checkmate.Chess.C13.mask_tau": [],
+    "Checkmate.Chess.C13.Reach.follow": [],
+    "Checkmate.Chess.C13.Reach.mirror": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.reach_black": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.reach_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.reach_zero_black": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.mate_zero": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.tier_exit": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.tier_down": [],
+    "Checkmate.Chess.C13.after_first": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.castled_pair": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.one_bit_collapse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.zero_uncastled": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.mate_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.cage_start": [],
+    "Checkmate.Chess.C13.Plays.unique": [],
+    "Checkmate.Chess.C13.inside_snoc": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.cage_or_pair": [
+      "propext"
+    ],
+    "Checkmate.Chess.C13.confined": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.last_step": [],
+    "Checkmate.Chess.C13.cage_no_mate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.exits_imply_mate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.universal_WB": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.effective_none": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.ep_unique": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.projection_exact": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.vampire_count": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.board_parity": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.board_only_master": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.decReach": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.decR": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.decMate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.decU": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.decCage": [],
+    "Checkmate.Chess.C13.W": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.B": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.quiet_clock": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.V9_clock": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.exit_masks": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.no_prior_fixed": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.pure_exits_suffice": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.full_to_pure": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Checkmate.Chess.C13.pure_mate_bridge": [
+      "propext",
+      "Quot.sound"
+    ]
+  }
+}

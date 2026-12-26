@@ -1,0 +1,19 @@
+{
+  "frames": 16875,
+  "U": 2079173445,
+  "R_mod2": 1,
+  "U_mates": 0,
+  "one_starter_exterior": 0,
+  "closed_exits": 28061184465,
+  "both": 56122368930,
+  "checking_exits": 790590275,
+  "paired_mate_edges": 26467750,
+  "mate_samples": 12750,
+  "mate_sample_targets": {
+    "f7": 6375,
+    "c7": 6375
+  },
+  "verified_local_seeds": 468453,
+  "repairs": 8,
+  "remaining": 0
+}

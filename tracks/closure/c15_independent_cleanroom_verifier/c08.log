@@ -1,0 +1,5 @@
+S4 Counter({'E': 84, 'G': 10}) 16 prefixes {'f2g3': 63663, 'c2b3': 60172, 'c6b8': 62, 'f6g8': 24} BLOCKED {'frames.tsv': None, 'open.tsv': None, 'seeds.tsv': None, 'returns.tsv': 0, 'status.json': 0, 'verified.json': 0}
+s04_cr0_exhaustive_closure examples Counter({'11': 2, '2': 2, '1': 2, '10': 2, '9': 2, '14': 2, '7': 2, '3': 2, '5': 1, '13': 1}) rejected [(19, 7)]
+C8 seed verification structure and counts only {'frames': 4219, 'reached': 697215651, 'exits': 9400007718, 'both': 18800015436, 'dp': 3426369312, 'returns': 14277, 'seeds': 132226, 'open': 0, 'frame_start': 4219, 'frame_end': 8437, 'boards': 780708450, 'split': 3426351739, 'prepay': 803795147, 'propagated': 5169728606, 'commuted': 6, 'pxn': 1101, 'nxr': 4515, 'commute_hits': 0, 'commute_miss_hits': 0, 'goe': 303, 'checked': 72498838} rules Counter({'NxR': 4515, 'PxN': 1101})
+c08_cr0_shard2 examples Counter({'11': 2, '2': 2, '10': 2, '1': 2, '5': 2, '7': 2, '9': 2, '14': 2, '13': 2, '3': 2, '0': 2, '6': 2, '8': 2, '4': 2, '12': 2}) rejected []
+preliminary only, unexpected errors []

@@ -1,5 +1,7 @@
 # Phase 4 Final Lean 4 Integration & Verification Report (`P4-Lean`)
 
+> Historical Archive Notice (Dec 26, 2026): This report records the Phase 4 pre-`C13` Lean `4.37.1` verification snapshot (`23` `.lean` files, `21` library modules, `2,738` explicit source declarations, `47` Lake jobs, `1,232` `#print axioms`). It was subsequently expanded by `C13` to the unified `31`-file suite (`28` library modules, `42,762` lines, `2,894` explicit source declarations, `61` Lake jobs, `1,302/1,302` `#print axioms`) verified in [`reports/closure/c13_lean_board_only_master.md`](../closure/c13_lean_board_only_master.md) and [`C15`](../closure/c15_independent_cleanroom_verifier.md) (`PASS`).
+
 **Date:** 26 December 2026  
 **Target Directory:** `lean-checkmate/`  
 **Remote Build Host:** Isolated Linux cloud build container (`/workspace/lean_builds/p4_final_cold_build/`)  

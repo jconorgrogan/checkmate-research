@@ -1,0 +1,10 @@
+f0c9a4f8139fd0be94b9c4359f1d06eb0a464210257046063f55d8ed7543cff7 3438 distinct children 456118 plies + reflected Counter({('0', 2, 'knight'): 1222, ('1', 2, 'knight'): 1220, ('1', 2, 'rook'): 440, ('0', 2, 'rook'): 436, ('0', 4, 'knight'): 60, ('1', 4, 'knight'): 60})
+C4 exterior SHA256 990a7858a7f781cec35fa7a69f5a8c82f2a8a8b16735e5f719ea9599c2586197
+10000 1581800 348038
+20000 3196884 709673
+30000 4857936 1104602
+40000 6501084 1520472
+50000 8163540 1966148
+60000 9833064 2439969
+70000 11550352 2898261
+all 79804 Counter({('4', 'exterior-loop'): 39616, ('1', 'exterior-loop'): 39614, ('1', 'delayed-return'): 288, ('4', 'delayed-return'): 286}) plies 13102928 new transitions 3354287 plus reflections

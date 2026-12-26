@@ -1,0 +1,30 @@
+1 2550596723 591499 2551188222 0
+4 2550597596 591356 2551188952 0
+core 44 3168 4180232281
+fringe 66 178736 190576070340
+70 Counter({'bridge': 375, 'triangle': 334, 'excursion': 315, 'king': 275}) Counter({'wait': 6, 'knight': 6, 'retro': 6})
+boundary.tsv 10643 10643 byte equal False rows equal True
+boundary_counts.tsv 34 34 byte equal True rows equal True
+castles.tsv 0 0 byte equal True rows equal True
+controls.tsv 40 40 byte equal False rows equal False
+counts.tsv 57 57 byte equal True rows equal True
+deferred.tsv 94 99 byte equal False rows equal False
+exterior.tsv 14101 14101 byte equal False rows equal True
+first_review.tsv 94 99 byte equal False rows equal False
+games.tsv 22 22 byte equal False rows equal False
+minus.tsv 0 0 byte equal True rows equal True
+open.tsv 0 0 byte equal True rows equal True
+plus.tsv 24522 24522 byte equal False rows equal True
+pre_controls.tsv 40 40 byte equal False rows equal False
+pre_counts.tsv 34 34 byte equal True rows equal True
+pre_minus.tsv 0 0 byte equal True rows equal True
+pre_open.tsv 0 3 byte equal False rows equal False
+pre_plus.tsv 24522 24522 byte equal False rows equal True
+pre_roots.tsv 10643 10643 byte equal False rows equal True
+profile.tsv 1265 1265 byte equal False rows equal False
+exits [8208365751, 7531125183, 7531095516, 8208407254] 31478993704
+results checked 1320 games and retry paths replayed
+exits [8208365751, 7531125183, 7531095516, 8208407254] 31478993704
+pod_b_results checked 1320 games and retry paths replayed
+Q 1204741840 6938164341 7049
+q 1204741616 6938166044 7052

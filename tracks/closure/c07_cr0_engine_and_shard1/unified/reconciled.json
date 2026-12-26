@@ -1,0 +1,20 @@
+{
+  "frames": 16875,
+  "frame_start": 0,
+  "frame_end": 16874,
+  "reached": 2079173445,
+  "exits": 28061184465,
+  "both": 56122368930,
+  "dp": 10120119148,
+  "returns": 70500,
+  "split": 10120054822,
+  "prepay": 2387651540,
+  "cover_hits": 15553009642,
+  "seeds": 468453,
+  "open": 8,
+  "sweep_closed": 28061184457,
+  "witnesses": 8,
+  "remaining": 0,
+  "closed_with_witnesses": 28061184465,
+  "A3_mismatches": 0
+}

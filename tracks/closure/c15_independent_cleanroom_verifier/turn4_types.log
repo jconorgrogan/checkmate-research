@@ -1,0 +1,245 @@
+@Checkmate.Chess.C13.Plays.append : ∀ {x y z : Checkmate.Chess.FidePos} {ms ns : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays x ms y → Checkmate.Chess.C13.Plays y ns z → Checkmate.Chess.C13.Plays x (ms ++ ns) z
+@Checkmate.Chess.C13.Plays.mirror : ∀ {x y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays x ms y →
+    Checkmate.Chess.C13.Plays (Checkmate.Chess.tau x) (List.map Checkmate.Chess.RichMove.mirror ms)
+      (Checkmate.Chess.tau y)
+Checkmate.Chess.C13.used_append : ∀ (l r : List Checkmate.Chess.RichMove),
+  Checkmate.Chess.C13.C_used (l ++ r) = (Checkmate.Chess.C13.C_used l).union (Checkmate.Chess.C13.C_used r)
+@Checkmate.Chess.C13.Plays.restrict : ∀ {x y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays x ms y →
+    ∀ (c : Checkmate.Rights),
+      Checkmate.Chess.C13.C_used ms ≤ c →
+        Checkmate.Chess.C13.Plays (Checkmate.Chess.C13.mask x c) ms (Checkmate.Chess.C13.mask y c)
+@Checkmate.Chess.C13.run_sound : ∀ {x y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.run x ms = some y → Checkmate.Chess.C13.Plays x ms y
+Checkmate.Chess.C13.S8_start : ∀ (b : Checkmate.Chess.C13.Bit),
+  Checkmate.Chess.C13.Plays Checkmate.Chess.startPos (Checkmate.Chess.C13.S8 b)
+    (Checkmate.Chess.C13.initial (Checkmate.Rights.all.diff (Checkmate.Chess.C13.bit b)))
+Checkmate.Chess.C13.S8_data : ∀ (b : Checkmate.Chess.C13.Bit),
+  (Checkmate.Chess.C13.S8 b).length = 8 ∧
+    Checkmate.Chess.C13.C_used (Checkmate.Chess.C13.S8 b) = Checkmate.Rights.empty ∧
+      (Checkmate.Chess.C13.S8 b).any Checkmate.Chess.RichMove.isReset = false
+Checkmate.Chess.C13.S8_any : ∀ (b : Checkmate.Chess.C13.Bit) (c : Checkmate.Rights),
+  Checkmate.Chess.C13.Plays (Checkmate.Chess.C13.initial c) (Checkmate.Chess.C13.S8 b)
+    (Checkmate.Chess.C13.initial (c.diff (Checkmate.Chess.C13.bit b)))
+Checkmate.Chess.C13.S8_tau : ∀ (b : Checkmate.Chess.C13.Bit) (c : Checkmate.Rights),
+  Checkmate.Chess.C13.Plays (Checkmate.Chess.tau (Checkmate.Chess.C13.initial c))
+    (List.map Checkmate.Chess.RichMove.mirror (Checkmate.Chess.C13.S8 b))
+    (Checkmate.Chess.tau (Checkmate.Chess.C13.initial (c.diff (Checkmate.Chess.C13.bit b))))
+Checkmate.Chess.C13.strip_any_order : ∀ (bs : List Checkmate.Chess.C13.Bit) (c : Checkmate.Rights),
+  Checkmate.Chess.C13.Plays (Checkmate.Chess.C13.initial c) (Checkmate.Chess.C13.strips bs)
+    (Checkmate.Chess.C13.initial (Checkmate.Chess.C13.eraseBits c bs))
+Checkmate.Chess.C13.V9_start : ∀ (c : Checkmate.Rights),
+  Checkmate.Chess.C13.Plays Checkmate.Chess.startPos (Checkmate.Chess.C13.V9 c) (Checkmate.Chess.C13.initial c)
+Checkmate.Chess.C13.V9_tau : ∀ (c : Checkmate.Rights),
+  Checkmate.Chess.C13.Plays (Checkmate.Chess.tau Checkmate.Chess.startPos)
+    (List.map Checkmate.Chess.RichMove.mirror (Checkmate.Chess.C13.V9 c))
+    (Checkmate.Chess.tau (Checkmate.Chess.C13.initial c))
+Checkmate.Chess.C13.V9_data : ∀ (c : Checkmate.Rights),
+  (Checkmate.Chess.C13.V9 c).length = 8 * (Checkmate.Chess.C13.deleted c).length ∧
+    Checkmate.Chess.C13.C_used (Checkmate.Chess.C13.V9 c) = Checkmate.Rights.empty ∧
+      (Checkmate.Chess.C13.V9 c).any Checkmate.Chess.RichMove.isReset = false
+Checkmate.Chess.C13.castle_iff : ∀ (m : Checkmate.Chess.RichMove),
+  Checkmate.Chess.C13.Castle m ↔ ∃ a b, m = Checkmate.Chess.RichMove.castle a b
+@Checkmate.Chess.C13.step_mask : ∀ {x y : Checkmate.Chess.FidePos} {m : Checkmate.Chess.RichMove},
+  Checkmate.Chess.LegalMoveStep x m y → m.usedRights ≤ x.rights ∧ y.rights = x.rights.inter m.keepMask
+@Checkmate.Chess.C13.castle_consumes : ∀ {x y : Checkmate.Chess.FidePos} {a : Checkmate.Color}
+  {b : Checkmate.Chess.CastleSide} (e : Checkmate.Chess.LegalMoveStep x (Checkmate.Chess.RichMove.castle a b) y),
+  (Checkmate.Chess.RichMove.castle a b).usedRights ≤ x.rights ∧
+    y.rights =
+      match a, e with
+      | Checkmate.Color.white, e => { wk := false, wq := false, bk := x.rights.bk, bq := x.rights.bq }
+      | Checkmate.Color.black, e => { wk := x.rights.wk, wq := x.rights.wq, bk := false, bq := false }
+@Checkmate.Chess.C13.Plays.bounds : ∀ {x y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays x ms y →
+    Checkmate.Chess.C13.C_used ms ≤ x.rights ∧
+      y.rights ≤ x.rights ∧ (Checkmate.Chess.C13.C_used ms).inter y.rights = Checkmate.Rights.empty
+Checkmate.Chess.C13.no_castle_iff : ∀ (l : List Checkmate.Chess.RichMove),
+  Checkmate.Chess.C13.C_used l = Checkmate.Rights.empty ↔
+    ∀ (m : Checkmate.Chess.RichMove), m ∈ l → ¬Checkmate.Chess.C13.Castle m
+@Checkmate.Chess.C13.no_second_castle : ∀ {x y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove}
+  {a : Checkmate.Color} {b : Checkmate.Chess.CastleSide},
+  Checkmate.Chess.C13.Plays x (Checkmate.Chess.RichMove.castle a b :: ms) y →
+    ∀ (d : Checkmate.Chess.CastleSide), ¬Checkmate.Chess.RichMove.castle a d ∈ ms
+Checkmate.Chess.C13.castle_tier : ∀ (a : Checkmate.Color) (b : Checkmate.Chess.CastleSide) (c : Checkmate.Rights),
+  c ≤ (Checkmate.Chess.RichMove.castle a b).keepMask →
+    Checkmate.Chess.C13.Tier c →
+      Checkmate.Chess.C13.One ((Checkmate.Chess.RichMove.castle a b).usedRights.union c) ∧ c = Checkmate.Rights.empty ∨
+        Checkmate.Chess.C13.Two ((Checkmate.Chess.RichMove.castle a b).usedRights.union c) ∧ Checkmate.Chess.C13.One c
+@Checkmate.Chess.C13.Plays.tier : ∀ {x y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays x ms y →
+    ∀ (c : Checkmate.Rights),
+      c ≤ y.rights → Checkmate.Chess.C13.Tier c → Checkmate.Chess.C13.Tier ((Checkmate.Chess.C13.C_used ms).union c)
+@Checkmate.Chess.C13.replay : ∀ {y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays Checkmate.Chess.startPos ms y →
+    ∀ (c : Checkmate.Rights),
+      c ≤ y.rights →
+        Checkmate.Chess.C13.Plays (Checkmate.Chess.C13.initial ((Checkmate.Chess.C13.C_used ms).union c)) ms
+          (Checkmate.Chess.C13.setCR y c)
+@Checkmate.Chess.C13.trajectory_reduction : ∀ {y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays Checkmate.Chess.startPos ms y →
+    Checkmate.Chess.C13.Tier (Checkmate.Chess.C13.C_used ms) ∧
+      (Checkmate.Chess.C13.C_used ms = Checkmate.Rights.empty ↔
+          ∀ (m : Checkmate.Chess.RichMove), m ∈ ms → ¬Checkmate.Chess.C13.Castle m) ∧
+        Checkmate.Chess.C13.Plays Checkmate.Chess.startPos (Checkmate.Chess.C13.V9 (Checkmate.Chess.C13.C_used ms))
+            (Checkmate.Chess.C13.initial (Checkmate.Chess.C13.C_used ms)) ∧
+          Checkmate.Chess.C13.Plays (Checkmate.Chess.C13.initial (Checkmate.Chess.C13.C_used ms)) ms
+              (Checkmate.Chess.C13.setCR y Checkmate.Rights.empty) ∧
+            Checkmate.Chess.C13.Plays Checkmate.Chess.startPos
+              (Checkmate.Chess.C13.V9 (Checkmate.Chess.C13.C_used ms) ++ ms)
+              (Checkmate.Chess.C13.setCR y Checkmate.Rights.empty)
+@Checkmate.Chess.C13.strip_all_iff : ∀ {y : Checkmate.Chess.FidePos} {ms : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays Checkmate.Chess.startPos ms y →
+    (Checkmate.Chess.C13.Plays (Checkmate.Chess.C13.initial Checkmate.Rights.empty) ms
+        (Checkmate.Chess.C13.setCR y Checkmate.Rights.empty) ↔
+      Checkmate.Chess.C13.C_used ms = Checkmate.Rights.empty)
+Checkmate.Chess.C13.rev_invol : ∀ (k : Checkmate.Chess.C13.Key), Checkmate.Chess.C13.rev (Checkmate.Chess.C13.rev k) = k
+Checkmate.Chess.C13.rev_free : ∀ (k : Checkmate.Chess.C13.Key), Checkmate.Chess.C13.rev k ≠ k
+Checkmate.Chess.C13.project_tau : ∀ (x : Checkmate.Chess.FidePos),
+  Checkmate.Chess.C13.project (Checkmate.Chess.tau x) = Checkmate.Chess.C13.rev (Checkmate.Chess.C13.project x)
+Checkmate.Chess.C13.mask_tau : ∀ (x : Checkmate.Chess.FidePos),
+  (Checkmate.Chess.tau x).rights = x.rights.mirror ∧ (Checkmate.Chess.tau x).rights.mirror = x.rights
+@Checkmate.Chess.C13.Reach.follow : ∀ {x y z : Checkmate.Chess.FidePos} {l : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Reach x y → Checkmate.Chess.C13.Plays y l z → Checkmate.Chess.C13.Reach x z
+@Checkmate.Chess.C13.Reach.mirror : ∀ {x y : Checkmate.Chess.FidePos},
+  Checkmate.Chess.C13.Reach x y → Checkmate.Chess.C13.Reach (Checkmate.Chess.tau x) (Checkmate.Chess.tau y)
+Checkmate.Chess.C13.reach_black : ∀ (x : Checkmate.Chess.FidePos),
+  Checkmate.Chess.C13.Reach (Checkmate.Chess.tau Checkmate.Chess.startPos) x ↔
+    Checkmate.Chess.C13.Reach Checkmate.Chess.startPos (Checkmate.Chess.tau x)
+@Checkmate.Chess.C13.reach_zero : ∀ {x : Checkmate.Chess.FidePos},
+  Checkmate.Chess.C13.Reach Checkmate.Chess.startPos x →
+    Checkmate.Chess.C13.Reach Checkmate.Chess.startPos (Checkmate.Chess.C13.setCR x Checkmate.Rights.empty)
+@Checkmate.Chess.C13.reach_zero_black : ∀ {x : Checkmate.Chess.FidePos},
+  Checkmate.Chess.C13.Reach (Checkmate.Chess.tau Checkmate.Chess.startPos) x →
+    Checkmate.Chess.C13.Reach (Checkmate.Chess.tau Checkmate.Chess.startPos)
+      (Checkmate.Chess.C13.setCR x Checkmate.Rights.empty)
+@Checkmate.Chess.C13.mate_zero : ∀ {x : Checkmate.Chess.FidePos},
+  Checkmate.Chess.isCheckmate x = true →
+    Checkmate.Chess.isCheckmate (Checkmate.Chess.C13.setCR x Checkmate.Rights.empty) = true
+@Checkmate.Chess.C13.tier_exit : ∀ {x y : Checkmate.Chess.FidePos} {m : Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      Checkmate.Chess.C13.NoPrior x →
+        Checkmate.Chess.C13.Tier x.rights →
+          Checkmate.Chess.LegalMoveStep x m y →
+            Checkmate.Chess.C13.Castle m → Checkmate.Chess.C13.Reach (Checkmate.Chess.tau Checkmate.Chess.startPos) y
+@Checkmate.Chess.C13.tier_down : ∀ {c d : Checkmate.Rights},
+  c ≤ d → Checkmate.Chess.C13.Tier d → Checkmate.Chess.C13.Tier c
+@Checkmate.Chess.C13.after_first : ∀ {x y : Checkmate.Chess.FidePos} {l : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      Checkmate.Chess.C13.Plays x l y →
+        Checkmate.Chess.C13.NoPrior x →
+          Checkmate.Chess.C13.Tier x.rights →
+            Checkmate.Chess.C13.C_used l ≠ Checkmate.Rights.empty →
+              Checkmate.Chess.C13.Reach (Checkmate.Chess.tau Checkmate.Chess.startPos) y
+@Checkmate.Chess.C13.castled_pair : ∀ {y : Checkmate.Chess.FidePos} {l : List Checkmate.Chess.RichMove}
+  {c : Checkmate.Rights},
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      Checkmate.Chess.C13.Plays Checkmate.Chess.startPos l y →
+        Checkmate.Chess.C13.C_used l ≠ Checkmate.Rights.empty →
+          c ≤ y.rights →
+            Checkmate.Chess.C13.Tier c →
+              Checkmate.Chess.C13.Reach (Checkmate.Chess.tau Checkmate.Chess.startPos) (Checkmate.Chess.C13.setCR y c)
+@Checkmate.Chess.C13.one_bit_collapse : ∀ {c : Checkmate.Rights},
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      Checkmate.Chess.C13.One c →
+        (∀ (x : Checkmate.Chess.FidePos) (l : List Checkmate.Chess.RichMove),
+            Checkmate.Chess.C13.Plays Checkmate.Chess.startPos l x →
+              x.rights = c → Checkmate.Chess.C13.C_used l ≠ Checkmate.Rights.empty → Checkmate.Chess.C13.P c x) ∧
+          Checkmate.Chess.C13.U c = Checkmate.Chess.C13.U_nc c
+@Checkmate.Chess.C13.zero_uncastled : ∀ {x : Checkmate.Chess.FidePos},
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      Checkmate.Chess.C13.U0leg x → Checkmate.Chess.C13.Reach (Checkmate.Chess.C13.initial Checkmate.Rights.empty) x
+Checkmate.Chess.C13.mate_mirror : Checkmate.Chess.C13.HA_mate →
+  ∀ (k : Checkmate.Chess.C13.Key), Checkmate.Chess.C13.Mate k → Checkmate.Chess.C13.Mate (Checkmate.Chess.C13.rev k)
+Checkmate.Chess.C13.cage_start : Checkmate.Chess.C13.C0W1 (Checkmate.Chess.C13.initial Checkmate.Rights.empty)
+@Checkmate.Chess.C13.Plays.unique : ∀ {x y z : Checkmate.Chess.FidePos} {l : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays x l y → Checkmate.Chess.C13.Plays x l z → y = z
+@Checkmate.Chess.C13.inside_snoc : ∀ {x y : Checkmate.Chess.FidePos} {l : List Checkmate.Chess.RichMove}
+  {m : Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Inside l →
+    Checkmate.Chess.C13.Plays (Checkmate.Chess.C13.initial Checkmate.Rights.empty) l x →
+      Checkmate.Chess.LegalMoveStep x m y → Checkmate.Chess.C13.C0W1 y → Checkmate.Chess.C13.Inside (l ++ [m])
+Checkmate.Chess.C13.cage_or_pair : Checkmate.Chess.C13.HA_exit →
+  ∀ {x : Checkmate.Chess.FidePos},
+    Checkmate.Chess.C13.Reach (Checkmate.Chess.C13.initial Checkmate.Rights.empty) x →
+      Checkmate.Chess.C13.C0W1 x ∨ Checkmate.Chess.C13.Reach (Checkmate.Chess.tau Checkmate.Chess.startPos) x
+Checkmate.Chess.C13.confined : Checkmate.Chess.C13.HA_exit →
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 → ∀ {x : Checkmate.Chess.FidePos}, Checkmate.Chess.C13.U0leg x → Checkmate.Chess.C13.C0W1 x
+@Checkmate.Chess.C13.last_step : ∀ {s t : Checkmate.Chess.FidePos} {l : List Checkmate.Chess.RichMove},
+  Checkmate.Chess.C13.Plays s l t → s = t ∨ ∃ x m, Checkmate.Chess.C13.Reach s x ∧ Checkmate.Chess.LegalMoveStep x m t
+@Checkmate.Chess.C13.cage_no_mate : ∀ {x : Checkmate.Chess.FidePos},
+  Checkmate.Chess.C13.Reach (Checkmate.Chess.C13.initial Checkmate.Rights.empty) x →
+    Checkmate.Chess.C13.C0W1 x → Checkmate.Chess.isCheckmate x = false
+Checkmate.Chess.C13.exits_imply_mate : Checkmate.Chess.C13.HA_exit →
+  Checkmate.Chess.C13.HB1 → Checkmate.Chess.C13.HB2 → Checkmate.Chess.C13.HA_mate
+Checkmate.Chess.C13.universal_WB : Checkmate.Chess.C13.HA_mate →
+  ∀ (n p : Nat), Checkmate.Chess.C13.W n p = Checkmate.Chess.C13.B n p
+@Checkmate.Chess.C13.effective_none : ∀ {b : Checkmate.Chess.Board},
+  Checkmate.Chess.C13.noEP b →
+    ∀ (c : Checkmate.Color) (s : Checkmate.Chess.Sq), Checkmate.Chess.effectiveEp? b c s = none
+@Checkmate.Chess.C13.ep_unique : ∀ {s x : Checkmate.Chess.FidePos},
+  s.ep = none → Checkmate.Chess.C13.Reach s x → Checkmate.Chess.C13.noEP x.placement → x.ep = none
+Checkmate.Chess.C13.projection_exact : Checkmate.Chess.C13.HA_exit →
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      ∀ (x : Checkmate.Chess.FidePos),
+        Checkmate.Chess.C13.U0leg x ↔
+          ∃ k,
+            (Checkmate.Chess.C13.R k ∧ ¬Checkmate.Chess.C13.R (Checkmate.Chess.C13.rev k)) ∧
+              Checkmate.Chess.C13.canonical k = x
+Checkmate.Chess.C13.vampire_count : Checkmate.Chess.C13.HA_exit →
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      (Checkmate.CageExitCutset.cardP Checkmate.Chess.C13.keys fun k =>
+          Checkmate.Chess.C13.R k ∧ ¬Checkmate.Chess.C13.R (Checkmate.Chess.C13.rev k)) =
+        Checkmate.CageExitCutset.cardP Checkmate.Chess.finiteTypeFidePos Checkmate.Chess.C13.U0leg
+Checkmate.Chess.C13.board_parity : Checkmate.Chess.C13.HA_exit →
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      Checkmate.CageExitCutset.cardP Checkmate.Chess.C13.keys Checkmate.Chess.C13.R % 2 =
+        Checkmate.CageExitCutset.cardP Checkmate.Chess.finiteTypeFidePos Checkmate.Chess.C13.U0leg % 2
+Checkmate.Chess.C13.board_only_master : Checkmate.Chess.C13.HA_exit →
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      (∀ (k : Checkmate.Chess.C13.Key),
+          Checkmate.Chess.C13.Mate k → Checkmate.Chess.C13.Mate (Checkmate.Chess.C13.rev k)) ∧
+        (∀ (n p : Nat), Checkmate.Chess.C13.W n p = Checkmate.Chess.C13.B n p) ∧
+          Checkmate.CageExitCutset.cardP Checkmate.Chess.C13.keys Checkmate.Chess.C13.R % 2 =
+              Checkmate.CageExitCutset.cardP Checkmate.Chess.finiteTypeFidePos Checkmate.Chess.C13.U0leg % 2 ∧
+            ∀ (c : Checkmate.Rights), Checkmate.Chess.C13.One c → Checkmate.Chess.C13.U c = Checkmate.Chess.C13.U_nc c
+Checkmate.Chess.C13.decReach : (s x : Checkmate.Chess.FidePos) → Decidable (Checkmate.Chess.C13.Reach s x)
+Checkmate.Chess.C13.decR : (k : Checkmate.Chess.C13.Key) → Decidable (Checkmate.Chess.C13.R k)
+Checkmate.Chess.C13.decMate : (k : Checkmate.Chess.C13.Key) → Decidable (Checkmate.Chess.C13.Mate k)
+Checkmate.Chess.C13.decU : (c : Checkmate.Rights) →
+  (x : Checkmate.Chess.FidePos) → Decidable (Checkmate.Chess.C13.U c x)
+Checkmate.Chess.C13.decCage : (x : Checkmate.Chess.FidePos) → Decidable (Checkmate.Chess.C13.C0W1 x)
+Checkmate.Chess.C13.W : Nat → Nat → Nat
+Checkmate.Chess.C13.B : Nat → Nat → Nat
+Checkmate.Chess.C13.quiet_clock : ∀ (l : List Checkmate.Chess.RichMove),
+  l.any Checkmate.Chess.RichMove.isReset = false → ∀ (k : Nat), Checkmate.Chess.C13.endClock k l = k + l.length
+Checkmate.Chess.C13.V9_clock : ∀ (c : Checkmate.Rights) (k : Nat),
+  Checkmate.Chess.C13.endClock k (Checkmate.Chess.C13.V9 c) = k + 8 * (Checkmate.Chess.C13.deleted c).length
+@Checkmate.Chess.C13.exit_masks : ∀ {x y : Checkmate.Chess.FidePos} {m : Checkmate.Chess.RichMove},
+  Checkmate.Chess.LegalMoveStep x m y →
+    Checkmate.Chess.C13.Castle m →
+      (Checkmate.Chess.C13.Two x.rights → Checkmate.Chess.C13.One y.rights) ∧
+        (Checkmate.Chess.C13.One x.rights → y.rights = Checkmate.Rights.empty)
+Checkmate.Chess.C13.no_prior_fixed : ∀ (x : Checkmate.Chess.FidePos),
+  Checkmate.Chess.C13.NoPrior x ↔ Checkmate.Chess.C13.Reach (Checkmate.Chess.C13.initial x.rights) x
+Checkmate.Chess.C13.pure_exits_suffice : Checkmate.Chess.C13.PureExits → Checkmate.Chess.C13.HA_exit
+Checkmate.Chess.C13.full_to_pure : Checkmate.Chess.C13.HB1 →
+  Checkmate.Chess.C13.HB2 → ∀ (x : Checkmate.Chess.FidePos), Checkmate.Chess.C13.U0leg x → Checkmate.Chess.C13.PureU0 x
+Checkmate.Chess.C13.pure_mate_bridge : (∀ (x : Checkmate.Chess.FidePos),
+    Checkmate.Chess.C13.PureU0 x → Checkmate.Chess.isCheckmate x = false) →
+  Checkmate.Chess.C13.HB1 →
+    Checkmate.Chess.C13.HB2 →
+      (∀ (k : Checkmate.Chess.C13.Key),
+          Checkmate.Chess.C13.Mate k → Checkmate.Chess.C13.Mate (Checkmate.Chess.C13.rev k)) ∧
+        ∀ (n p : Nat), Checkmate.Chess.C13.W n p = Checkmate.Chess.C13.B n p

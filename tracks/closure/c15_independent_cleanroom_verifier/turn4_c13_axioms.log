@@ -1,0 +1,70 @@
+'Checkmate.Chess.C13.Plays.append' does not depend on any axioms
+'Checkmate.Chess.C13.Plays.mirror' depends on axioms: [propext]
+'Checkmate.Chess.C13.used_append' depends on axioms: [propext]
+'Checkmate.Chess.C13.Plays.restrict' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.run_sound' depends on axioms: [propext]
+'Checkmate.Chess.C13.S8_start' depends on axioms: [propext]
+'Checkmate.Chess.C13.S8_data' does not depend on any axioms
+'Checkmate.Chess.C13.S8_any' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.S8_tau' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.strip_any_order' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.V9_start' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.V9_tau' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.V9_data' depends on axioms: [propext]
+'Checkmate.Chess.C13.castle_iff' does not depend on any axioms
+'Checkmate.Chess.C13.step_mask' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.castle_consumes' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.Plays.bounds' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.no_castle_iff' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.no_second_castle' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.castle_tier' does not depend on any axioms
+'Checkmate.Chess.C13.Plays.tier' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.replay' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.trajectory_reduction' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.strip_all_iff' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.rev_invol' depends on axioms: [propext]
+'Checkmate.Chess.C13.rev_free' does not depend on any axioms
+'Checkmate.Chess.C13.project_tau' does not depend on any axioms
+'Checkmate.Chess.C13.mask_tau' does not depend on any axioms
+'Checkmate.Chess.C13.Reach.follow' does not depend on any axioms
+'Checkmate.Chess.C13.Reach.mirror' depends on axioms: [propext]
+'Checkmate.Chess.C13.reach_black' depends on axioms: [propext]
+'Checkmate.Chess.C13.reach_zero' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.reach_zero_black' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.mate_zero' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.tier_exit' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.tier_down' does not depend on any axioms
+'Checkmate.Chess.C13.after_first' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.castled_pair' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.one_bit_collapse' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.zero_uncastled' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.mate_mirror' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.cage_start' does not depend on any axioms
+'Checkmate.Chess.C13.Plays.unique' does not depend on any axioms
+'Checkmate.Chess.C13.inside_snoc' depends on axioms: [propext]
+'Checkmate.Chess.C13.cage_or_pair' depends on axioms: [propext]
+'Checkmate.Chess.C13.confined' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.last_step' does not depend on any axioms
+'Checkmate.Chess.C13.cage_no_mate' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.exits_imply_mate' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.universal_WB' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.effective_none' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.ep_unique' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.projection_exact' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.vampire_count' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.board_parity' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.board_only_master' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.decReach' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.decR' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.decMate' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.decU' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.decCage' does not depend on any axioms
+'Checkmate.Chess.C13.W' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.B' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.quiet_clock' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.V9_clock' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.exit_masks' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.no_prior_fixed' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.pure_exits_suffice' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.full_to_pure' depends on axioms: [propext, Quot.sound]
+'Checkmate.Chess.C13.pure_mate_bridge' depends on axioms: [propext, Quot.sound]

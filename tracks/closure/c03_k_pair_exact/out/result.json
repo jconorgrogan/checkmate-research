@@ -1,0 +1,83 @@
+{
+  "chess": "2.1.0",
+  "fixed_mask_closed": true,
+  "no_prior_castle": {
+    "1": {
+      "cr": 1,
+      "core_W": 1255946125,
+      "core_B": 1294650598,
+      "ext_W": 268746,
+      "ext_B": 322753,
+      "W": 1256214871,
+      "B": 1294973351,
+      "T": 2551188222,
+      "core_castles": 410680485,
+      "ext_castles": 39902,
+      "core_paired": 410678767,
+      "core_castle_open": 1718,
+      "mates": 0,
+      "open": 0,
+      "hard": 0,
+      "active_ep_both": 0,
+      "twin_flags_both": 0
+    },
+    "4": {
+      "cr": 4,
+      "core_W": 1294646450,
+      "core_B": 1255951146,
+      "ext_W": 322626,
+      "ext_B": 268730,
+      "W": 1294969076,
+      "B": 1256219876,
+      "T": 2551188952,
+      "core_castles": 410681658,
+      "ext_castles": 39902,
+      "core_paired": 410679938,
+      "core_castle_open": 1720,
+      "mates": 0,
+      "open": 0,
+      "hard": 0,
+      "active_ep_both": 0,
+      "twin_flags_both": 0
+    }
+  },
+  "fixed_mask_pair_parity": 0,
+  "incoming_castles": "C5/C6 pending",
+  "outgoing_castles": "C4 pending",
+  "full_standard_parity": null,
+  "raw_total": null,
+  "status": {
+    "layers": 66,
+    "jobs": 178736,
+    "products": 190576070340,
+    "singles": 4257016,
+    "direct": 1921732,
+    "edges": 23659569,
+    "filtered": 776007,
+    "duplicates": 6445607,
+    "queries": 18359687,
+    "paired": 17176832,
+    "retries": 8670,
+    "detours": 4,
+    "visits": 1299184695,
+    "expanded": 1182855,
+    "depth": 4,
+    "open": 0,
+    "hard": 0,
+    "mates": 0,
+    "twins": 0,
+    "peak_KiB": 11788120
+  },
+  "mirror_checks": 80342,
+  "replayed_castles": {
+    "wait": 6,
+    "knight": 6,
+    "retro": 6
+  },
+  "replayed_walks": {
+    "bridge": 375,
+    "excursion": 315,
+    "triangle": 334,
+    "king": 275
+  }
+}

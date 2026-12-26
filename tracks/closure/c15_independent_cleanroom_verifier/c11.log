@@ -1,0 +1,2 @@
+C11 regenerated slice 729 07242cf86f8b685ac6dc386aed132b5320d601cdcc2f3c4d75a8bf1bbe06ecf3 6b52f731754a9fd06f10002553320c16302e921925e53cc56ad19ff5a740779a
+C11 legal edges and distinct nonmate targets 178268 Counter({'f2g3': 89100, 'c2b3': 89100, 'c6b8': 44, 'f6g8': 24}) independent of S4 identities

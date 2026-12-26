@@ -1,0 +1,16 @@
+- 2079173445 1 0
+K 2551188222 0 410720387
+k 2551188952 0 410721560
+Q 1204741840 0 0
+q 1204741616 0 0
+Kk 3123456446 0 1030310351
+Qq 698438642 0 20
+Kq 1477078276 0 242176734
+Qk 1477078098 0 242177261
+nine U sum, castle edges 16367085537 2336106313
+HB1 1514664366 HB2 821441947
+A {'split': 10120054822, 'prepay': 2387651540, 'propagated': 15553009642, 'local_seeds': 468453, 'C11_repairs': 8}
+C11 {'frames': 16875, 'U': 2079173445, 'R_mod2': 1, 'U_mates': 0, 'one_starter_exterior': 0, 'closed_exits': 28061184465, 'both': 56122368930, 'checking_exits': 790590275, 'paired_mate_edges': 26467750, 'mate_samples': 12750, 'mate_sample_targets': {'f7': 6375, 'c7': 6375}, 'verified_local_seeds': 468453, 'repairs': 8, 'remaining': 0}
+C10 {'returns': 70500, 'cycles': 77632, 'dp': 10120119148, 'dpW': 5060070182, 'dpB': 5060048966, 'merge': 1168669028, 'fast': 1168659692, 'delay': 1424, 'Aplus': 780, 'effective_ep': 0, 'leaks': 0, 'seconds': 7.82969}
+verified 27 links, 9 clan rows, 4 C4 hashes and unchanged release
+historical bytes 53429 a6bc0d055422e0f39f299c8ab4c6dbe91c0f1ad5009c3207aff002e956f0d4a6 published bytes 68695 a7675009b976781d9abb4eb9c365eb36c6bb7ee3ed051ebcc5af9ffb69debbbb

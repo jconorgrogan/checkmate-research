@@ -1,0 +1,8 @@
+short and long controls, h6 uncapture recovered
+Q q geometric breakdown Counter({('0', ()): 6165, ('1', ()): 6161, ('0', (1,)): 526, ('1', (1,)): 524, ('1', (0,)): 367, ('0', (0,)): 358})
+Counter({('K', 8): 1380, ('k', 8): 1380, ('Q', 8): 870, ('q', 8): 870, ('k', 7): 99, ('K', 7): 91, ('q', 7): 21, ('Q', 7): 14}) 4725 4725
+depth 0 frontier 4725 visited 4725 edges 0
+depth 1 frontier 7908 visited 12633 edges 12693
+depth 2 frontier 3820 visited 16453 edges 16833
+depth 3 frontier 2490 visited 18943 edges 20723
+search exhausted 18943 20723

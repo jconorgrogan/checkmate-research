@@ -1,3 +1,5 @@
+> Historical Archive Notice (Dec 25, 2026): This referee log predates the Dec 26 Phase 3 refutations of full-state E_3 / Psi and the Dec 26 C1-C15 hybrid board-only closure. See README.md, MASTER_EXECUTIVE_REPORT.md, and reports/closure/c15_independent_cleanroom_verifier.md for authoritative current status.
+
 # Q1 — Cold Adversarial Audit Report for `P1` (Extended Cage $\mathcal{C}_{\text{ext}}$: Theorems C0, C1, C2)
 
 **Auditor:** Q1 — Ruthless Cold Adversarial Auditor  

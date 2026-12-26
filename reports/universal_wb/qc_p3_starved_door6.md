@@ -1,3 +1,5 @@
+> Historical Archive Notice (Dec 25, 2026): This referee log predates the Dec 26 Phase 3 refutations of full-state E_3 / Psi and the Dec 26 C1-C15 hybrid board-only closure. See README.md, MASTER_EXECUTIVE_REPORT.md, and reports/closure/c15_independent_cleanroom_verifier.md for authoritative current status.
+
 # Q3 — Ruthless Cold Adversarial Audit of `P3` (Starved Door-6 Frontier & `P2`/`P3` Seam Closer)
 
 **Auditor:** Q3 — Cold Adversarial Auditor (`P3` Break-Test)  

@@ -1,0 +1,10 @@
+attribution deltas Counter({0: 16597, 1: 117, -1: 117, 2: 20, -2: 20, -3: 2, 3: 2})
+7 {'frames': 4219, 'boards': 929352084, 'reached': 830124464, 'exits': 11181695666, 'both': 22363391332, 'dp': 4215253568, 'merge': 349917393, 'returns': 15334, 'seeds': 148371, 'open': 0, 'cover_hits': 5983241639, 'split': 4215234297, 'prepay': 983071359}
+8 {'frames': 4219, 'boards': 780708450, 'reached': 697215651, 'exits': 9400007718, 'both': 18800015436, 'dp': 3426369312, 'merge': 371341633, 'returns': 14277, 'seeds': 132226, 'open': 0, 'cover_hits': 5169728606, 'split': 3426351739, 'prepay': 803795147}
+9 {'frames': 4219, 'boards': 614867373, 'reached': 549436338, 'exits': 7447555230, 'both': 14895110460, 'dp': 2466233822, 'merge': 446149256, 'returns': 23266, 'seeds': 144166, 'open': 0, 'cover_hits': 4382348778, 'split': 2466213823, 'prepay': 598848463}
+10 {'frames': 4218, 'boards': 2536593, 'reached': 2396992, 'exits': 31925851, 'both': 63851702, 'dp': 12262446, 'merge': 1260746, 'returns': 17623, 'seeds': 46063, 'open': 0, 'cover_hits': 17688254, 'split': 12254963, 'prepay': 1936571}
+{'frames': 16875, 'overlap': 0, 'gaps': 0, 'white': 28061184465, 'both': 56122368930}
+physical {'frames': 16875, 'boards': 2327464500, 'reached': 2079173445, 'exits': 28061184465, 'both': 56122368930, 'dp': 10120119148, 'merge': 1168669028, 'returns': 70500, 'seeds': 470826, 'open': 0, 'cover_hits': 15553007277, 'split': 10120054822, 'prepay': 2387651540} unified {'frames': 16875, 'boards': 2327464500, 'reached': 2079173445, 'exits': 28061184465, 'both': 56122368930, 'dp': 10120119148, 'merge': 1168669028, 'returns': 70500, 'seeds': 468453, 'open': 8, 'cover_hits': 15553009642, 'split': 10120054822, 'prepay': 2387651540}
+omitted & duplicated 3161 Counter({2: 1375, 4: 1158, 3: 628}) [249273192, 3364351328, 249305282, 3360306305]
+shared seeds 443298 literal mismatches 13050
+215664500 {'frames': 16875, 'U': 2079173445, 'closed_exits': 28061184465, 'both': 56122368930, 'checking_exits': 790590275, 'paired_mate_edges': 26467750, 'mate_samples': 12750, 'mate_sample_targets': Counter({'f7': 6375, 'c7': 6375}), 'verified_local_seeds': 468453, 'repairs': 8, 'remaining': 0}

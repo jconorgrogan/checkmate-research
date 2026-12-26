@@ -1,0 +1,10 @@
+A3 frames.tsv byte-identical to reference.tsv. All 16875 rows match fields 0..10 by ID.
+column totals [142374375, 13500, 2327464500, 1039588159, 1039585286, 14030626907, 14030557558, 5060070182, 5060048966, 1168669028, 70500, 10120054822, 2387651540, 15553009642, 468453, 8]
+matched stdout, stats, Pod B verifier JSON and log, final open assertion: {'frames': 16875, 'frame_start': 0, 'frame_end': 16874, 'reached': 2079173445, 'exits': 28061184465, 'both': 56122368930, 'dp': 10120119148, 'returns': 70500, 'split': 10120054822, 'prepay': 2387651540, 'cover_hits': 15553009642, 'seeds': 468453, 'open': 8}
+A3 seals 0 frames 5625 reached 2070979965 exits 27953119215 open 0
+A3 seals 1 frames 9000 reached 8191230 exits 108035550 open 8
+A3 seals 2 frames 2250 reached 2250 exits 29700 open 0
+unified minus physical, cover_hits/seeds/open: [2365, -2373, 8]
+PASS independent combinatorial census for every frame, including prepay
+python-chess 2.0.0 unique sealed returns 70500 Counter({'g3h4': 35250, 'b3a4': 35250}) Counter({0: 35252, 1: 35248})
+PASS {'frames': 16875, 'frame_start': 0, 'frame_end': 16874, 'reached': 2079173445, 'exits': 28061184465, 'both': 56122368930, 'dp': 10120119148, 'returns': 70500, 'split': 10120054822, 'prepay': 2387651540, 'cover_hits': 15553009642, 'seeds': 468453, 'open': 8, 'sweep_closed': 28061184457, 'witnesses': 8, 'remaining': 0, 'closed_with_witnesses': 28061184465, 'A3_mismatches': 0}

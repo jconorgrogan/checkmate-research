@@ -1,3 +1,5 @@
+> Historical Archive Notice (Dec 25, 2026): This referee log predates the Dec 26 Phase 3 refutations of full-state E_3 / Psi and the Dec 26 C1-C15 hybrid board-only closure. See README.md, MASTER_EXECUTIVE_REPORT.md, and reports/closure/c15_independent_cleanroom_verifier.md for authoritative current status.
+
 # Cold Adversarial Lean 4 Audit — Wave 4 (`P6`: `CageExitCutset.lean` & `FideEpochVacuity.lean`)
 
 **Auditor:** `SA-56` (Cold Adversarial Lean 4 Auditor — Gates 1–4 QC)  

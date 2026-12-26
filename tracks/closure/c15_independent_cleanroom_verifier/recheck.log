@@ -1,0 +1,3 @@
+Counter({'S2': 3438, 'S3node': 33, 'S3': 20})
+{'c15_smoke': {'axioms': [], 'signature': 'c15_smoke : ∀ (p : Prop) (h : p), p'}}
+BLOCKED FileNotFoundError [Errno 2] No such file or directory: '/Users/computer/checkmate-work/tracks/closure/c15_independent_cleanroom_verifier/manifest.json'

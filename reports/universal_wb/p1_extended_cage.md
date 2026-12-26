@@ -1,5 +1,7 @@
 # P1 — Exact Extended Parity-Locked Cage ($\mathcal{C}_{\text{ext}}$), Zero-Checkmate Theorem (C1), and Exhaustive Exit-Boundary Taxonomy (C2)
 
+> Historical Archive Notice (Dec 26, 2026): Wave-4 `P1` to `P3`'s `2,064`-config cage omitted two-capture `H4/H5` pawn origins and its claimed full-state universal proof was refuted (`[X]`) by `V1`, `F2`, `F3`, `A05`, and `A07`. Universal clockless board-only `W(n, p) = B(n, p)` is instead closed cleanly by [`C1` to `C15`](../closure/README.md) (`C15` `PASS`), while full-state `V_leg` `W = B` remains open.
+
 **Author:** P1 — Exact Extended-Cage Formalizer & Zero-Checkmate-Inside-Cage Prover  
 **Track Directory:** `/Users/computer/checkmate-work/tracks/universal_wb/p1_extended_cage/`  
 **Clean-Room Verifiers:**

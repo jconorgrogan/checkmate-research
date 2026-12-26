@@ -1,0 +1,13 @@
+literal C7 lines from full rights before prefix Counter({'-': 12, 'q': 2, 'k': 2})
+10383 physical 10383 same base/suffix False False same histories False
+10405 physical 13190 same base/suffix False False same histories False
+10404 physical 10404 same base/suffix False False same histories False
+10382 physical 13181 same base/suffix False False same histories False
+11031 physical 11031 same base/suffix False False same histories False
+11030 physical 16556 same base/suffix False False same histories False
+11053 physical 16565 same base/suffix False False same histories False
+11052 physical 11052 same base/suffix False False same histories False
+C7 and C11 repaired all eight, one shared mate control
+C8 seed verification structure and counts only {'frames': 4219, 'reached': 697215651, 'exits': 9400007718, 'both': 18800015436, 'dp': 3426369312, 'returns': 14277, 'seeds': 132226, 'open': 0, 'frame_start': 4219, 'frame_end': 8437, 'boards': 780708450, 'split': 3426351739, 'prepay': 803795147, 'propagated': 5169728606, 'commuted': 6, 'pxn': 1101, 'nxr': 4515, 'commute_hits': 0, 'commute_miss_hits': 0, 'goe': 303, 'checked': 72498838} rules Counter({'NxR': 4515, 'PxN': 1101})
+c08_cr0_shard2 examples Counter({'11': 2, '2': 2, '10': 2, '1': 2, '5': 2, '7': 2, '9': 2, '14': 2, '13': 2, '3': 2, '0': 2, '6': 2, '8': 2, '4': 2, '12': 2}) rejected []
+C9 dual rules 74

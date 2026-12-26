@@ -19,3 +19,10 @@ import Checkmate.FideValueVacuity
 import Checkmate.VampireParity
 import Checkmate.VampireInvolutionTower
 import Checkmate.Chess960Parity
+import Checkmate.V9Strippers
+import Checkmate.Trajectory
+import Checkmate.Reach
+import Checkmate.Branches
+import Checkmate.Cage
+import Checkmate.CageDefense
+import Checkmate.BoardOnlyMasterReduction

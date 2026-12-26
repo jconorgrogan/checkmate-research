@@ -1,7 +1,9 @@
 # Lean 4 Formalization Report (`SA-13`)
 
-**Project Root:** `/Users/computer/checkmate-work/lean-checkmate`  
-**Toolchain:** `leanprover/lean4:v4.37.1` (`Lean 4.37.1`, `Lake 5.0.0`, pure Lean 4 core — zero external/Mathlib dependencies)  
+> Historical Archive Notice (Dec 26, 2026): This report documents the early Wave 1/2 Lean 4 formalization (`4` modules, `70` audited theorems). It has been superseded by the unified pure-core Lean `4.37.1` suite in [`lean-checkmate/`](../lean-checkmate/) (`31` `.lean` files, `28` library modules, `42,762` lines, `2,894` explicit source declarations, `61` Lake jobs, `1,302/1,302` `#print axioms`) documented in [`reports/closure/c13_lean_board_only_master.md`](closure/c13_lean_board_only_master.md) and audited by [`C15`](closure/c15_independent_cleanroom_verifier.md) (`PASS`).
+
+**Project Root:** [`lean-checkmate/`](../lean-checkmate/)
+**Toolchain:** `leanprover/lean4:v4.37.1` (`Lean 4.37.1`, `Lake 5.0.0`, pure Lean 4 core — zero external/Mathlib dependencies)
 **Build & Axiom Status:** **PASS** — `lake clean && lake build` succeeds cleanly (0 errors, 0 warnings); **0 `sorry`**, **0 custom axioms**, **0 `native_decide`** across all 70 audited theorems in `Checkmate/AxiomCheck.lean` (standard Lean axioms `[propext, Classical.choice, Quot.sound]` only).
 
 ---
@@ -10,14 +12,14 @@
 
 | File | Purpose |
 |---|---|
-| [lean-toolchain](file:///Users/computer/checkmate-work/lean-checkmate/lean-toolchain) | Pins `leanprover/lean4:v4.37.1` |
-| [lakefile.toml](file:///Users/computer/checkmate-work/lean-checkmate/lakefile.toml) | Pure-core `Checkmate` library target |
-| [Checkmate.lean](file:///Users/computer/checkmate-work/lean-checkmate/Checkmate.lean) | Root aggregator importing all four modules |
-| [Checkmate/Symmetry.lean](file:///Users/computer/checkmate-work/lean-checkmate/Checkmate/Symmetry.lean) | Involution accounting, strict conjecture hierarchy & counterexamples, fixed-point-free involution parity criterion, exclusive-class cancellation, placement-vs-full-state distinction |
-| [Checkmate/Splicing.lean](file:///Users/computer/checkmate-work/lean-checkmate/Checkmate/Splicing.lean) | Abstract chess transition system `ChessRules`, move-graph prefix replacement, full FIDE rules (75-move quiet clock with mate precedence on ply 150, 5-fold repetition ban, FIDE Art. 5.2.2 dead-position exclusion), single-cycle & global/two-sided loop erasure, clock-and-repetition-aware splicing, `1.f3` 135/136 timing corollary, exact terminal-rights transfer & downward closure |
-| [Checkmate/SingleFile.lean](file:///Users/computer/checkmate-work/lean-checkmate/Checkmate/SingleFile.lean) | Explicit 8×8 single-file checkmate geometry, edge-file & two-shape classification (`Corner` + `BelowCorner`), exact local count `4·C(5, k−1) + 6·C(3, k−2)` (total 176), six-pawn capture-budget obstruction (`15 > 14`), exact admissible count `N(k)` summing to `172` per winner (`344` combined) |
-| [Checkmate/TreeCert.lean](file:///Users/computer/checkmate-work/lean-checkmate/Checkmate/TreeCert.lean) | Inductive finite continuation-tree certificates (`joined`, `captureExit`, `alreadyPaired`, `branch`), full FIDE Meta-Soundness Theorems (`certTree_sound`, `root_family_sound`, `certTree_exactRights_sound`), and concrete non-vacuity witness `toyRules` |
-| [Checkmate/AxiomCheck.lean](file:///Users/computer/checkmate-work/lean-checkmate/Checkmate/AxiomCheck.lean) | Exhaustive `#print axioms` audit script covering all 70 main theorems |
+| [lean-toolchain](../lean-checkmate/lean-toolchain) | Pins `leanprover/lean4:v4.37.1` |
+| [lakefile.toml](../lean-checkmate/lakefile.toml) | Pure-core `Checkmate` library target |
+| [Checkmate.lean](../lean-checkmate/Checkmate.lean) | Root aggregator importing all four modules |
+| [Checkmate/Symmetry.lean](../lean-checkmate/Checkmate/Symmetry.lean) | Involution accounting, strict conjecture hierarchy & counterexamples, fixed-point-free involution parity criterion, exclusive-class cancellation, placement-vs-full-state distinction |
+| [Checkmate/Splicing.lean](../lean-checkmate/Checkmate/Splicing.lean) | Abstract chess transition system `ChessRules`, move-graph prefix replacement, full FIDE rules (75-move quiet clock with mate precedence on ply 150, 5-fold repetition ban, FIDE Art. 5.2.2 dead-position exclusion), single-cycle & global/two-sided loop erasure, clock-and-repetition-aware splicing, `1.f3` 135/136 timing corollary, exact terminal-rights transfer & downward closure |
+| [Checkmate/SingleFile.lean](../lean-checkmate/Checkmate/SingleFile.lean) | Explicit 8×8 single-file checkmate geometry, edge-file & two-shape classification (`Corner` + `BelowCorner`), exact local count `4·C(5, k−1) + 6·C(3, k−2)` (total 176), six-pawn capture-budget obstruction (`15 > 14`), exact admissible count `N(k)` summing to `172` per winner (`344` combined) |
+| [Checkmate/TreeCert.lean](../lean-checkmate/Checkmate/TreeCert.lean) | Inductive finite continuation-tree certificates (`joined`, `captureExit`, `alreadyPaired`, `branch`), full FIDE Meta-Soundness Theorems (`certTree_sound`, `root_family_sound`, `certTree_exactRights_sound`), and concrete non-vacuity witness `toyRules` |
+| [Checkmate/AxiomCheck.lean](../lean-checkmate/Checkmate/AxiomCheck.lean) | Exhaustive `#print axioms` audit script covering all 70 main theorems |
 
 ---
 
@@ -125,10 +127,7 @@ Matches `guide/04-Open.md` (lines 7, 34), `proofs/Mirror-Proof.md` (lines 27–4
 
 Verified via clean rebuild:
 ```bash
-cd /Users/computer/checkmate-work/lean-checkmate
-/Users/computer/.elan/bin/lake clean
-/Users/computer/.elan/bin/lake build
-/Users/computer/.elan/bin/lake env lean Checkmate/AxiomCheck.lean
+(cd lean-checkmate && lake clean && lake build && lake env lean Checkmate/AxiomCheck.lean)
 ```
 
 - **Build result:** `Build completed successfully` (0 errors, 0 warnings).

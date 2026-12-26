@@ -1,0 +1,25 @@
+band 7 0 4218 exits 11181695666 seeds 147937
+band 8 4219 8437 exits 9400007718 seeds 132226
+direct match in 9 physical 11052 normalized 11052
+direct match in 9 physical 10383 normalized 10383
+direct match in 9 physical 10404 normalized 10404
+direct match in 9 physical 11031 normalized 11031
+band 9 8438 12656 exits 7447555230 seeds 144166
+direct match in 10 physical 16556 normalized 11030
+direct match in 10 physical 16565 normalized 11053
+direct match in 10 physical 13190 normalized 10405
+direct match in 10 physical 13181 normalized 10382
+band 10 12657 16874 exits 31925851 seeds 46063
+{'frames': 16875, 'overlap': 0, 'gaps': 0, 'white': 28061184465, 'both': 56122368930} distinct selected seeds 470392
+C7 full residuals with direct selected segment [10382, 10383, 10404, 10405, 11030, 11031, 11052, 11053]
+C7 full residuals lacking direct selected segment []
+8a232709e360291539ce049d1f2935d1438faf250df02dae37ad350ecce42711 tracks/closure/c07_cr0_engine_and_shard1/out/frames_full.tsv
+1a5cdd4aaf2de925459c773384269445e2e8a3254e166ca0a5bc7519dc779e22 tracks/closure/c07_cr0_engine_and_shard1/out/seeds_full.tsv
+4678afe39e68aeb1c5b4e22cb7a4bbb150f2c18d929cb9afac8318983d7cbaad tracks/closure/c07_cr0_engine_and_shard1/out/frames_shard1.tsv
+aa99cf22c571c88cb25af0b5d6a1c7ed0e94165de0278abc452ad7099c7b3dc2 tracks/closure/c07_cr0_engine_and_shard1/out/open_full.tsv
+26c04ecf57afdedc73f624bb34d208c27d9b21582d60177b70132baa44ce03d3 tracks/closure/c08_cr0_shard2/out/frames.tsv
+2dd664f8f95aa1070f051e198bdfa537505c1bafaa86a40fe6d918dd08478b3b tracks/closure/c08_cr0_shard2/out/seeds.tsv
+913f6aa3e906d15b2a01e382e69989edb3d00932f7ba303b6007e06fe1556db4 tracks/closure/c09_cr0_shard3/out/frames.tsv
+d6db3bf5de1e623d84d390e3d2596a561b0a84859f6af56dde7064c54cf58bb3 tracks/closure/c09_cr0_shard3/out/seeds.tsv
+dcdf0f0b60e4ec89f8273e646302abee877f49e15ae0d0bbbaf033cea3bd60b3 tracks/closure/c10_cr0_shard4_and_returns/out/frames.tsv
+25f842b699d522bc5d6937799270d25f4745b5ba62e1b93f8d75f1109e549c94 tracks/closure/c10_cr0_shard4_and_returns/out/seeds.tsv

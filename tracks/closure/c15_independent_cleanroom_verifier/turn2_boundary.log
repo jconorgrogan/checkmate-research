@@ -1,0 +1,8 @@
+matched returns None None
+matched boundary None None
+matched status None None
+matched verified 2.0.0 2.1.0
+boundary_frames [5060070182, 5060048966, 1168669028, 70500, 1168659692, 77632, 1424, 780, 0]
+return_frames [0, 0, 0, 70500, 0, 70500, 0, 0, 0]
+raw Counter({'cycle': 7132, 'delay': 1424, 'A+': 780}) replies 20278 Counter({('g3h4', 5): 100, ('b3a4', 5): 100})
+all returns Counter({'g3h4': 17629, 'b6a5': 17627, 'b3a4': 17623, 'g6h5': 17621}) Counter({(3, 17, 4): 70500})

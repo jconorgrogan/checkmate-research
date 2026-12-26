@@ -1,0 +1,17 @@
+pod_b_results 1264 [2160820695, 2409469355, 5357, 5346, 99]
+results 1264 [2160820695, 2409469355, 5357, 5346, 94]
+different frame metrics 614
+boundary 10643 different witnesses 0
+exterior 14101 different witnesses 0
+doubles Counter({0: 33182, 3: 33126, 2: 2884, 1: 2824}) depths Counter({0: 10643, 1: 2973, 2: 250, 3: 235})
+plus 24522 different witnesses 0
+deferred 99
+first_review 99
+pre_open 3
+games 22
+0 593078774 3586706714
+1 611663066 3351457627
+2 611665299 3351449003
+3 593076317 3586717041
+legal 2409483456 0
+raw 13876330385 1
