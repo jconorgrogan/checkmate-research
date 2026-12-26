@@ -28,6 +28,8 @@ __pycache__/
 *.zst
 *.lock
 *.log
+!tracks/phase2/p2_02/p2_02_castling_vampire_hunter.log
+!tracks/phase2/p2_12/cr_c0w1_bfs.log
 *.err
 pre.bin
 

@@ -11,3 +11,11 @@ import Checkmate.CastlingNecessity
 import Checkmate.Partition30p13p
 import Checkmate.CageExitCutset
 import Checkmate.FideEpochVacuity
+import Checkmate.Chess.Basic
+import Checkmate.Chess.Attacks
+import Checkmate.Chess.Rules
+import Checkmate.FideCutset
+import Checkmate.FideValueVacuity
+import Checkmate.VampireParity
+import Checkmate.VampireInvolutionTower
+import Checkmate.Chess960Parity

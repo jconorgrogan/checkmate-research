@@ -1,0 +1,42 @@
+=== MODULE 1: EXACT RETROGRADE AUDIT OF MechE + G3-Seal(Ba8) AT cr=Kk (|cr_W|=1, |cr_B|=1) ===
+  MechE+G3Seal(Ba8) + h2h3 [cr=Kk, stm=B]
+    explored=50000 (queue_rem=336089), dead_ends=232, C_ext_entries(phi=0)=2, C_ext_entries(phi=1)=0
+  MechE+G3Seal(Ba8) all-W-home [cr=Kk, stm=W]
+    explored=50000 (queue_rem=29674), dead_ends=24, C_ext_entries(phi=0)=1, C_ext_entries(phi=1)=0
+  MechE+G3Seal(Bh8) all-W-home [cr=Kq, stm=B]
+    explored=50000 (queue_rem=36595), dead_ends=57, C_ext_entries(phi=0)=0, C_ext_entries(phi=1)=1
+
+=== MODULE 2: ADVERSARIAL BOARD-ONLY (V_{board+stm}) CHECKMATE VAMPIRE HUNT ===
+  [F1_DoubleOO_PawnLocked      ] defeated_mates=4    (castle_delivered=0, nodes=12000) | 0 vampires!
+  [F2_OOO_b1Attacked_P3Trap    ] defeated_mates=44   (castle_delivered=0, nodes=12000) | 0 vampires!
+  [F3_OO_h1Attacked_Nf2        ] defeated_mates=51   (castle_delivered=0, nodes=12000) | 0 vampires!
+  [F4_MechF_SS135_DoubleCastle ] defeated_mates=7    (castle_delivered=0, nodes=12000) | 0 vampires!
+  [F5_MechE_MVamp30_cr0        ] defeated_mates=1    (castle_delivered=0, nodes=8043) | 0 vampires!
+  [F6_MechE_G3Seal_Ba8_OO      ] defeated_mates=10   (castle_delivered=0, nodes=8697) | 0 vampires!
+  [F7_Literal_OO_Mates         ] defeated_mates=250  (castle_delivered=113, nodes=279) | 0 vampires!
+  [F8_V7_Fam5_X10c_CHK_cr0     ] defeated_mates=2    (castle_delivered=0, nodes=9238) | 0 vampires!
+  [F9_Dense_31p_32p_cr0        ] defeated_mates=102  (castle_delivered=0, nodes=12000) | 0 vampires!
+  [F10_Literal_OOO_Mates       ] defeated_mates=178  (castle_delivered=87, nodes=2487) | 0 vampires!
+  [F11_Dense_30p_32p_e4_cr0    ] defeated_mates=61   (castle_delivered=0, nodes=12000) | 0 vampires!
+  [F12_OO_OpenH_rh8_CE2        ] defeated_mates=40   (castle_delivered=0, nodes=11878) | 0 vampires!
+
+----------------------------------------------------------------------
+ADVERSARIAL HUNT TOTALS (V_{board+stm}):
+  Total distinct hostile checkmate boards defeated : 750
+  Total constructive dual-starter mate replays     : 750
+  Mates on castling-using trajectories             : 584
+  Literal O-O# / O-O-O# castling-delivered mates   : 200
+  Board-only checkmate vampires found              : 0
+  Breakdown by piece count n:
+    n = 24 : 78 distinct checkmate boards defeated
+    n = 25 : 182 distinct checkmate boards defeated
+    n = 26 : 209 distinct checkmate boards defeated
+    n = 27 : 58 distinct checkmate boards defeated
+    n = 28 : 55 distinct checkmate boards defeated
+    n = 29 : 4 distinct checkmate boards defeated
+    n = 30 : 7 distinct checkmate boards defeated
+    n = 31 : 64 distinct checkmate boards defeated
+    n = 32 : 93 distinct checkmate boards defeated
+----------------------------------------------------------------------
+
+P2-02 CASTLING VAMPIRE HUNTER COMPLETED IN 5.39 s (0 ERRORS)!

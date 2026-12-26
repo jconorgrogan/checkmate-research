@@ -1,0 +1,51 @@
+Initialized C_0^{W1}: 480 strata, 16875 frames, 2327464500 candidate boards.
+Running literal 480-stratum directed BFS (OMP threads = 2)...
+  Level 0 (1 strata) done in 0.39s
+  Level 1 (6 strata) done in 2.11s
+  Level 2 (23 strata) done in 9.80s
+  Level 3 (60 strata) done in 19.67s
+  Level 4 (105 strata) done in 25.62s
+  Level 5 (126 strata) done in 16.10s
+  Level 6 (101 strata) done in 8.80s
+  Level 7 (48 strata) done in 0.02s
+  Level 8 (10 strata) done in 0.00s
+BFS complete in 82.61s. Auditing reachability, GoEs, and literal raw-EP/A_+/A_-...
+Full audit finished in 112.67s total.
+
+=== CLEAN-ROOM REPLICATION #1: C_0^{W1} (cr = 0) ===
+Closed-form vs literal BFS mismatches (across 480 strata x 6 cols): 0
+Legal Phi=0:  W=1041105977  B=1041103148  Tot=2082209125
+Reachable:    W=1039588159  B=1039585286  Tot=2079173445  W-B=+2873  mod2=1
+Check-free:   W=931756381  B=931752564  Tot=1863508945
+Single-chk:   W=107831778  B=107832722  Tot=215664500
+DblChk (unr): W=1517352  B=1517398  Tot=3034750
+InDeg0 (GoE): W=466  B=464  Tot=930
+Depth>=2 GoE: W=0  B=0  Tot=0
+
+By piece count n=28..32:
+  n=32: Reach W=  98196667 B=  98193738 Tot= 196390405 W-B= +2929 | Dbl=( 154984, 155016) InDeg0=(110,110) | RawEP W= 471172866 B= 471189936 Tot= 942362802
+  n=31: Reach W= 442291710 B= 442291760 Tot= 884583470 W-B=   -50 | Dbl=( 660120, 660130) InDeg0=(266,264) | RawEP W=2144460156 B=2144462812 Tot=4288922968
+  n=30: Reach W= 497208782 B= 497208788 Tot= 994417570 W-B=    -6 | Dbl=( 701748, 701752) InDeg0=( 90, 90) | RawEP W=2434638980 B=2434640398 Tot=4869279378
+  n=29: Reach W=   1890500 B=   1890500 Tot=   3781000 W-B=    +0 | Dbl=(    500,    500) InDeg0=(  0,  0) | RawEP W=   9774264 B=   9774336 Tot=  19548600
+  n=28: Reach W=       500 B=       500 Tot=      1000 W-B=    +0 | Dbl=(      0,      0) InDeg0=(  0,  0) | RawEP W=      2700 B=      2700 Tot=      5400
+
+By SA-19 branch (seals, qdead):
+  seals=0 q=0: W=  98196667 B=  98193738 Tot= 196390405
+  seals=0 q=1: W= 441870838 B= 441871222 Tot= 883742060
+  seals=0 q=2: W= 495423754 B= 495423746 Tot= 990847500
+  seals=1 q=0: W=    420872 B=    420538 Tot=    841410
+  seals=1 q=1: W=   1784898 B=   1784922 Tot=   3569820
+  seals=1 q=2: W=   1890000 B=   1890000 Tot=   3780000
+  seals=2 q=0: W=       130 B=       120 Tot=       250
+  seals=2 q=1: W=       500 B=       500 Tot=      1000
+  seals=2 q=2: W=       500 B=       500 Tot=      1000
+
+=== CLEAN-ROOM REPLICATION #2: U_{0,FEN} & A_+(R3) / A_-(R3) ===
+Raw-EP phantom fringe (literal sum over reached):
+  WTM=5060048966  BTM=5060070182  Tot=10120119148  W-B=-21216  mod2=0
+Scan A (direct A_+(R3)): W-moved(BTM)=388  B-moved(WTM)=392  Tot=780 (std=456, rblk=324)
+Scan B (direct ph*(R3)): W-moved(BTM)=392  B-moved(WTM)=388  Tot=780
+Theorem 3 bijection check: A_+(W-moved)==ph*(B-moved): EXACT MATCH | A_+(B-moved)==ph*(W-moved): EXACT MATCH
+Guardrails: A_-(R3)=0  scanB_interior_cand=3735  scanB_uncap_flagged=2240  scanA_uncap_flagged=200  scanA_u2_not_in_RB=0
+Grand Total U_{0,FEN} = |C_0^{W1} cap R(s0)| + |Pi_0^{FEN}| + |A_+(R3)|:
+  WTM=6099637517  BTM=6099655856  Tot=12199293373  W-B=-18339  mod2=1

@@ -1,183 +1,140 @@
-# Counting Checkmates in Chess
+# Counting checkmates in chess
 
-**In chess, are there more reachable checkmate positions where White wins or where Black wins, and how many total checkmates exist?**
+**Can every reachable mate be reflected into a reachable mate for the other color?** With castling rights retained, **no**. Our cold-audited search for counterexamples overturned our earlier answer: a mating diagram can be reachable from White-first with one set of castling rights while its reflection is unreachable without giving up a right. On finite full-state checkmate families we even observe exact odd Winner-vs-Loser imbalances (`15,170 W` vs `15,167 B` on `E31`, `3,017 W` vs `2,914 B` on locked `GX`), while unrestricted global full-state equality and global board-only equality remain explicitly open.
 
-**Answer: They are exactly equal.** Across all of standard chess (from `2` to `32` pieces), the number of reachable checkmate positions where White wins is exactly equal to the number where Black wins. *(The master proof spine, FIDE fivefold-repetition vacuity, and Chess960 separation are already formally verified in Lean 4 with `0` `sorry`; full end-to-end concrete 8x8 Lean 4 move-generator formalization and the castling-allowed 75-move extension below 30 pieces are forthcoming.)*
+Count each endpoint once, however many games lead to it. Reflect ranks, exchange colors and switch the turn. This operation, τ, also exchanges castling rights and reflects the en passant square. It takes a White-first game to a Black-first game. The difficulty is getting back to a **White-first** game.
 
-At first glance, White moves first, so White's opening tempo should break color symmetry. Indeed, among intermediate (non-checkmate) positions, asymmetric boards called **chess vampires** (legal positions whose color-and-rank mirror image is unreachable) genuinely exist. Trying to pair every White-win checkmate with its vertically reflected Black-win mirror runs directly into **castling** and **opening pawn walls**: as long as castling rights remain intact, kings and rooks cannot spend an odd number of moves to absorb the one-ply turn difference without forfeiting castling rights, while unmoved pawns lock bishops and queens behind a parity-preserving barrier.
+[Symmetry and draw rules](UNIVERSAL_WB_THEOREM.md) · [Vampires, counts and parity](VAMPIRE_PARITY_REPORT.md) · [Master executive ledger](MASTER_EXECUTIVE_REPORT.md) · [Fortress certificates](certificates/README.md) · [Bound tables](data/Updated-Supply-Bounds-Master.csv)
 
-This repository settles the color-symmetry question across all of standard chess, maps the exact geometric phase boundary across all `960` Chess960 starting positions, extends color equality to full official FIDE 2023 draw rules for all no-castling chess, and dramatically tightens exact checkmate censuses, global checkmate bounds, retrograde depth, and bounded-capture defense.
+## Four distinct chess state spaces
 
-- **Deep-Dive Universal Symmetry Synthesis:** [UNIVERSAL_WB_THEOREM.md](UNIVERSAL_WB_THEOREM.md)
-- **Full Technical Report & Independent Audit Ledger:** [MASTER_EXECUTIVE_REPORT.md](MASTER_EXECUTIVE_REPORT.md)
+Every theorem, census, and refutation in this repository is strictly scoped to one of four state spaces (never conflated):
 
----
+1. **`V_leg` (Full-State Legal Graph):** piece placement, side to move, castling rights, and **legally effective** en passant (target present only when a legal en passant capture exists); orthodox moves without automatic draws.
+2. **`V_FEN` (Raw-FEN Legal Graph):** placement, turn, castling rights, and **raw** en passant target after every double pawn push (even without an adjacent capturer); no move counters.
+3. **`V_{board+stm}` & `V_{0,leg}` (Board+Turn Projection & No-Castling Chess):** endpoints projected to placement and turn (forgetting rights and en passant after the game), and legal chess played with castling disabled from move 1 (`cr = 0`).
+4. **`V_full` (Official FIDE Chess):** full legal play with the 75-move quiet clock (checkmate precedence on ply 150), 5-fold repetition, and dead positions.
 
-## Summary of Main Theorems
+Here `n` counts all men, including kings, and `p` counts pawns of both colors. `W` and `B` count distinct checkmates delivered by White and Black in a given layer. A **vampire** is a reachable state whose τ-mirror cannot be reached from the same starter. A **cage** is a set of positions where piece geometry restricts which side could have started.
 
-| Main Theorem | Rule Scope | Status | Headline Result |
-|---|---|---|---|
-| **1. Universal White = Black Checkmate Equality** | Standard legal move rules (all `2` to `32` pieces, `0` to `16` pawns) | **PROVED** | Exact tie `W(n, p) = B(n, p)` for every piece and pawn count; zero checkmate vampires anywhere in standard chess |
-| **2. Official FIDE 2023 Draw Rules (75-Move + Fivefold Repetition)** | Full official FIDE 2023 laws | **PROVED** (no-castling everywhere + fivefold vacuity everywhere) | Fivefold repetition never changes checkmate counts anywhere in chess; all no-castling chess ties (`<= 105 << 149` quiet plies). Castling-allowed 75-move extension below 30 pieces is active work in progress |
-| **3. Complete Chess960 Phase Map** | All `960` Chess960 starting positions | **PROVED** | `108` immediate universal tie, `394` (`41.04%`) admit unpaired castling-intact mates (shortest in `5` plies), `58` break pointwise mirror pairing even without castling, `458` immune (including standard chess `#518`) |
-| **4. Tightened Global Bounds, Exact Censuses, Depth & Defense** | Full official FIDE 2023 laws | **PROVED** | `55.44x` higher global lower bound, `46.09%` tighter global upper bound (`102.83x` global gap collapse; `1.56 billion x` at 32 pieces), exact `2K+6P` and `330`-inventory 6-piece censuses, retrograde depth `16,349 <= D <= 17,248`, draw guaranteed at 4 captures |
+**Epistemic status tags:** `[T]` deductive proof under stated hypotheses · `[T(Lean)]` Lean 4 kernel-verified within the encoded model · `[T[int]]` internal computational/structural proof with explicit dependencies · `[C]` finite computation · `[O]` honestly open · `[X]` proved false / refuted.
 
----
+## Executive scoreboard
 
-## Theorem 1: Universal White = Black Checkmate Equality (All of Chess, 2 to 32 Pieces)
-
-**Status: PROVED (Standard Legal Move Rules: legal moves, castling rights, en passant, and promotions enforced; automatic draw limits omitted).**
-
-For every piece count `n` from `2` to `32` and every pawn count `p` from `0` to `16`, the number of reachable checkmate positions won by White equals the number won by Black: `W(n, p) = B(n, p)`. In fact, a strictly stronger pointwise property holds: every reachable checkmate from the standard White-first starting position is also reachable from the Black-first starting position, so color-and-rank reflection defines an exact bijection between White wins and Black wins.
-
-### How the Opening-Cage Exit Proof Works
-
-1. **The Parity-Locked Opening Cage:** From the starting position, as long as play remains inside a tightly characterized family of `2,064` outer-pawn and corner-sealed configurations (where bishops and queens remain locked behind pawns, no castling or en passant occurs, and knights only hop between squares of opposite color), every legal move flips an exact global parity invariant.
-2. **Zero Checkmates Inside the Cage:** Exhaustive enumeration across all `22,520,604` legal edges inside this cage proves that `0` legal checkmates exist inside it and `0` trajectories can re-enter once they exit. Every chess game ending in checkmate must therefore leave the cage through one of `30` mutually exclusive exit families.
-3. **Exhaustive 30-Family Exit Splicing (Including Rank-4 Zig-Zag Sealing):** Across all `30` exit families (including pawn pushes that release bishops or queens, rook captures, en passant exits, and all `4` zig-zag underpromotion gates sealed directly at rank 4), an alternative game starting with Black to move reaches the exact same exit state (or enters a finite zero-mate pocket of depth at most `6` whose every exit lands in the symmetric paired region), absorbing the one-ply turn offset via a 3- or 5-move slider cycle, a split pawn push, or a knight-capture square-color swap.
-4. **Retroactive Pre-Capture and Pre-Seal Reordering:** Even when one side is starved of knight shuttles (including corner-sealed knight traps and castling-preserving exits), reordering a pawn capture or sealing move ahead of the parity swap (or routing castling-free exits into the universally paired no-castling sink) collapses every boundary exit into the paired region, completing the bijection across all of chess.
-
-### Verification & Audit Breakdown
-
-To keep the exact verification boundary 100% transparent for mathematicians and independent auditors, every layer of Theorem 1 is accounted for separately:
-
-| Verification Layer | Exact Scope & Artifacts | Certified Evidence |
+| Question | Cold-audited status | Authoritative Phase 3 / Phase 4 evidence |
 |---|---|---|
-| **Lean 4 Formal Proof** ([`lean-checkmate/`](lean-checkmate/)) | `15` `.lean` files (`13,655` lines), `292` kernel-checked declarations (`0` `sorry`, `0` `native_decide`, `0` warnings, `0` custom axioms, zero Mathlib) | Formally proves the Master Opening-Cage Exit Cutset Reduction, parity and involution bijection theorems, FIDE fivefold-repetition vacuity across all chess, post-reset 75-move mirror symmetry, and the Chess960 `#746` unpaired-mate separation theorem |
-| **Exhaustive Dual-Engine Machine Certification** (C++20 [`clean_chess.hpp`](clean-room/clean_chess.hpp) + `python-chess 2.0.0`) | Independent clean-room C++20 and no-`-O` Python cross-verification across all finite cores | Exhaustively verifies the `2,064`-configuration opening cage (`22,520,604` legal edges, `0` internal checkmates, `0` re-entries), all `30` exit families, `26,434` knight-starved exit pairs (`26,770` including depth-1 pocket children), `100%` of 30-, 31-, and 32-piece chess (`0` open layouts), castling-allowed layers down to 27 pieces (`29` pieces `0` to `11` pawns, `28` pieces `0` to `7` pawns, `27` pieces `0` to `3` pawns), exact `2`-to-`5`-piece chess, universal no-castling pairing (`1.032` billion targets), and `1,040 / 1,040` adversarial counterexample attacks defeated (`0` survivors) |
-| **Mathematical Lifting Proof** ([`UNIVERSAL_WB_THEOREM.md`](UNIVERSAL_WB_THEOREM.md)) | Written mathematical proof audited across multiple independent adversarial rounds | Lifts the exhaustively verified exit tables across simultaneous multi-piece board configurations. **Active follow-up work:** replacing the structural lifting step with a full simultaneous multi-parameter finite lookup table, connecting the Lean 4 formal spine to a concrete 8x8 Lean move generator, and completing the castling-allowed 75-move extension below 30 pieces |
+| Does τ pair every standard full-state mate (`V_leg` / `V_FEN`)? | **`[X]` Refuted.** Pointwise full-state symmetry (`E₃`) fails already at `(30,16)`, even under automatic draws. | [`M_VAMP_30`](VAMPIRE_PARITY_REPORT.md#one-mate-two-questions) (29-ply `Kkq`), `M_B_VAMP_30` (28-ply `KQk`), and [`A04`](reports/phase3/a04_astra_psi_and_vleg_checkmate_audit.md) certifying `21,626/21,626` `P2-01` exports (`0` ghosts) plus `14,863` omitted mates. |
+| Does the outer-pawn switch `Ψ = τ ∘ T_*` restore full-state `W = B`? | **`[X]` Refuted on closed families; `[O]` globally.** No winner-reversing bijection exists on complete `E31` or locked `GX`. | [`A04`](reports/phase3/a04_astra_psi_and_vleg_checkmate_audit.md): complete `E31` (`Ra2 ∪ Rb1`, `M=0..12`, `0` unknowns) = **`15,170 W` vs `15,167 B` (`30,337` ODD, `Δ = +3`)**; complete locked `GX` (`30,15`) = **`3,017 W` vs `2,914 B` (`5,931` ODD, `Δ = +103`)**. Unrestricted `W_{V_leg}(31,16) ≠ B_{V_leg}(31,16)` stays `[O]`. |
+| After projecting to board + turn (`V_{board+stm}`), is `W(n,p) = B(n,p)`? | **`[O]` Globally unrefuted (`0` board-only checkmate vampires found); `[X]` for submitted universal proof.** | [`A05`](reports/phase3/a05_astra_board_only_wb_audit.md): **`36,268/36,268` (`100%`)** of `A04`'s full-state checkmate vampires pair at `Kk` & `cr=0`; `1,355,830` Tier-1 pair records (`0` unresolved in primary cut). Four surgical micro-gaps remain before global `[T]` closure. |
+| What are the exact parities of Buchanan's symmetric Tier-1 castling clans `Kk` and `Qq`? | **`[T[int]]` BOTH SOLVED EXACTLY (`open = 0`, zero `P1`/`P2-03` dependency). Both are EVEN with `0` checkmates.** | [`A01`](reports/phase3/a01_astra_kk_clan_exact.md) (`Kk`, `cr=5`): **`3,123,456,446`** (`EVEN`, `0` mates). [`A02`](reports/phase3/a02_astra_qq_clan_exact.md) (`Qq`, `cr=10`): **`698,438,642`** effective-EP / **`3,943,425,956`** raw-FEN (`EVEN`, `0` mates). |
+| Are no-castling (`V_{0,leg}`, `V_{0,FEN}`) and `V_{board+stm}` position counts odd? | **`[C]` Exact interior + boundary; `[O]` global exterior completeness (`[X]` for `P2-03` completeness proof).** | [`A03`](reports/phase3/a03_astra_hostile_audit_cr0_odd_parity.md): **`2,079,173,445` (ODD)** (`V_{0,leg}` / `V_{board+stm}`) and **`12,199,293,373` (ODD)** (`V_{0,FEN}`) replicated across 3 engines + Lean 4 (`VampireInvolutionTower.lean`), `0` new vampires across `119/119` adversarial triage cases; global exterior remains `[O]`. |
+| What is the parity of all standard `V_leg` positions across all 16 castling clans? | **`[O]` Globally open.** Known-core grand total flips from ODD to **EVEN** after Phase-3 fixes. | [`A07`](reports/phase3/a07_astra_v7_goe_h4h5_kqkq_audit.md): **`22,766,285,188`** Core / **`22,766,525,330`** Expanded (**EVEN**) after `V5` underpromotion (`-6,384`), `V7` 4-way closure (`1,820,004 → 1,721,233`), and `H4/H5` (`+23,858,416` core, `+240,142` pockets). |
+| What changes under Official FIDE automatic draws (`V_full`)? | **`[T(Lean)]` Repetition vacuity (`k ≥ 2`); `[T[int]]` no-castling draw argument needs re-budgeting (`117` proposed); `[X]` for `F4`/`M11` & raw `S_8^b` stripping; `[O]` castling-allowed `V_full`.** | [`Chess/Rules.lean`](lean-checkmate/Checkmate/Chess/Rules.lean#L3272), [`FideValueVacuity.lean`](lean-checkmate/Checkmate/FideValueVacuity.lean#L1819), [`A05`](reports/phase3/a05_astra_board_only_wb_audit.md) §3, and [`A10`](reports/phase3/a10_astra_master_publication_blueprint.md) (`P2-11` `B01–B14`). |
+| Does `W = B` hold in every Chess960 starting array? | **`[X]` Refuted globally at `(32,16)`.** Complete `960/960` mixed-scope parity map (`884` even / `76` odd). | [`A08`](reports/phase3/a08_astra_chess960_audit_and_expansion.md): `[T]` `#65 BNNBRKQR` & `#891 RQKRBNNB` have **`W = 45,402` vs `B = 45,418` (`Δ = −16`)** across all `49,845,260/49,845,260` exits; `[T]` `10/10` odd `(32,16,KQkq)` arrays; `[T]` `476/960` `Class S₀` global even (`108` Lean 4); `484/960` `[T]`/`[C]` inside conservative cage `D(A)`. |
+| Can machine-synthesized certificates prove 8×8 fortresses beyond 7- and 8-piece Syzygy? | **`[C]` 6/6 dual-engine verified (`0` leaks, exact SHA-256); `[T(Lean)]` abstract soundness + 7-state control.** | [`A09`](reports/phase3/a09_astra_fortress_third_party_audit.md) & [`certificates/`](certificates/README.md): `4/4` `P2-15` certs (5p, 8p, 9p) + **2 new beyond-8p-Syzygy certs**: **10-piece chain** (`50.8 KiB`, `11,892` states, `1.26×10¹¹×` ratio) and **9-piece OCB White `+1`** (`28.4 KiB`, `6,222` states, **`0` atomic exits**). |
 
 ---
 
-## Theorem 2: Full Official FIDE 2023 Draw Rules (75-Move + Fivefold Repetition)
+## Highlights of Phase 3 & Phase 4 cold-audited findings
 
-**Status: PROVED for All No-Castling Chess (`2` to `32` Pieces) + Fivefold Repetition Vacuity Everywhere in Chess.**
+### 1. Full-state checkmate vampires, `Ψ` refutation, and 20-ply world-minimum tie (`A04`)
+* **Catalog verification (`[T/C]`):** All **21,626 / 21,626** exported records in `P2-01` (`15,474` at `31,16` + `5,772` at `30,16` + `380` at `30,15`) passed individual forward replay and clock-unpruned opposite-start exclusion (`0` ghosts, `0` paired, `0` limits, `0` unresolved). However, `P2-01` missed **4,816** double-check `Rb1` vampires (including `404` at `M = 6`, refuting the claimed `M ≤ 5` cutoff) and **10,047** `Ra2` vampires.
+* **Refutation of `Ψ = τ ∘ T_*` (`[X]`):** Combining `Ra2` locks with free-switch geometric routing (`G5`, `G6a`, `G6f`, where pulling the f-pawn back from `f3` to `f2` opens `f3` as a knight staging square and creates a second starter history) yields exact odd imbalances on closed finite templates (`M = 0..12`, `0` unknowns):
+  * **Complete `E31` (`Ra2 ∪ Rb1`):** **`15,170 W` vs `15,167 B`** (**`30,337` ODD**, exact `Δ = +3`, `502,840` candidates, `798,157` replays). No winner-reversing bijection exists on `E31`.
+  * **Complete Locked `(30,15)` `g2×f3` GX (mobile light bishop):** **`3,017 W` vs `2,914 B`** (**`5,931` ODD**, exact `Δ = +103`, `412,751` candidates).
+* **Shortest documented games (`[T/C]`):** Three distinct endpoints tie at **20 plies** for Black (`M_B_VAMP_31` with `KQk`, `M_KQKQ_30_B` / `M_KQkq_30` with `KQkq`, and a new 20-ply locked `Ra2` `Ψ`-orphan), with White counterparts at 21 plies and zero vampires by ply 19 across those tested E and relaxed F envelopes. Global unrestricted `W_{V_leg}(31,16) ≠ B_{V_leg}(31,16)` and global shortest game remain `[O]`. See [VAMPIRE_PARITY_REPORT.md](VAMPIRE_PARITY_REPORT.md#the-mate-catalog) and [`a04_astra_psi_and_vleg_checkmate_audit.md`](reports/phase3/a04_astra_psi_and_vleg_checkmate_audit.md).
 
-Official FIDE 2023 Laws terminate a game automatically as a draw upon reaching `150` consecutive quiet plies (75 full moves without a pawn move or capture, with checkmate taking precedence on ply `150`), upon a fivefold position repetition, or upon reaching a dead position.
+### 2. Buchanan's symmetric Tier-1 castling clans solved exactly (`A01`, `A02`)
+Both self-reflecting Tier-1 castling clans are now closed over the entire clockless legal graph with **`open = 0`** and **zero dependency** on `P1`, `P2-03`, or sampled completeness:
+* **`Kk` (`cr = 5`, [`A01`](reports/phase3/a01_astra_kk_clan_exact.md), `[T[int]]`):** Exact `|U_{Kk}| = 3,123,456,446` (`1,561,730,679` WTM + `1,561,725,767` BTM) → **`|R(s_0)|_{Kk} ≡ 0 (mod 2)` (EVEN)**, **`0` checkmates**. Combines `3,120,095,216` core (`3,115,422,576` V4 + `4,672,640` H4/H5) + `3,361,230` exterior leaks across 9 families up to Depth 5 ([`final_total.tsv`](data/phase3/a01_kk_final_total.tsv)).
+* **`Qq` (`cr = 10`, [`A02`](reports/phase3/a02_astra_qq_clan_exact.md), `[T[int]]`):** Exact Effective-EP `|U_{Qq}| = 698,438,642` (`349,219,846` WTM + `349,218,796` BTM) → **`|R(s_0)|_{Qq} ≡ 0 (mod 2)` (EVEN)**; Exact Raw-FEN `|U^{FEN}_{Qq}| = 3,943,425,956` (`1,971,711,219` WTM + `1,971,714,737` BTM, **EVEN**); **`0` checkmates**. Combines `698,406,900` core (`697,296,940` V4 + `1,107,720` H4/H5 + `2,240` Regime II) + `31,742` exterior leaks across 24 strata up to Depth 3 ([`summary.json`](data/phase3/a02_qq_summary.json)).
 
-1. **Fivefold Repetition Vacuity (Everywhere in Chess, Formally Proved in Lean 4):** In [`Checkmate/FideEpochVacuity.lean`](lean-checkmate/Checkmate/FideEpochVacuity.lean), we formally prove that fivefold repetition (and in fact any `k`-fold repetition for `k >= 2`) never changes checkmate reachability or checkmate counts anywhere in chess, with or without castling. Any legal game ending in checkmate compresses to a loop-free game without lengthening any quiet-move interval.
-2. **Post-Reset 75-Move Mirror Symmetry (Formally Proved in Lean 4):** Checkmate precedence on quiet ply `150` is completely symmetric between White and Black after the first pawn move or capture (and zero-reset checkmates are impossible at any ply length).
-3. **Universal No-Castling Tie Under Full Official FIDE Rules (`2` to `32` Pieces):** For every piece count `2` to `32` and every pawn count `0` to `16`, no-castling chess has an exact White = Black checkmate tie under full official FIDE 2023 rules (75-move rule, fivefold repetition, and dead positions). Every parity-swapping construction stays within `<= 105` quiet plies, leaving a `44`-ply margin below the `149`-ply quiet-draw cutoff (cleared across five rounds of independent mathematical refereeing).
-4. **Honest Open Frontier (Active Work in Progress):** Extending the full 75-move automatic-draw proof to **castling-allowed chess below 30 pieces** (as well as closing the remaining open-slider quiet-clock window at `30` to `32` pieces) is actively underway and is **not** yet claimed as complete. Our structural analysis pins any hypothetical FIDE-only castling counterexample to the narrow `143` to `150` quiet-ply congestion window.
+### 3. No-castling odd parity audit (`A03`) & 16-clan atlas correction (`A07`)
+* **Rights-free cage & hostile audit (`A03`):** The interior BFS and boundary census replicate exactly across three independent engines plus Lean 4's combinatorial core ([`VampireInvolutionTower.lean`](lean-checkmate/Checkmate/VampireInvolutionTower.lean#L8120)): **`2,079,173,445` (ODD)** (`V_{0,leg}` / `V_{board+stm}`) and **`12,199,293,373` (ODD)** (`V_{0,FEN}`, adding `10,120,119,148` raw double pushes + `780` `A_+(R3)` records). All **119/119** adversarial triage cases (`94` pairer misses + `25` phantom records) were resolved in `python-chess 2.1.0` with **`0` new vampires**. However, [`A03`](reports/phase3/a03_astra_hostile_audit_cr0_odd_parity.md) **refuted (`[X]`)** `P2-03`'s submitted global exterior completeness proof (`Program 1` sampled `<0.0005%` of `56,122,368,930` directed boundary edges, castling-corridor counterexamples, `V6 §4.4` same-turn reflection counterexample), so global exterior completeness remains **`[O]`**.
+* **16-clan atlas fixes (`A07`):** Discovered **10,656 knight-underpromotion games (`h1=N`/`a1=N`)** removing `6,384` false vampires from `V5` (`19,648 → 13,264`, matching `A02` digit-for-digit on `Qq`), completed full 4-way closure of `V7` across **2,082,410** distinct pocket candidates (`0` limited / `0` skipped; historical `1,820,004 → 1,721,233` ODD after removing `41,739` GoEs and `57,032` paired non-vampires), and added exact `H4/H5` (`C_ext^+ \ C_ext`: `+23,858,416` core with `0` impact on `cr = 0`, plus `+240,142` extended `H4/H5` pockets). The **known-core grand total flips from ODD (`22,742,531,927`) to EVEN**: **`22,766,285,188`** Core / **`22,766,525,330`** Expanded ([`master_exact.tsv`](data/phase3/a07_16clan_master_exact.tsv)). Global `V_leg` parity across all 16 clans stays **`[O]`**.
 
----
+### 4. Board-only standard chess (`A05`)
+* **Zero board-only checkmate vampires found (`[C]`):** **`36,268 / 36,268` (`100%`)** of `A04`'s full-state checkmate vampires pair at `Kk` and `cr = 0`. Exhaustive finite Tier-1 pairing registered **1,355,830** literal pair records (`0` unresolved in the primary cut) across all `1,198,792` min-0 `X1_CASTLE_OO` short-castle landings, `841,480` Regime I `(0,0)` + `H4/H5` exits, `272,400` Regime II exits/replies, and `156,000` castles + `320` mates in the 3-ply `Dual-Seal MechE` tree.
+* **Honest scope (`[O]` globally):** [`A05`](reports/phase3/a05_astra_board_only_wb_audit.md) rejects the earlier claimed universal proof (`[X]`) and isolates four surgical micro-gaps required for global `[T]` closure (see [UNIVERSAL_WB_THEOREM.md](UNIVERSAL_WB_THEOREM.md#1-counting-mating-diagrams)), while `A01`'s zero-mate theorem on `Kk` already discharges A05's 32 exact-`Kk` Ra2/Ra7 targets by implication.
 
-## Theorem 3: Complete Chess960 Phase Map (All 960 Starting Positions)
+### 5. Chess960 global `W ≠ B` & complete `960/960` map (`A08`)
+* **`[T]` Global `(32,16)` `W ≠ B`:** Starting arrays `#65` (`BNNBRKQR`) and `#891` (`RQKRBNNB`) satisfy **`W = 45,402` vs `B = 45,418` (`Δ = −16`)** across the entire `(32,16)` layer (board-only, no-castling-start, and full legal rights), closing all **`49,845,260 / 49,845,260`** canonical exits (`0` unpaired).
+* **`[T]` Odd-total `(32,16,KQkq)` arrays:** All **10/10** arrays (`#64/#895` `Δ = −23`; `#397/#760`, `#398/#756`, `#448/#703`, `#493/#568` `Δ = −3` each) verified across `263,625,535` exits with `104/104` dual residuals replayed in `python-chess`.
+* **Complete `960/960` mixed-scope no-castling parity map (`884` EVEN / `76` ODD):** **`476/960`** `[T]` global `Class S₀` even parity (including **`108/960`** Lean 4 kernel-proved Class-S even parity with rights intact) + **`484/960`** `[T]`/`[C]` inside conservative cage `D(A)` (`238` literal searches + `246` verified transfers = `408` even + `76` odd; global maximality beyond `476` stays `[O]`). Refutes (`[X]`) the naive `J`-fixed-point rule on `16` arrays (`[T]` exact identity: `R ≡ U_in ≡ F + M mod 2`). See [`a08_astra_chess960_audit_and_expansion.md`](reports/phase3/a08_astra_chess960_audit_and_expansion.md) and [`a08_chess960_484_summary.tsv`](data/phase3/a08_chess960_484_summary.tsv).
 
-**Status: PROVED (Exhaustively Classified Across All `960 / 960` Starting Arrays, Dual-Engine Verified Across `899 / 899` Witnesses).**
+### 6. Beyond-Syzygy machine-synthesized 8×8 fortresses (`P2-15` + `A09`)
+Six closed defensive policy certificates prove one-sided non-loss for Black from explicit White-to-move seeds (never claiming reciprocal draw evaluation or reachability from move 1), verified line-by-line by two independent engines (`astra_independent_verifier.cpp` + `python-chess 2.1.0`) with **zero** leaks, **zero** discrepancies across **2,364,051** transcript records, and exact SHA-256 agreement. All six `.json.gz` files and verifiers live in [`certificates/`](certificates/README.md).
 
-Why does standard chess achieve universal symmetry? Exhaustively mapping all `960` Chess960 (Fischer Random) starting positions exposes the exact geometric phase boundary:
+| Certificate | Material (White vs Black) | White Balance | Size | Seeds | States | Certified Transitions | Atomic Exits | Signature-Space Ratio |
+|---|---|---:|---:|---:|---:|---:|---|---:|
+| [`5f`](certificates/cert_5p_kq_krp_f7.json.gz) | `KQ` vs `KRP` (`f7`) | `+3` | 53.3 KiB | 3 | 14,110 | 94,935 | 2,977 bare W king | `9.73 × 10⁴×` |
+| [`5g`](certificates/cert_5p_kq_krp_g7.json.gz) | `KQ` vs `KRP` (`g7`) | `+3` | 102.7 KiB | 4 | 27,610 | 198,563 | 5,344 bare W king | `4.97 × 10⁴×` |
+| [`8R`](certificates/cert_8p_kqph5_kr3p.json.gz) | `KQP` vs `KR3P` (>7p Syzygy) | `+2` | 234.8 KiB | 4 | 59,174 | 329,214 | 1,010 bare, 25 stale, 25 W mate | `3.08 × 10⁸×` |
+| [`9R`](certificates/cert_9p_kqph5_kr4p.json.gz) | `KQP` vs `KR4P` (>8p Syzygy) | `+1` | 94.7 KiB | 2 | 23,411 | 125,648 | 1,099 bare, 18 stale | `7.99 × 10⁹×` |
+| [`10R`](certificates/cert_10p_chain.json.gz) *(New `A09`)* | `KQP` vs `KR5P` (>8p Syzygy) | `0` | 50.8 KiB | 1 | 11,892 | 66,699 | 932 bare, 3 stale | **`1.26 × 10¹¹×`** |
+| [`9B`](certificates/cert_9p_ocb.json.gz) *(New `A09`)* | `KB3P` vs `KB2P` OCB (>8p Syzygy) | `+1` | 28.4 KiB | 1 | 6,222 | 40,979 | **`0` (pure perpetual closed loop)** | `6.01 × 10¹⁰×` |
 
-| Chess960 Regime | Count | Share of `960` | Exact Mathematical Behavior |
-|---|---:|---:|---|
-| **Immediate Universal Tie** | **`108`** | `11.25%` | Queen starts contiguously adjacent to both knights (`QNN`, `NQN`, or `NNQ`). A `13`-ply castling-preserving maneuver hands the turn to Black in the exact starting position, proving `W = B` trivially across all piece counts |
-| **Unpaired Castling-Intact Checkmates** | **`394`** | `41.04%` | Admits zero-capture, castling-intact checkmates unreachable if Black moves first. Shortest witness takes just **5 plies**, e.g. `#746 RKNNBBQR`: `1. Nb3 b6 2. Nc5 Nb7 3. Na6#` (plus a `6`-ply Black-win counterpart). Every one of these `394` arrays admits both White-win and Black-win unpaired mates |
-| **Subset: Breaks Pointwise Mirror Pairing Even Without Castling** | **`58`** *(of `394`)* | `6.04%` | Unpaired checkmates survive even when castling rights are completely deleted (shortest: `5` plies in `#65 BNNBRKQR`, `1. Nb3 d6 2. Nc5 Na6 3. Nd7#`). *Important distinction:* this proves failure of **pointwise mirror pairing**, not a global count inequality `W != B` (all `58` arrays admit both White-win and Black-win unpaired mates) |
-| **Immune to Zero-Capture Unpaired Mates** | **`458`** | `47.71%` | No zero-capture, castling-intact unpaired checkmates exist. **Standard chess (`#518 RNBQKBNR`) lies strictly inside this immune basin** |
-
-**Why standard chess (`#518 RNBQKBNR`) is immune:** Placing bishops on `c1`/`f1` and the queen on `d1` means pushing any pawn on files `b` through `g` unlocks a slider odd cycle. Only the far outer files `a` and `h` stay parity-safe, far away from the king on `e8`, so no knight can ever deliver checkmate without first breaking the parity cage. Consistent with this geometry, our standard-chess adversarial hunt defeated **`1,040 / 1,040`** distinct castling-intact choke-point checkmates (covering all `15` non-empty castling masks, trapped knights, direct en-passant mates, and underpromotions) from the Black-first starting position with `0` survivors.
-
----
-
-## Theorem 4: Tightened Global Checkmate Bounds, Exact Censuses, Retrograde Depth & Defense (Full FIDE Rules)
-
-**Status: PROVED (All Results Below Hold Under Full Official FIDE 2023 Rules and Are Independently Audited).**
-
-All global and per-piece-count bounds are stored verbatim in [`data/Updated-Supply-Bounds-Master.csv`](data/Updated-Supply-Bounds-Master.csv) and verified to the last digit by [`data/verify_master_csv.py`](data/verify_master_csv.py).
-
-| Metric (Full Official FIDE Rules) | Prior Baseline | **New Proved Result** | Improvement |
-|---|---:|---:|---|
-| **Global Lower Bound (per winner)** | `5,524,393,909,147,723,416,203,104,354,726` (`5.524e30`) | **`306,259,653,983,189,344,787,576,878,163,933`** (`3.063e32`) | **`55.44x`** higher (`612,519,307,966,378,689,575,153,756,327,866` combined) |
-| **Global Upper Bound (per winner)** | `287,492,111,395,295,032,790,611,437,542,443,915,271,797,232` (`2.875e44`) | **`154,993,024,555,242,386,089,062,789,338,195,235,062,228,243`** (`1.550e44`) | **`46.09%`** tighter (`1.855x` smaller; `309,986,049,110,484,772,178,125,578,676,390,470,124,456,486` combined) |
-| **Global Upper / Lower Gap Ratio** | `5.2040e13` | **`5.0608e11`** | **`102.83x`** global gap collapse |
-| **32-Piece Lower Bound (per winner)** | `146,167,087,344` | **`24,051,167,947,811,550,012`** | **`164.5 million x`** higher |
-| **32-Piece Upper Bound (per winner)** | `135,797,938,796,775,179,932,723,962,116,640` (`1.358e32`) | **`14,320,119,883,886,474,086,356,072,489,380`** (`1.432e31`) | **`89.45%`** (`9.483x`) tighter; **`1.56 billion x`** 32-piece gap collapse |
-| **Exact `2K + 6P` Census (per winner)** | `42,907,514` to `81,340,120` (`38.43M` unresolved) | **`81,340,116` EXACT** (`162,680,232` combined, `0` unresolved) | **100% closed** + `4` proved infinite-depth rank-7 dead-wall unreachable mates |
-| **Exact 6-Piece Census (per winner)** | `140` inventories (`16,817,042`) | **`330` disjoint exact inventories = `746,606,154`** (`1,493,212,308` combined) | **`44.40x`** higher; closes `100%` of lone-attacker (`175/175`) and minor+pawn (`260/260`) inventories |
-| **Retrograde Depth (`D`, `D_nofile`)** | `11,530 <= D <= 17,698` (gap `6,168`) | **`16,349 <= D <= 17,248`** (gap `899`); **`16,499 <= D_nofile <= 17,249`** | **`85.4%`** gap reduction; exact sharp `D(<= 5 pieces) = 16,349` and `D_nofile(<= 5 pieces) = 16,499` |
-| **Bounded-Capture Defense** | Draw at Capture `3` (`>= 30` pieces) | **Draw guaranteed at Capture `4` (`>= 29` pieces)** for both White and Black | Deterministic 5-move fortress (`1. Nh3, 2. d3, 3. Be3, 4. Nc3, 5. Rg1`): `11,891,086` opening states + `34,625` closed fortress states (`71,013,793` transitions, `0` failures) |
-
-*Note on paused compute tracks:* Two active follow-up computations (closing the remaining 32-piece FIDE quiet-clock window and completing the final pawnless 6-piece rook/queen inventories) are paused cleanly and **strictly excluded** from all verified numbers in this README and in `data/Updated-Supply-Bounds-Master.csv` until finished and audited.
+`[C]` [`synth_certificates.cpp`](tracks/phase2/p2_15/synth_certificates.cpp), [`verify_fortress_cert.py`](tracks/phase2/p2_15/verify_fortress_cert.py), and [`A09`](reports/phase3/a09_astra_fortress_third_party_audit.md) verify all six certificates. `[T(Lean)]` [`InvariantDefense.lean`](lean-checkmate/Checkmate/InvariantDefense.lean#L1131) proves finite verifier soundness and checks a repaired 7-state finite control with a zero-axiom 2-ply blunder witness (`miniKQvsKRP_bad_policy_loses`); the large certificates have no Lean instantiation.
 
 ---
 
-## Prior Work & Literature Credits
+## Earlier results retained from Waves 1–4
 
-A full literature audit through December 2026 is documented in [`reports/prior_art.md`](reports/prior_art.md):
+These are archived per-winner supply bounds, finite censuses, and construction results. The bounds apply separately to each color under the archive's automatic-draw conventions. Adding two matching bounds does not require equality of the true counts.
 
-- **Maximum Legal Chess Game Length (`17,697` plies under FIDE 75-move rules):** **Junyeop Yim** (Aug 14, 2026, [`arXiv:2608.14762`](https://arxiv.org/abs/2608.14762)) proved the exact sharp bound `150 * 118 - 3 = 17,697` plies via the 3-color-switch argument, closing the gap between the explicit `17,697`-ply constructions of **François Labelle** (2015/2020) and **Tom Murphy VII** (SIGBOVIK 2020) and Murphy's `17,699`-ply upper bound. Our retrograde-depth bounds (`D` and `D_nofile`) build directly on Yim, Labelle, and Murphy.
-- **Chess Vampires & Retrograde Parity:** **Andrew Buchanan ("Laska")** (who coined the term "chess vampires" and posed the odd/even legal-position parity question) and **Miguel Ambrona** (*Vampires in Chess* I to V, 2023 to 2026; *The Hopper Magazine*; *Problemas* 48; [`sherlock`](https://github.com/miguel-ambrona/sherlock); [`chasolver`](https://github.com/miguel-ambrona/chasolver)).
-- **Legal Position Enumeration & Retrograde Complexity:** **John Tromp & Peter Österlund** ([`ChessPositionRanking`](https://github.com/tromp/ChessPositionRanking)), **Alexander Pavlov** (Apr 2026, [`arXiv:2604.07907`](https://arxiv.org/abs/2604.07907)), **Josh Brunner, Erik D. Demaine, Dylan Hendrickson & Julian Wellman** ([`arXiv:2010.09271`](https://arxiv.org/abs/2010.09271)), **Theodore Hwa** (`retractor-python`), and **Wikibooks** (*Analysis of KQK Endgame*).
-- **Upstream Baseline Archive:** Baseline bounds ([`data/Baseline-Supply-Bounds.csv`](data/Baseline-Supply-Bounds.csv)) and exact `2`-to-`5`-piece checkmate censuses build on the unmodified upstream `checkmate-research` archive (verified unmodified via its `check.py` integrity checker and rebuilt bit-for-bit in our independent C++20 engine).
+| Quantity | Archived result |
+|---|---:|
+| Global lower, per winner | `306,259,653,983,189,344,787,576,878,163,933` |
+| Global upper, per winner | `154,993,024,555,242,386,089,062,789,338,195,235,062,228,243` |
+| 32 men, lower | `24,051,167,947,811,550,012` |
+| 32 men, upper | `14,320,119,883,886,474,086,356,072,489,380` |
+| Two kings and six pawns | `81,340,116` per winner, four rank-seven dead walls excluded |
+| Six men | `746,606,154` per winner across `330` disjoint exact inventories (`175/175` lone-attacker, `260/260` minor-plus-pawn) |
+| Retrograde depth | `16,349 ≤ D ≤ 17,248` and `16,499 ≤ D_nofile ≤ 17,249` (lower endpoints exact through five men) |
+| Bounded-capture defense | Capture-four guarantee (`≥ 29` men): `11,891,086` opening states + `34,625` fortress states (`71,013,793` transitions) |
 
----
+Relative to the [baseline](data/Baseline-Supply-Bounds.csv), the global lower bound rose by `55.44×` and the upper fell by `46.09%` (`102.83×` global gap collapse). [Check the arithmetic](data/verify_master_csv.py) with assertions enabled. The paused 32-man quiet-clock (`t25`) and pawnless six-man rook/queen (`t49`) tracks remain strictly excluded.
 
-## How to Reproduce & Verify
+The six-man subtotal combines `140` earlier inventories with [154 additions](reports/t16_six_piece.md) and [36 more](reports/t37_six_piece_kb2.md). The [depth analysis](reports/t33_exact_depth.md) and [capture-budget defense](reports/t34_four_captures.md) use their own definitions of depth and safety. The [supply table](data/Updated-Supply-Bounds-Master.csv) gives exact per-winner counts of `0`, `580`, `711,326`, and `278,509,456` for two through five men respectively; at 32 men the upper/lower ratio narrows by `1.56 × 10⁹×`.
 
-All core proofs and datasets can be independently verified from this repository:
-
-### 1. Build & Audit the Lean 4 Formal Proofs (`Lean 4.37.1`, zero Mathlib, ~6 seconds)
-
-```bash
-cd lean-checkmate
-lake clean && lake build
-lake env lean Checkmate/AxiomCheck.lean
-```
-
-Verifies all `15` `.lean` files (`13,655` lines, `292` audited declarations) compile with `0` errors, `0` warnings, `0` `sorry`, `0` `native_decide`, and `0` custom axioms.
-
-### 2. Verify Master Global Checkmate Bounds (Python 3, `< 1s`, run without `-O`)
-
-```bash
-python3 data/verify_master_csv.py
-```
-
-### 3. Cross-Check Opening-Cage & Knight-Starved Exit Witnesses (`python-chess==2.0.0`, run without `-O`)
-
-```bash
-python3 tracks/universal_wb/p1_extended_cage/cross_check_python.py
-python3 tracks/universal_wb/p2_exit_splicing/cross_check_python.py
-python3 tracks/universal_wb/p3_starved_door6/p3_python_verify.py
-```
-
-### 4. Inspect & Re-Verify the Complete `960 / 960` Chess960 Classification
-
-- Full classification table and all `899` dual-verified witnesses: [`chess960_classification.json`](tracks/universal_wb/p4_vampire_and_960/chess960_classification.json) and [`chess960_witnesses.txt`](tracks/universal_wb/p4_vampire_and_960/chess960_witnesses.txt).
-- Verifier sources: [`verify_and_classify_960.py`](tracks/universal_wb/p4_vampire_and_960/verify_and_classify_960.py) (`python-chess==2.0.0`, run without `-O`; set `OUT_DIR` to a local output path) and [`clean_chess960_verify.cpp`](tracks/universal_wb/p4_vampire_and_960/clean_chess960_verify.cpp) (point its `#include` to [`clean-room/clean_chess.hpp`](clean-room/clean_chess.hpp) and compile with `clang++ -std=c++20 -O3 -UNDEBUG`).
-
-### 5. Reconstruct the Global Upper Bound (`24,000` 7-Prime Chinese Remainder Theorem Exact Integers, `< 1s`)
-
-```bash
-python3 tracks/t09_upper_bound/reconstruct_hybrid.py \
-  --q0-1d tracks/t09_upper_bound/q0_1d_pin \
-  --s32-1d tracks/t09_upper_bound/s32_1d_pin \
-  --s8-2d tracks/t09_upper_bound/s8_2d_pin \
-  --pin1 tracks/t09_upper_bound/super_pin_ord1.out \
-  --pin3 tracks/t09_upper_bound/super_pin_ord3.out \
-  --supply data/Baseline-Supply-Bounds.csv
-```
-
-### 6. Compile & Run the Zero-Dependency Clean-Room C++20 Engine Calibration (`627.9M` Perft Nodes)
-
-```bash
-clang++ -std=c++20 -O3 -UNDEBUG clean-room/test_perft.cpp -o /tmp/test_perft
-/tmp/test_perft
-```
-
-*(Requires only a C++20 compiler, zero third-party libraries. If you also have a copy of the upstream baseline archive, its standalone `check.py` script validates the unmodified baseline tables.)*
+Earlier high-material work also supplies reusable reductions and witnesses ([`t53_qc_t35.md`](reports/t53_qc_t35.md), [`t62_qc_t51.md`](reports/t62_qc_t51.md), [`qc_p5_domino_stage4.md`](reports/universal_wb/qc_p5_domino_stage4.md), [`t19_pairing_29p.md`](reports/t19_pairing_29p.md)). None of those layout reductions certifies exact-rights pairing at 30 or 31 men; see [UNIVERSAL_WB_THEOREM.md](UNIVERSAL_WB_THEOREM.md).
 
 ---
 
-## Repository Map
+## Unified Lean 4.37.1 formal verification (`A06` + `P4-Lean`)
 
-- [`README.md`](README.md): First-principles overview, main theorems, verification breakdown, and reproduction guide
-- [`UNIVERSAL_WB_THEOREM.md`](UNIVERSAL_WB_THEOREM.md): Complete technical synthesis of Universal White = Black symmetry, FIDE draw lifting, and Chess960 phase mapping
-- [`MASTER_EXECUTIVE_REPORT.md`](MASTER_EXECUTIVE_REPORT.md): Full technical report covering every theorem, census, bound, and independent audit verdict
-- [`lean-checkmate/`](lean-checkmate/): Pure-core Lean 4.37.1 formalization (`15` `.lean` files, `13,655` lines, `292` declarations, zero Mathlib)
-  - [`Checkmate/CageExitCutset.lean`](lean-checkmate/Checkmate/CageExitCutset.lean): Master Opening-Cage Exit Cutset reduction, involution bijection, and Chess960 `#746` separation proof
-  - [`Checkmate/FideEpochVacuity.lean`](lean-checkmate/Checkmate/FideEpochVacuity.lean): FIDE fivefold-repetition vacuity and post-reset 75-move mirror symmetry
-  - [`Checkmate/AxiomCheck.lean`](lean-checkmate/Checkmate/AxiomCheck.lean): Automated kernel axiom check across all `292` audited declarations
-- [`clean-room/`](clean-room/): Zero-dependency C++20 FIDE chess engine ([`clean_chess.hpp`](clean-room/clean_chess.hpp)) and perft calibration suite ([`test_perft.cpp`](clean-room/test_perft.cpp))
-- [`data/`](data/): Arbitrary-precision bounds tables ([`Updated-Supply-Bounds-Master.csv`](data/Updated-Supply-Bounds-Master.csv), [`Baseline-Supply-Bounds.csv`](data/Baseline-Supply-Bounds.csv)) and standalone exact verifier ([`verify_master_csv.py`](data/verify_master_csv.py))
-- [`reports/`](reports/): Complete mathematical manuscripts, literature review ([`prior_art.md`](reports/prior_art.md)), opening-cage and Chess960 reports ([`reports/universal_wb/`](reports/universal_wb/)), pure-math manuscripts and referee reports ([`reports/math_pincer/`](reports/math_pincer/)), and independent audit reports
-- [`tracks/`](tracks/): Reproducible C++20 and Python source code, witness files, and SHA-256 checksums across all campaigns (including [`tracks/universal_wb/`](tracks/universal_wb/))
+The unified pure-core Lean 4 library (`lean-checkmate/`, Lean `4.37.1`, Lake `5.0.0`, zero Mathlib or external dependencies) contains **23 `.lean` files** (**21** substantive library modules + [`Checkmate.lean`](lean-checkmate/Checkmate.lean) + [`Checkmate/AxiomCheck.lean`](lean-checkmate/Checkmate/AxiomCheck.lean)) totaling **41,531 lines** (**40,225** library lines), **1,584** source theorems (**1,197** public), and **2,133** kernel theorems (**1,184** zero-axiom).
+
+* **Cold unified build (`lake clean && lake build`):** `EXIT=0`, **47 jobs**, **52s**, **0 errors**, **0 warnings**, **0 forbidden tokens** (`sorry`, `admit`, `axiom`, `native_decide`, `unsafe`, `implemented_by`, `extern`, `partial`, `ofReduceBool`, `trustCompiler`, `set_option`).
+* **Exhaustive axiom verification:** **`1,232 / 1,232`** `#print axioms` checks in [`Checkmate/AxiomCheck.lean`](lean-checkmate/Checkmate/AxiomCheck.lean) (`EXIT=0`, `404` zero-axiom, `388` `[propext]`, `183` `[propext, Quot.sound]`, `257` standard classical) and full `Lean.collectAxioms` across all 22 compiled modules confirm **0 non-standard axioms** and **0 `Classical.choice`** across all **7 choice-free modules** (`Chess/Basic`, `Chess/Attacks`, `Chess/Rules`, `FideValueVacuity`, `VampireParity`, `VampireInvolutionTower`, `Chess960Parity`) **and** all authored Part 8 declarations in [`InvariantDefense.lean`](lean-checkmate/Checkmate/InvariantDefense.lean) after `A09` §7 repairs. See [`reports/phase4/p4_lean_final_verification.md`](reports/phase4/p4_lean_final_verification.md) and [`reports/phase3/a06_astra_lean4_full_audit.md`](reports/phase3/a06_astra_lean4_full_audit.md).
+* **Exact scope discipline:**
+  * [`Chess/Rules.lean`](lean-checkmate/Checkmate/Chess/Rules.lean#L3272): concrete 8×8 move generation (`20`/`400` perft by `rfl`), mirror laws, Fool's Mate witness, and `k`-fold repetition vacuity (`k ≥ 2`). Cutset pairing requires discharging every exit hypothesis externally.
+  * [`VampireParity.lean`](lean-checkmate/Checkmate/VampireParity.lean#L620) & [`VampireInvolutionTower.lean`](lean-checkmate/Checkmate/VampireInvolutionTower.lean#L8120): turn-flipping parity laws and odd parity of the explicit `C0ReachModel` (connecting the model to all reachable chess states is external).
+  * [`Chess960Parity.lean`](lean-checkmate/Checkmate/Chess960Parity.lean#L2921): verifies `M_VAMP_30`, `M_B_VAMP_30`, the 38-ply projected mirror, and all 108 Class-S 13-ply turn reversals; retrograde exclusions and `#65` enumeration are external.
+  * [`FideValueVacuity.lean`](lean-checkmate/Checkmate/FideValueVacuity.lean#L1819) & [`InvariantDefense.lean`](lean-checkmate/Checkmate/InvariantDefense.lean#L1131): abstract `EpochGame` value contraction (with explicit counterexample foils) and repaired Part 8 finite fortress safety (strictly-prior history convention, `SeededFortress`, and zero-axiom blunder witness `miniKQvsKRP_bad_policy_loses`).
+
+---
+
+## Reading the evidence & revision record
+
+Start with the two complete games in [VAMPIRE_PARITY_REPORT.md](VAMPIRE_PARITY_REPORT.md), the authoritative Phase-3 audit reports in [`reports/phase3/`](reports/phase3/a10_astra_master_publication_blueprint.md), and the Lean verification ledger in [`reports/phase4/p4_lean_final_verification.md`](reports/phase4/p4_lean_final_verification.md). Key reproducers and data exports are staged under [`tracks/phase2/`](tracks/phase2/p2_01/p2_01_dual_verify_python.py), [`data/phase3/`](data/phase3/a07_16clan_master_exact.tsv), and [`certificates/`](certificates/README.md) (including [`cr_c0w1_bfs.cpp`](tracks/phase2/p2_12/cr_c0w1_bfs.cpp), [`p2_13_audit_prize_a.cpp`](tracks/phase2/p2_13/p2_13_audit_prize_a.cpp), and [`chess960_classification.json`](tracks/universal_wb/p4_vampire_and_960/chess960_classification.json)).
+
+| Retired statement `[X]` | Decisive refutation |
+|---|---|
+| Every standard mate pairs with castling flags intact (`E₃`) | `M_VAMP_30` (29-ply `Kkq`) and `M_B_VAMP_30` (28-ply `KQk`) preserve the opening tempo obstruction through mate (`V1`, `A04`). |
+| The outer-pawn switch `Ψ = τ ∘ T_*` balances all full-state checkmate vampires | Refuted by `Ra2` locks and free-switch geometric routing (`G5`, `G6a`, `G6f`): complete `E31` is `15,170 W` vs `15,167 B` (`Δ = +3`, ODD) and locked `GX` is `3,017 W` vs `2,914 B` (`Δ = +103`, ODD) (`A04`). |
+| The original 2,064-frame cage (`P1–P3`) and `F4`/`M11` settle all histories | Omitted `f2×g3×h4` / `f7×g6×h5` origins (`2,064 → 2,432`), check-exposing knight moves (`+3.19M` Part B boards), `P2-11` `B01–B14`, and raw `S_8^b` clock/repetition collisions (`F2`, `F3`, `A05`, `A07`, `A10`). |
+| `P2-03` proves global exterior completeness for `cr = 0` & `V_{board+stm}` | `Program 1` sampled `<0.0005%` of `56.12B` boundary edges; `94` constructor failures, castling-corridor attacks, and `V6 §4.4` same-turn reflection counterexample (`A03`). |
+| `V5` has `19,648` vampires, `V7` records are automatically reachable, and naive `J`-fixed-point parity holds in Chess960 | `10,656` knight-underpromotion games remove `6,384` false `V5` vampires (`A07`, `A02`); `V7` loses `41,739` GoEs + `57,032` paired states (`A07`); `J` fails on `16` Chess960 arrays (`A08`). |
+| Every Chess960 array satisfies `W = B` in every layer | `#65 BNNBRKQR` & `#891 RQKRBNNB` have `W − B = −16` across the entire `(32,16)` layer (`A08`). |
+
+| Open question `[O]` | What would settle it |
+|---|---|
+| Universal standard board-only pairing `W(n,p) = B(n,p)` | Close the 4 surgical micro-gaps in [`A05`](reports/phase3/a05_astra_board_only_wb_audit.md) §10 (Case A castling-free coverage, non-castle/checked Tier-1 exits, post-cut owed-bit worklist, and diagnostic residuals). |
+| Global full-state mate balance `W_{V_leg}(31,16) ≠ B_{V_leg}(31,16)` | Close the complements `R_{31}` and `R_{15}` outside `E31` and locked `GX` (`A04` §10). |
+| Global parity of `V_{0,leg}`, `V_{0,FEN}`, `V_{board+stm}`, and all-16-clan `V_leg` | Prove global exterior completeness beyond the `cr = 0` cage (`A03`) and close the remaining Tier-1/Tier-2 clans beyond `Kk` and `Qq` (`A01`, `A02`, `A07`). |
+| Official FIDE (`V_full`) castling-allowed `W = B` | Construct clock- and repetition-safe prefixes/suffixes without relying on raw `S_8^b` stripping (`A05` §3, `A10`). |
+| Global maximality of the `484` non-`S₀` Chess960 arrays | Discharge external boundary/re-entry obligations beyond the conservative cage `D(A)` (`A08` §6). |
+| Exact global checkmate count | Close the `5.06 × 10¹¹×` gap between independent per-winner lower and upper bounds. |
+
+The vampire question follows Andrew Buchanan and Miguel Ambrona, with the parity challenge brought to our attention by Elliot Glazer. The depth and enumeration work builds on earlier game-length constructions, upper bounds, and the upstream census archive. See [prior work](reports/prior_art.md) for attribution.

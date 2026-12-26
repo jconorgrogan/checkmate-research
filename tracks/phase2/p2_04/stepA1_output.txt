@@ -1,0 +1,114 @@
+=== P2-04 STEP A1: EXACT KQkq (cr = 15) CORE + POCKETS + V_FEN VERIFIER ===
+[SELF-TEST PASS] O(1) Static & D_comb formulas match brute-force on 51 stratified KQkq frames (0 diff)!
+
+================ PART 1: EXACT R1|_{KQkq} (30,976 Frames, 0.95s) ================
+  Static Phi=0 (W / B / Tot)     : 263394496 / 263394496 / 526788992
+  Double-Check (W / B / Tot)     : 166272 / 166272 / 332544
+  Class-3 Audited / MaxNodes     : 6352112 / 333
+  Class-3 Unreach CF (W / B / T) : 177648 / 177592 / 355240 (indeg0=325352, depth>=2=29888)
+  Class-3 Unreach 1C (W / B / T) : 17056 / 16608 / 33664
+  EXACT REACHABLE R1|_{KQkq}     : 526067544 (mod2=0) | WTM=263033520, BTM=263034024, W-B=-504
+  D_comb (W / B / Tot)           : 1250719584 / 1250719584 / 2501439168
+  D_unreach^{no-chk} (W / B / T) : 732520 / 732368 / 1464888
+  EXACT U_FEN^{raw-EP}(R1|KQkq)  : 2499974280 (mod2=0) | from_WTM=1249987064, from_BTM=1249987216
+  EXACT |A_+(R1|KQkq)|           : 836056 (W-moved=417944, B-moved=418112) | Thm3 ph*=(418112,417944) | A_-=0
+  EXACT (|U_FEN|-|U_leg|)_{R1}   : 2500810336 (mod2=0)
+
+  -- By (k_W, k_B) --
+    (0,0): Tot=6400 (mod2=0) W=3200 B=3200 W-B=0
+    (0,1): Tot=189056 (mod2=0) W=97280 B=91776 W-B=5504
+    (0,2): Tot=1584240 (mod2=0) W=883200 B=701040 W-B=182160
+    (1,0): Tot=189056 (mod2=0) W=91776 B=97280 W-B=-5504
+    (1,1): Tot=5497472 (mod2=0) W=2748736 B=2748736 W-B=0
+    (1,2): Tot=48657444 (mod2=0) W=24756208 B=23901236 W-B=854972
+    (2,0): Tot=1584624 (mod2=0) W=701168 B=883456 W-B=-182288
+    (2,1): Tot=48657484 (mod2=0) W=23901084 B=24756400 W-B=-855316
+    (2,2): Tot=419701768 (mod2=0) W=209850868 B=209850900 W-B=-32
+
+  -- By Piece Count n --
+    n=24: Tot=400 (mod2=0) W=200 B=200 W-B=0
+    n=25: Tot=26512 (mod2=0) W=13256 B=13256 W-B=0
+    n=26: Tot=701660 (mod2=0) W=350826 B=350834 W-B=-8
+    n=27: Tot=9559836 (mod2=0) W=4779889 B=4779947 W-B=-58
+    n=28: Tot=62145055 (mod2=1) W=31072455 B=31072600 W-B=-145
+    n=29: Tot=155105391 (mod2=1) W=77552611 B=77552780 W-B=-169
+    n=30: Tot=179451003 (mod2=1) W=89725453 B=89725550 W-B=-97
+    n=31: Tot=98341841 (mod2=1) W=49170908 B=49170933 W-B=-25
+    n=32: Tot=20735846 (mod2=0) W=10367922 B=10367924 W-B=-2
+
+  -- By Dead Sliders |D| --
+    |D|=0: Tot=26358691 (mod2=1) W=13179332 B=13179359
+    |D|=1: Tot=117682401 (mod2=1) W=58841142 B=58841259
+    |D|=2: Tot=196453201 (mod2=1) W=98226506 B=98226695
+    |D|=3: Tot=145351179 (mod2=1) W=72675522 B=72675657
+    |D|=4: Tot=40222072 (mod2=0) W=20111018 B=20111054
+[VERIFIED] Bit-for-bit match with V4 (526,067,544) & V8 (raw_ep=2,499,974,280, A_+=836,056)!
+
+================ PART 2: EXACT R2|_{KQkq} (2,048 Frames = 4,096 States) ================
+  EXACT REACHABLE R2|_{KQkq}     : 1408 (WTM=704, BTM=704, Unreach=640, mod2=0)
+  By Family (W1/W2/B1/B2)        : 352 / 352 / 352 / 352
+  By n (23..27)                  : 23=88, 24=352, 25=528, 26=352, 27=88
+  EXACT EP on R2|_{KQkq}         : raw_EP=7424 (eff_EP=1024, ph_EP=6400)
+  EXACT |A_+(R2|KQkq)|           : 256 (Thm3 ph*=256, A_-=0)
+  EXACT (|U_FEN|-|U_leg|)_{R2}   : 6656 (mod2=0)
+
+================ PART 3: EXACT Π|_{KQkq} (ALL 6 V7 POCKETS + FULL RETRO AUDIT!) ================
+  Fam1_X3b_EP        | Tot=1024     (mod2=0) | W=512     B=512     | raw_EP_out=6144     (eff=0) | v7_1ply_ghost_diff=0
+      B1_ep                  : 512      (mod2=0, raw_EP=3072)
+      B2_ep                  : 512      (mod2=0, raw_EP=3072)
+  Fam2_X5b_Starve    | Tot=256      (mod2=0) | W=128     B=128     | raw_EP_out=1536     (eff=0) | v7_1ply_ghost_diff=0
+      W1_x5b                 : 128      (mod2=0, raw_EP=768)
+      W2_x5b                 : 128      (mod2=0, raw_EP=768)
+  Fam3_X3ac_Dead     | Tot=373736   (mod2=0) | W=186649  B=187087  | raw_EP_out=1525881  (eff=0) | v7_1ply_ghost_diff=8776
+      Reg2_D0_c7c6           : 128      (mod2=0, raw_EP=768)
+      Reg2_D0_e7e6           : 96       (mod2=0, raw_EP=576)
+      Reg2_D0_g7g6           : 192      (mod2=0, raw_EP=1152)
+      Reg2_D1_c5c6           : 48       (mod2=0, raw_EP=240)
+      Reg2_D1_d5d6           : 80       (mod2=0, raw_EP=400)
+      Reg2_D2_W1             : 128      (mod2=0, raw_EP=768)
+      Reg2_D2_W2             : 64       (mod2=0, raw_EP=384)
+      X3a_c7c6_bn0           : 94664    (mod2=0, raw_EP=378996)
+      X3a_c7c6_bn1           : 44184    (mod2=0, raw_EP=182202)
+      X3a_c7c6_bn2           : 3708     (mod2=0, raw_EP=19450)
+      X3a_e7e6_bn0           : 48708    (mod2=0, raw_EP=195338)
+      X3a_e7e6_bn1           : 22882    (mod2=0, raw_EP=94310)
+      X3a_e7e6_bn2           : 2458     (mod2=0, raw_EP=12633)
+      X3a_g7g6_bn0           : 94664    (mod2=0, raw_EP=378996)
+      X3a_g7g6_bn1           : 43000    (mod2=0, raw_EP=176330)
+      X3a_g7g6_bn2           : 3628     (mod2=0, raw_EP=18994)
+      X3c_c7b6_bn0           : 5584     (mod2=0, raw_EP=23720)
+      X3c_c7b6_bn1           : 1840     (mod2=0, raw_EP=7808)
+      X3c_c7b6_bn2           : 32       (mod2=0, raw_EP=152)
+      X3c_e7f6_bn1           : 32       (mod2=0, raw_EP=152)
+      X3c_g7f6_bn1           : 128      (mod2=0, raw_EP=640)
+      X3c_g7f6_bn2           : 32       (mod2=0, raw_EP=192)
+      X3c_g7h6_bn0           : 5584     (mod2=0, raw_EP=23720)
+      X3c_g7h6_bn1           : 1840     (mod2=0, raw_EP=7808)
+      X3c_g7h6_bn2           : 32       (mod2=0, raw_EP=152)
+  Fam4_X10a_CHK      | Tot=40976    (mod2=0) | W=20488   B=20488   | raw_EP_out=87248    (eff=0) | v7_1ply_ghost_diff=0
+      D0_d6_bn0              : 9216     (mod2=0, raw_EP=0)
+      D0_d6_bn1              : 2400     (mod2=0, raw_EP=0)
+      D0_f6_bn0              : 9216     (mod2=0, raw_EP=0)
+      D0_f6_bn1              : 2400     (mod2=0, raw_EP=0)
+      D1_c7xd6_bn0           : 4672     (mod2=0, raw_EP=22080)
+      D1_c7xd6_bn1           : 1216     (mod2=0, raw_EP=6864)
+      D1_e7xd6_bn0           : 2368     (mod2=0, raw_EP=11200)
+      D1_e7xd6_bn1           : 616      (mod2=0, raw_EP=3480)
+      D1_e7xf6_bn0           : 2368     (mod2=0, raw_EP=11200)
+      D1_e7xf6_bn1           : 616      (mod2=0, raw_EP=3480)
+      D1_g7xf6_bn0           : 4672     (mod2=0, raw_EP=22080)
+      D1_g7xf6_bn1           : 1216     (mod2=0, raw_EP=6864)
+  Fam5_X10c_CHK      | Tot=26668    (mod2=0) | W=13306   B=13362   | raw_EP_out=49158    (eff=0) | v7_1ply_ghost_diff=192
+      TypeA_D0_bn0           : 11328    (mod2=0, raw_EP=0)
+      TypeA_D0_bn1           : 3728     (mod2=0, raw_EP=0)
+      TypeA_D0_bn2           : 64       (mod2=0, raw_EP=0)
+      TypeA_D1_e7xf6_bn0     : 2912     (mod2=0, raw_EP=12400)
+      TypeA_D1_e7xf6_bn1     : 956      (mod2=0, raw_EP=4066)
+      TypeA_D1_e7xf6_bn2     : 16       (mod2=0, raw_EP=76)
+      TypeA_D1_g7xf6_bn0     : 5744     (mod2=0, raw_EP=24440)
+      TypeA_D1_g7xf6_bn1     : 1888     (mod2=0, raw_EP=8024)
+      TypeA_D1_g7xf6_bn2     : 32       (mod2=0, raw_EP=152)
+  Fam6_B36_Seal      | Tot=0        (mod2=0) | W=0       B=0       | raw_EP_out=0        (eff=0) | v7_1ply_ghost_diff=0
+  ------------------------------------------------------------------------------------
+  TOTAL Π|_{KQkq} (ALL 6, incl Fam1)   : 442660 (mod2=0) | WTM=221083, BTM=221577
+  TOTAL Π|_{KQkq} (NON-EP, Fam2..Fam6) : 441636 (mod2=0) | raw_EP_out=1663823 (mod2=1)

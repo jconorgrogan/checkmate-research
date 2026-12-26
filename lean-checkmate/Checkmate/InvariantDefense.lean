@@ -91,8 +91,7 @@ def IsDefeat (T : Nat) (s : G.CState) : Prop :=
 theorem not_isDefeat_of_drawExit {T : Nat} {s : G.CState}
     (h : G.IsDrawExit T s) : ¬ G.IsDefeat T s := by
   intro ⟨hgt, _⟩
-  unfold IsDrawExit at h
-  omega
+  exact Nat.not_lt_of_ge h hgt
 
 theorem not_isDefeat_of_defStep {T : Nat} {s s' : G.CState}
     (h : G.DefStep s s') : ¬ G.IsDefeat T s :=
@@ -749,6 +748,675 @@ theorem toySafety_infinite_horizon_demo :
   exact opening_plus_abstractBFS_infinite_horizon_def toyBFS hopen
 
 end NonVacuityWitness
+
+/-!
+### Part 8. Conditional fortress safety for an abstract alternating game
+
+The caller supplies the two step relations, defeat predicate, closed safe exits,
+and clock resets. A `ClosedFortressCert` excludes every finite winning path
+(and every history-dependent attacker strategy) against its policy from any
+certified member state; explicit non-empty seed membership is carried separately
+(e.g., via `SeededFortress`).
+
+The guarded predicates `FideAttackerWins` and `FideAttackerWinsDef` impose
+mandatory cutoffs on non-mating arrivals using one unified strictly-prior
+history convention (`hist` lists strictly prior states newest-first, excluding
+the current state; `FideAttackerWins` assumes the attacker root is live, while
+`FideAttackerWinsDef` checks cutoffs on arrival at the defender root and records
+it before continuing). Erasing these guards preserves a winning path; the
+`(100, 3)` and `(150, 5)` clauses in `closedFortress_master_fide_safety` are
+parameter settings. Optional draw-claim protocols, initial-history legality, and
+formal links to `FideEpochVacuity`, `FideValueVacuity`, or `Checkmate.Chess.Rules`
+are outside this module.
+
+The executable example `miniKQvsKRP` is an abstract 7-vertex graph (not actual
+chess positions) with a certified safe policy (`miniKQvsKRP_cert_valid`,
+`miniKQvsKRP_master_safety`) and a legal two-ply blunder witness
+(`miniKQvsKRP_bad_policy_loses`). Full-board move generation, seed membership,
+and exported JSON fortress certificates require separate validation.
+
+All explicitly authored Part 8 declarations and theorems (including
+`SafetyGame.toDefeatFortressGame`) use zero axioms; compiler-generated `mk.injEq`
+theorems use `propext`, and earlier Parts 1–7 use standard Lean axioms.
+-/
+
+section FideFortressCertificate
+
+/-- General two-player alternating chess-like game with an abstract atomic safe-exit
+    predicate `IsSafeExit` (e.g., `WhiteCheckmated ∨ Stalemate ∨ WhiteBareKing`)
+    and a quiet-clock reset predicate `isReset` (pawn move or capture). -/
+structure FortressGame where
+  State : Type
+  AttStep : State → State → Prop
+  DefStep : State → State → Prop
+  isDefCheckmated : State → Prop
+  IsSafeExit : State → Prop
+  isReset : State → State → Bool
+  safeExit_not_checkmated : ∀ {s}, IsSafeExit s → ¬ isDefCheckmated s
+  safeExit_att_closed : ∀ {s s'}, IsSafeExit s → AttStep s s' → IsSafeExit s'
+  safeExit_def_closed : ∀ {s s'}, IsSafeExit s → DefStep s s' → IsSafeExit s'
+  defStep_not_checkmated : ∀ {s s'}, DefStep s s' → ¬ isDefCheckmated s
+
+/-- Exact clean embedding of Wave-3 capture-budget `SafetyGame` at threshold `T` into
+    `FortressGame` (`IsSafeExit := IsDrawExit T`, defeat := `IsDefeat T`, reset iff piece count drops),
+    so `IsDrawExit T` unconditionally excludes defeat with zero extra hypotheses! -/
+def SafetyGame.toDefeatFortressGame (G : SafetyGame) (T : Nat) : FortressGame where
+  State := G.CState
+  AttStep := G.AttStep
+  DefStep := G.DefStep
+  isDefCheckmated := G.IsDefeat T
+  IsSafeExit := G.IsDrawExit T
+  isReset := fun s s' => decide (G.pieces s' < G.pieces s)
+  safeExit_not_checkmated := fun h => G.not_isDefeat_of_drawExit h
+  safeExit_att_closed := fun h hstep => G.drawExit_att_closed h hstep
+  safeExit_def_closed := fun h hstep => G.drawExit_def_closed h hstep
+  defStep_not_checkmated := fun h => G.not_isDefeat_of_defStep h
+
+/-- **Co-Inductive Closed Defensive Fortress Certificate `(S_att, S_def, π)`:**
+    Abstract closure obligations. The correspondence to any chess verifier is external.
+    - `no_defeat_att` / `no_defeat_def`: no state in `S_att ∪ S_def` is Defender-checkmated;
+    - `att_closed`: from every `s ∈ S_att` and EVERY legal Attacker move `s → s₁`,
+      `s₁` either hits `IsSafeExit` or lies in `S_def`;
+    - `def_closed`: from every `s ∈ S_def`, the explicit defensive move `π s = some s₂`
+      is legal (`DefStep s s₂`) and lands in `IsSafeExit ∨ S_att`. -/
+structure ClosedFortressCert (G : FortressGame) where
+  S_att : G.State → Prop
+  S_def : G.State → Prop
+  π : G.State → Option G.State
+  no_defeat_att : ∀ {s}, S_att s → ¬ G.isDefCheckmated s
+  no_defeat_def : ∀ {s}, S_def s → ¬ G.isDefCheckmated s
+  att_closed : ∀ {s s₁}, S_att s → G.AttStep s s₁ → G.IsSafeExit s₁ ∨ S_def s₁
+  def_closed : ∀ {s}, S_def s →
+    ∃ s₂, π s = some s₂ ∧ G.DefStep s s₂ ∧ (G.IsSafeExit s₂ ∨ S_att s₂)
+
+/-- Non-vacuous wrapper pairing a `ClosedFortressCert` with an explicit non-empty
+    seed list covered by `cert.S_att`. -/
+structure SeededFortress (G : FortressGame) where
+  cert : ClosedFortressCert G
+  seeds : List G.State
+  nonempty : seeds ≠ []
+  covered : ∀ s, s ∈ seeds → cert.S_att s
+
+/-!
+#### Part 8A: Infinite-Horizon Safety & Universal Negation of Attacker Winning Strategies
+-/
+
+/-- Game-theoretic `k`-round safety from an Attacker-to-move state `s` in `FortressGame`. -/
+def FortressSafeFromAtt (G : FortressGame) : Nat → G.State → Prop
+  | 0, _ => True
+  | k + 1, s =>
+      ∀ s₁, G.AttStep s s₁ →
+        G.IsSafeExit s₁ ∨
+        (¬ G.isDefCheckmated s₁ ∧ ∃ s₂, G.DefStep s₁ s₂ ∧
+          (G.IsSafeExit s₂ ∨ FortressSafeFromAtt G k s₂))
+
+/-- Game-theoretic safety from a Defender-to-move state `s` for `k` subsequent rounds. -/
+def FortressSafeFromDef (G : FortressGame) (k : Nat) (s : G.State) : Prop :=
+  G.IsSafeExit s ∨
+  (¬ G.isDefCheckmated s ∧ ∃ s₂, G.DefStep s s₂ ∧
+    (G.IsSafeExit s₂ ∨ FortressSafeFromAtt G k s₂))
+
+def FortressInfiniteHorizonSafeAtt (G : FortressGame) (s : G.State) : Prop :=
+  ∀ k : Nat, FortressSafeFromAtt G k s
+
+def FortressInfiniteHorizonSafeDef (G : FortressGame) (s : G.State) : Prop :=
+  ∀ k : Nat, FortressSafeFromDef G k s
+
+/-- Attacker can defeat Defender's explicit policy `π` within `k` rounds in infinite-horizon
+    clock-free chess starting from an **Attacker-to-move** state `s`. -/
+def FortressAttackerWinsInf (G : FortressGame) (π : G.State → Option G.State) :
+    Nat → G.State → Prop
+  | 0, _ => False
+  | k + 1, s =>
+      ∃ s₁, G.AttStep s s₁ ∧ ¬ G.IsSafeExit s₁ ∧
+        (G.isDefCheckmated s₁ ∨
+          match π s₁ with
+          | none => True
+          | some s₂ =>
+              ¬ G.DefStep s₁ s₂ ∨
+              (¬ G.IsSafeExit s₂ ∧ FortressAttackerWinsInf G π k s₂))
+
+/-- Attacker can defeat Defender's explicit policy `π` within `k` subsequent rounds
+    starting from a **Defender-to-move** state `s`. -/
+def FortressAttackerWinsInfDef (G : FortressGame) (π : G.State → Option G.State)
+    (k : Nat) (s : G.State) : Prop :=
+  ¬ G.IsSafeExit s ∧
+  (G.isDefCheckmated s ∨
+    match π s with
+    | none => True
+    | some s₂ =>
+        ¬ G.DefStep s s₂ ∨
+        (¬ G.IsSafeExit s₂ ∧ FortressAttackerWinsInf G π k s₂))
+
+/-- Arbitrary history-dependent Attacker strategy `τ` forces victory against `π`
+    within `k` rounds from `(hist, s)`. -/
+def AttackerStrategyWinsInf (G : FortressGame)
+    (τ : List G.State → G.State → Option G.State)
+    (π : G.State → Option G.State) : Nat → List G.State → G.State → Prop
+  | 0, _, _ => False
+  | k + 1, hist, s =>
+      match τ hist s with
+      | none => False
+      | some s₁ =>
+          G.AttStep s s₁ ∧ ¬ G.IsSafeExit s₁ ∧
+          (G.isDefCheckmated s₁ ∨
+            match π s₁ with
+            | none => True
+            | some s₂ =>
+                ¬ G.DefStep s₁ s₂ ∨
+                (¬ G.IsSafeExit s₂ ∧ AttackerStrategyWinsInf G τ π k (s₂ :: s₁ :: hist) s₂))
+
+/-- Any winning history-dependent Attacker strategy `τ` induces `FortressAttackerWinsInf`. -/
+theorem attackerStrategyWinsInf_imp_winsInf {G : FortressGame}
+    {τ : List G.State → G.State → Option G.State}
+    {π : G.State → Option G.State} :
+    ∀ (k : Nat) (hist : List G.State) {s : G.State},
+      AttackerStrategyWinsInf G τ π k hist s → FortressAttackerWinsInf G π k s
+  | 0, _, _, h => h
+  | k + 1, hist, s, h => by
+    unfold AttackerStrategyWinsInf at h
+    cases hτ : τ hist s with
+    | none => rw [hτ] at h; exact False.elim h
+    | some s₁ =>
+      rw [hτ] at h
+      rcases h with ⟨hstep, hnex₁, hbad⟩
+      refine ⟨s₁, hstep, hnex₁, ?_⟩
+      rcases hbad with hmate | hbad₂
+      · exact Or.inl hmate
+      · right
+        cases hπ : π s₁ with
+        | none => trivial
+        | some s₂ =>
+          rw [hπ] at hbad₂
+          rcases hbad₂ with hndef | ⟨hnex₂, hwin₂⟩
+          · exact Or.inl hndef
+          · exact Or.inr ⟨hnex₂, attackerStrategyWinsInf_imp_winsInf k (s₂ :: s₁ :: hist) hwin₂⟩
+
+/-- **Theorem 8.1A (Infinite-Horizon Policy Soundness — `S_att`, Zero `Classical.choice`):**
+    From every `s ∈ C.S_att`, Attacker CANNOT defeat `C.π` at ANY finite horizon `k : Nat`. -/
+theorem closedFortress_no_attacker_win_inf {G : FortressGame} (C : ClosedFortressCert G) :
+    ∀ (k : Nat) {s : G.State}, C.S_att s → ¬ FortressAttackerWinsInf G C.π k s
+  | 0, _, _, h => h
+  | k + 1, s, hs, ⟨s₁, hstep, hnex₁, hbad⟩ => by
+    rcases C.att_closed hs hstep with hex₁ | hs₁
+    · exact hnex₁ hex₁
+    · rcases C.def_closed hs₁ with ⟨s₂, hpol, hdef, hnext⟩
+      rcases hbad with hmate | hbad₂
+      · exact C.no_defeat_def hs₁ hmate
+      · rw [hpol] at hbad₂
+        rcases hbad₂ with hndef | ⟨hnex₂, hwin₂⟩
+        · exact hndef hdef
+        · rcases hnext with hex₂ | hs₂
+          · exact hnex₂ hex₂
+          · exact closedFortress_no_attacker_win_inf C k hs₂ hwin₂
+
+/-- **Theorem 8.1B (Infinite-Horizon Policy Soundness — `S_def`, Zero `Classical.choice`):**
+    From every `s ∈ C.S_def`, Attacker CANNOT defeat `C.π` at ANY finite horizon `k : Nat`. -/
+theorem closedFortress_no_attacker_win_inf_def {G : FortressGame} (C : ClosedFortressCert G)
+    (k : Nat) {s : G.State} (hs : C.S_def s) :
+    ¬ FortressAttackerWinsInfDef G C.π k s := by
+  rintro ⟨_, hbad⟩
+  rcases C.def_closed hs with ⟨s₂, hpol, hdef, hnext⟩
+  rcases hbad with hmate | hbad₂
+  · exact C.no_defeat_def hs hmate
+  · rw [hpol] at hbad₂
+    rcases hbad₂ with hndef | ⟨hnex₂, hwin₂⟩
+    · exact hndef hdef
+    · rcases hnext with hex₂ | hs₂
+      · exact hnex₂ hex₂
+      · exact closedFortress_no_attacker_win_inf C k hs₂ hwin₂
+
+/-- **Theorem 8.1C (No History-Dependent Attacker Winning Strategy, Zero `Classical.choice`):**
+    From every `s ∈ C.S_att`, NO history-dependent Attacker strategy `τ` can win against `C.π`
+    at ANY finite horizon `k : Nat`. -/
+theorem closedFortress_no_attacker_strategy_inf {G : FortressGame} (C : ClosedFortressCert G)
+    (τ : List G.State → G.State → Option G.State) (hist : List G.State) (k : Nat)
+    {s : G.State} (hs : C.S_att s) :
+    ¬ AttackerStrategyWinsInf G τ C.π k hist s :=
+  fun h => closedFortress_no_attacker_win_inf C k hs (attackerStrategyWinsInf_imp_winsInf k hist h)
+
+/-- **Theorem 8.1D (Game-Theoretic Infinite-Horizon Safety, Zero `Classical.choice`):**
+    Every `s ∈ C.S_att` satisfies `FortressInfiniteHorizonSafeAtt G s` and every
+    `s ∈ C.S_def` satisfies `FortressInfiniteHorizonSafeDef G s`. -/
+theorem closedFortress_infinite_horizon_safe_att {G : FortressGame} (C : ClosedFortressCert G) :
+    ∀ (k : Nat) {s : G.State}, C.S_att s → FortressSafeFromAtt G k s
+  | 0, _, _ => trivial
+  | k + 1, s, hs => by
+    intro s₁ hstep
+    rcases C.att_closed hs hstep with hex₁ | hs₁
+    · exact Or.inl hex₁
+    · rcases C.def_closed hs₁ with ⟨s₂, _, hdef, hnext⟩
+      refine Or.inr ⟨C.no_defeat_def hs₁, s₂, hdef, ?_⟩
+      rcases hnext with hex₂ | hs₂
+      · exact Or.inl hex₂
+      · exact Or.inr (closedFortress_infinite_horizon_safe_att C k hs₂)
+
+theorem closedFortress_infinite_horizon_safe_def {G : FortressGame} (C : ClosedFortressCert G)
+    {s : G.State} (hs : C.S_def s) : FortressInfiniteHorizonSafeDef G s := by
+  intro k
+  rcases C.def_closed hs with ⟨s₂, _, hdef, hnext⟩
+  refine Or.inr ⟨C.no_defeat_def hs, s₂, hdef, ?_⟩
+  rcases hnext with hex₂ | hs₂
+  · exact Or.inl hex₂
+  · exact Or.inr (closedFortress_infinite_horizon_safe_att C k hs₂)
+
+/-!
+#### Part 8B: Mandatory Clock and Repetition Cutoff Guards
+-/
+
+/-- Reset on edges flagged by G.isReset, increment otherwise. -/
+def fideNextClock (G : FortressGame) (clk : Nat) (u v : G.State) : Nat :=
+  if G.isReset u v then 0 else clk + 1
+
+/-- Exact count of occurrences of key `k` in history list `hist` (for `k`-fold repetition). -/
+def countKey {α : Type} (eqb : α → α → Bool) (target : α) : List α → Nat
+  | [] => 0
+  | x :: xs => (if eqb x target then 1 else 0) + countKey eqb target xs
+
+/-- Count a new arrival against prior keys using caller-supplied Boolean equality. -/
+def kFoldTriggered {State Key : Type} (key : State → Key) (eqb : Key → Key → Bool)
+    (r : Nat) (hist : List State) (s : State) : Prop :=
+  r ≤ countKey eqb (key s) (hist.map key) + 1
+
+/-- Bounded win against a fixed policy with mandatory cutoffs on arrival.
+    Uses newest-first strictly-prior history `hist` (excluding current state `s`).
+    The attacker root `s` is assumed live (no initial cutoff check at `s`);
+    defender mate after an attack takes priority over cutoff checks.
+    Missing or illegal policy replies count as failures. -/
+def FideAttackerWins (G : FortressGame) (K : Nat)
+    (repTrig : List G.State → G.State → Prop)
+    (π : G.State → Option G.State) :
+    Nat → List G.State → Nat → G.State → Prop
+  | 0, _, _, _ => False
+  | k + 1, hist, clk, s =>
+      ∃ s₁, G.AttStep s s₁ ∧ ¬ G.IsSafeExit s₁ ∧
+        let clk₁ := fideNextClock G clk s s₁
+        let hist₁ := s :: hist
+        (G.isDefCheckmated s₁ ∨
+          (clk₁ < K ∧ ¬ repTrig hist₁ s₁ ∧
+            match π s₁ with
+            | none => True
+            | some s₂ =>
+                ¬ G.DefStep s₁ s₂ ∨
+                let clk₂ := fideNextClock G clk₁ s₁ s₂
+                let hist₂ := s₁ :: hist₁
+                (¬ G.IsSafeExit s₂ ∧ clk₂ < K ∧ ¬ repTrig hist₂ s₂ ∧
+                  FideAttackerWins G K repTrig π k hist₂ clk₂ s₂)))
+
+/-- Defender-root variant using the same newest-first strictly-prior history
+    convention (`hist` excludes current defender state `s`). Checks cutoffs on
+    arrival at `s` against `hist`, then records `s` into `hist₂ := s :: hist`
+    before checking arrival at `s₂` and recursing to `FideAttackerWins`. -/
+def FideAttackerWinsDef (G : FortressGame) (K : Nat)
+    (repTrig : List G.State → G.State → Prop)
+    (π : G.State → Option G.State)
+    (k : Nat) (hist : List G.State) (clk : Nat) (s : G.State) : Prop :=
+  ¬ G.IsSafeExit s ∧
+  (G.isDefCheckmated s ∨
+    (clk < K ∧ ¬ repTrig hist s ∧
+      match π s with
+      | none => True
+      | some s₂ =>
+          ¬ G.DefStep s s₂ ∨
+          let clk₂ := fideNextClock G clk s s₂
+          let hist₂ := s :: hist
+          (¬ G.IsSafeExit s₂ ∧ clk₂ < K ∧ ¬ repTrig hist₂ s₂ ∧
+            FideAttackerWins G K repTrig π k hist₂ clk₂ s₂)))
+
+/-- **Theorem 8.2A (Cutoff-Guarded to Infinite-Horizon Monotonicity):**
+    For ANY clock cap `K : Nat`, ANY repetition trigger `repTrig`, ANY prior
+    history `hist`, ANY clock `clk`, and ANY policy `π`, an Attacker win under
+    mandatory cutoff guards implies an unguarded infinite-horizon Attacker win.
+    Adding cutoff guards can never create a winning path. (Zero axioms.) -/
+theorem fideAttackerWins_imp_inf {G : FortressGame} {K : Nat}
+    {repTrig : List G.State → G.State → Prop}
+    {π : G.State → Option G.State} :
+    ∀ (k : Nat) (hist : List G.State) (clk : Nat) {s : G.State},
+      FideAttackerWins G K repTrig π k hist clk s →
+      FortressAttackerWinsInf G π k s
+  | 0, _, _, _, h => h
+  | k + 1, hist, clk, s, ⟨s₁, hstep, hnex₁, hbad⟩ => by
+    refine ⟨s₁, hstep, hnex₁, ?_⟩
+    rcases hbad with hmate | ⟨_, _, hpol⟩
+    · exact Or.inl hmate
+    · right
+      cases hπ : π s₁ with
+      | none => trivial
+      | some s₂ =>
+        rw [hπ] at hpol
+        rcases hpol with hndef | ⟨hnex₂, _, _, hwin₂⟩
+        · exact Or.inl hndef
+        · exact Or.inr ⟨hnex₂, fideAttackerWins_imp_inf k (s₁ :: s :: hist)
+            (fideNextClock G (fideNextClock G clk s s₁) s₁ s₂) hwin₂⟩
+
+theorem fideAttackerWinsDef_imp_infDef {G : FortressGame} {K : Nat}
+    {repTrig : List G.State → G.State → Prop}
+    {π : G.State → Option G.State}
+    {k : Nat} {hist : List G.State} {clk : Nat} {s : G.State}
+    (h : FideAttackerWinsDef G K repTrig π k hist clk s) :
+    FortressAttackerWinsInfDef G π k s := by
+  rcases h with ⟨hnex, hbad⟩
+  refine ⟨hnex, ?_⟩
+  rcases hbad with hmate | ⟨_, _, hpol⟩
+  · exact Or.inl hmate
+  · right
+    cases hπ : π s with
+    | none => trivial
+    | some s₂ =>
+      rw [hπ] at hpol
+      rcases hpol with hndef | ⟨hnex₂, _, _, hwin₂⟩
+      · exact Or.inl hndef
+      · exact Or.inr ⟨hnex₂, fideAttackerWins_imp_inf k (s :: hist)
+          (fideNextClock G clk s s₂) hwin₂⟩
+
+/-- **Theorem 8.2B (Cutoff-Guarded Fortress Soundness — `S_att` & `S_def`):**
+    From every `s ∈ C.S_att` (resp. `s ∈ C.S_def`), Attacker has no finite winning
+    path against `C.π` under any clock cap `K`, repetition trigger `repTrig`,
+    prior history `hist`, initial clock `clk`, and horizon `k`. -/
+theorem closedFortress_no_attacker_win_fide {G : FortressGame} (C : ClosedFortressCert G)
+    (K : Nat) (repTrig : List G.State → G.State → Prop)
+    (hist : List G.State) (clk k : Nat) {s : G.State} (hs : C.S_att s) :
+    ¬ FideAttackerWins G K repTrig C.π k hist clk s :=
+  fun h => closedFortress_no_attacker_win_inf C k hs (fideAttackerWins_imp_inf k hist clk h)
+
+theorem closedFortress_no_attacker_win_fide_def {G : FortressGame} (C : ClosedFortressCert G)
+    (K : Nat) (repTrig : List G.State → G.State → Prop)
+    (hist : List G.State) (clk k : Nat) {s : G.State} (hs : C.S_def s) :
+    ¬ FideAttackerWinsDef G K repTrig C.π k hist clk s :=
+  fun h => closedFortress_no_attacker_win_inf_def C k hs (fideAttackerWinsDef_imp_infDef h)
+
+/-- For certified attacker roots, no finite winning horizon against the policy,
+    safety at every horizon and non-winning under mandatory (100,3) and (150,5)
+    cutoffs for the supplied key and comparison. -/
+theorem closedFortress_master_fide_safety {G : FortressGame} {Key : Type}
+    (key : G.State → Key) (eqb : Key → Key → Bool)
+    (C : ClosedFortressCert G) {s : G.State} (hs : C.S_att s) :
+    (∀ k, ¬ FortressAttackerWinsInf G C.π k s) ∧
+    FortressInfiniteHorizonSafeAtt G s ∧
+    (∀ hist clk k, ¬ FideAttackerWins G 100 (kFoldTriggered key eqb 3) C.π k hist clk s) ∧
+    (∀ hist clk k, ¬ FideAttackerWins G 150 (kFoldTriggered key eqb 5) C.π k hist clk s) :=
+  ⟨fun k => closedFortress_no_attacker_win_inf C k hs,
+   fun k => closedFortress_infinite_horizon_safe_att C k hs,
+   fun hist clk k => closedFortress_no_attacker_win_fide C 100 (kFoldTriggered key eqb 3) hist clk k hs,
+   fun hist clk k => closedFortress_no_attacker_win_fide C 150 (kFoldTriggered key eqb 5) hist clk k hs⟩
+
+/-!
+#### Part 8C: Verified Executable Finite-Witness Checker & `by decide` Concrete Fortress Instance
+-/
+
+/-- Computable finite game over `Fin n` with explicit legal move lists and Boolean predicates. -/
+structure FinFortressGame (n : Nat) where
+  attMoves : Fin n → List (Fin n)
+  defMoves : Fin n → List (Fin n)
+  isDefMate : Fin n → Bool
+  isSafeExit : Fin n → Bool
+  isReset : Fin n → Fin n → Bool
+  safeExit_not_mate : ∀ s : Fin n, isSafeExit s = true → isDefMate s = false
+  safeExit_att_closed : ∀ s s' : Fin n, isSafeExit s = true → s' ∈ attMoves s → isSafeExit s' = true
+  safeExit_def_closed : ∀ s s' : Fin n, isSafeExit s = true → s' ∈ defMoves s → isSafeExit s' = true
+  defMove_not_mate : ∀ s s' : Fin n, s' ∈ defMoves s → isDefMate s = false
+
+def FinFortressGame.toFortressGame {n : Nat} (F : FinFortressGame n) : FortressGame where
+  State := Fin n
+  AttStep := fun s s' => s' ∈ F.attMoves s
+  DefStep := fun s s' => s' ∈ F.defMoves s
+  isDefCheckmated := fun s => F.isDefMate s = true
+  IsSafeExit := fun s => F.isSafeExit s = true
+  isReset := F.isReset
+  safeExit_not_checkmated := fun hex hm => by
+    have hf := F.safeExit_not_mate _ hex
+    rw [hf] at hm
+    cases hm
+  safeExit_att_closed := fun hex hstep => F.safeExit_att_closed _ _ hex hstep
+  safeExit_def_closed := fun hex hstep => F.safeExit_def_closed _ _ hex hstep
+  defStep_not_checkmated := fun hstep hm => by
+    have hf := F.defMove_not_mate _ _ hstep
+    rw [hf] at hm
+    cases hm
+
+/-- Pure constructive Boolean list quantifier (zero `Classical.choice`, zero stdlib axioms). -/
+def listAllBool {α : Type} (p : α → Bool) : List α → Bool
+  | [] => true
+  | x :: xs => p x && listAllBool p xs
+
+theorem listAllBool_mem {α : Type} {p : α → Bool} :
+    ∀ {xs : List α}, listAllBool p xs = true → ∀ {x : α}, x ∈ xs → p x = true
+  | [], _, _, hx => nomatch hx
+  | a :: xs, hall, x, hx => by
+    unfold listAllBool at hall
+    cases hpa : p a with
+    | false => rw [hpa] at hall; cases hall
+    | true =>
+      rw [hpa] at hall
+      cases hx with
+      | head => exact hpa
+      | tail _ hmem => exact listAllBool_mem hall hmem
+
+/-- Pure constructive `Fin n` list membership test by `val` equality (`0` axioms). -/
+def finListMem {n : Nat} (target : Fin n) : List (Fin n) → Bool
+  | [] => false
+  | x :: xs => (x.val == target.val) || finListMem target xs
+
+theorem finListMem_imp_mem {n : Nat} {target : Fin n} :
+    ∀ {xs : List (Fin n)}, finListMem target xs = true → target ∈ xs
+  | [], h => by cases h
+  | x :: xs, h => by
+    unfold finListMem at h
+    cases heq : (x.val == target.val) with
+    | true =>
+      have hv : x.val = target.val := Nat.eq_of_beq_eq_true heq
+      have hfin : x = target := Fin.ext hv
+      cases hfin
+      exact List.Mem.head xs
+    | false =>
+      rw [heq] at h
+      exact List.Mem.tail x (finListMem_imp_mem h)
+
+/-- Pure constructive universal check over all `k : Nat` with `k < n` (`0` axioms). -/
+def finAllAux {n : Nat} (p : Fin n → Bool) : (k : Nat) → k ≤ n → Bool
+  | 0, _ => true
+  | k + 1, hk => p ⟨k, hk⟩ && finAllAux p k (Nat.le_of_succ_le hk)
+
+theorem finAllAux_spec {n : Nat} {p : Fin n → Bool} :
+    ∀ (k : Nat) (hk : k ≤ n), finAllAux p k hk = true →
+      ∀ (i : Fin n), i.val < k → p i = true
+  | 0, _, _, _, hlt => nomatch hlt
+  | k + 1, hk, hall, ⟨v, hv⟩, hlt => by
+    unfold finAllAux at hall
+    cases hpk : p ⟨k, hk⟩ with
+    | false => rw [hpk] at hall; cases hall
+    | true =>
+      rw [hpk] at hall
+      cases Nat.lt_or_eq_of_le (Nat.le_of_lt_succ hlt) with
+      | inl hlt' => exact finAllAux_spec k (Nat.le_of_succ_le hk) hall ⟨v, hv⟩ hlt'
+      | inr heq =>
+        cases heq
+        exact hpk
+
+def finAllBool {n : Nat} (p : Fin n → Bool) : Bool :=
+  finAllAux p n (Nat.le_refl n)
+
+theorem finAllBool_spec {n : Nat} {p : Fin n → Bool}
+    (h : finAllBool p = true) (i : Fin n) : p i = true :=
+  finAllAux_spec n (Nat.le_refl n) h i i.isLt
+
+/-- Computable Boolean certificate verifier over `Fin n` (kernel-checkable via `decide`,
+    zero axioms). -/
+def verifyFinFortressCert {n : Nat} (F : FinFortressGame n)
+    (sAtt sDef : Fin n → Bool) (π : Fin n → Option (Fin n)) : Bool :=
+  finAllBool (fun s =>
+    (!sAtt s || (!F.isDefMate s &&
+      listAllBool (fun s₁ => F.isSafeExit s₁ || sDef s₁) (F.attMoves s))) &&
+    (!sDef s || (!F.isDefMate s &&
+      match π s with
+      | none => false
+      | some s₂ => finListMem s₂ (F.defMoves s) && (F.isSafeExit s₂ || sAtt s₂))))
+
+private theorem bool_and_left {a b : Bool} (h : (a && b) = true) : a = true := by
+  cases a <;> cases b <;> first | rfl | cases h
+
+private theorem bool_and_right {a b : Bool} (h : (a && b) = true) : b = true := by
+  cases a <;> cases b <;> first | rfl | cases h
+
+private theorem bool_or_elim {a b : Bool} (h : (a || b) = true) : a = true ∨ b = true := by
+  cases a with
+  | true => exact Or.inl rfl
+  | false => exact Or.inr h
+
+/-- **Soundness Constructor (zero axioms):**
+    If `verifyFinFortressCert F sAtt sDef π = true`, constructs a valid
+    `ClosedFortressCert F.toFortressGame`. -/
+def verifyFinFortressCert_sound {n : Nat} (F : FinFortressGame n)
+    (sAtt sDef : Fin n → Bool) (π : Fin n → Option (Fin n))
+    (hcert : verifyFinFortressCert F sAtt sDef π = true) :
+    ClosedFortressCert F.toFortressGame where
+  S_att := fun s => sAtt s = true
+  S_def := fun s => sDef s = true
+  π := π
+  no_defeat_att := by
+    intro s hs hm
+    have hall := finAllBool_spec hcert s
+    have h1 := bool_and_left hall
+    rw [hs] at h1
+    have hnm := bool_and_left h1
+    rw [hm] at hnm
+    cases hnm
+  no_defeat_def := by
+    intro s hs hm
+    have hall := finAllBool_spec hcert s
+    have h2 := bool_and_right hall
+    rw [hs] at h2
+    have hnm := bool_and_left h2
+    rw [hm] at hnm
+    cases hnm
+  att_closed := by
+    intro s s₁ hs hstep
+    have hall := finAllBool_spec hcert s
+    have h1 := bool_and_left hall
+    rw [hs] at h1
+    have hmoves := bool_and_right h1
+    exact bool_or_elim (listAllBool_mem hmoves hstep)
+  def_closed := by
+    intro s hs
+    have hall := finAllBool_spec hcert s
+    have h2 := bool_and_right hall
+    rw [hs] at h2
+    have hpol := bool_and_right h2
+    cases hπ : π s with
+    | none =>
+      rw [hπ] at hpol
+      cases hpol
+    | some s₂ =>
+      rw [hπ] at hpol
+      have hmem : s₂ ∈ F.defMoves s := finListMem_imp_mem (bool_and_left hpol)
+      exact ⟨s₂, rfl, hmem, bool_or_elim (bool_and_right hpol)⟩
+
+private theorem fin7_lt_of_val {v : Nat} (h : Nat.ble (v + 1) 7 = true) : v < 7 :=
+  Nat.le_of_ble_eq_true h
+
+/-- Abstract seven-vertex graph inspired by a fortress (does not encode actual chess positions):
+    - `0`, `1`: certified attacker roots (`0, 1 → 2` or reset edge `→ 4`).
+    - `2`, `4`: certified defender states; the policy selects `2 → 1` and `4 → 5`.
+    - `5`: absorbing safe exit.
+    - `3`: uncertified attacker-turn blunder target (`2 → 3` is a legal non-policy reply);
+           from `3`, attacker immediately mates via `3 → 6` (`isDefMate 6 = true`). -/
+def miniKQvsKRP : FinFortressGame 7 where
+  attMoves := fun s =>
+    match s.val with
+    | 0 => [⟨2, fin7_lt_of_val rfl⟩, ⟨4, fin7_lt_of_val rfl⟩]
+    | 1 => [⟨2, fin7_lt_of_val rfl⟩, ⟨4, fin7_lt_of_val rfl⟩]
+    | 3 => [⟨6, fin7_lt_of_val rfl⟩]
+    | 5 => [⟨5, fin7_lt_of_val rfl⟩]
+    | _ => []
+  defMoves := fun s =>
+    match s.val with
+    | 2 => [⟨1, fin7_lt_of_val rfl⟩, ⟨3, fin7_lt_of_val rfl⟩]
+    | 4 => [⟨5, fin7_lt_of_val rfl⟩]
+    | 5 => [⟨5, fin7_lt_of_val rfl⟩]
+    | _ => []
+  isDefMate := fun s => s.val == 6
+  isSafeExit := fun s => s.val == 5
+  isReset := fun u v => (v.val == 4) || (u.val == 4 && v.val == 5)
+  safeExit_not_mate := by
+    rintro ⟨v, hv⟩ hex
+    have h5 : v = 5 := Nat.eq_of_beq_eq_true hex
+    cases h5; rfl
+  safeExit_att_closed := by
+    rintro ⟨v, hv⟩ s' hex hmem
+    have h5 : v = 5 := Nat.eq_of_beq_eq_true hex
+    cases h5
+    cases hmem with
+    | head => rfl
+    | tail _ h => cases h
+  safeExit_def_closed := by
+    rintro ⟨v, hv⟩ s' hex hmem
+    have h5 : v = 5 := Nat.eq_of_beq_eq_true hex
+    cases h5
+    cases hmem with
+    | head => rfl
+    | tail _ h => cases h
+  defMove_not_mate := by
+    rintro ⟨v, hv⟩ s' hmem
+    match v with
+    | 0 => cases hmem
+    | 1 => cases hmem
+    | 2 => rfl
+    | 3 => cases hmem
+    | 4 => rfl
+    | 5 => rfl
+    | 6 => cases hmem
+    | v' + 7 => exact nomatch Nat.not_lt_zero v' (Nat.lt_of_add_lt_add_right hv)
+
+def miniKQvsKRP_sAtt : Fin 7 → Bool := fun s => s.val == 0 || s.val == 1
+def miniKQvsKRP_sDef : Fin 7 → Bool := fun s => s.val == 2 || s.val == 4
+def miniKQvsKRP_policy : Fin 7 → Option (Fin 7) := fun s =>
+  match s.val with
+  | 2 => some ⟨1, fin7_lt_of_val rfl⟩
+  | 4 => some ⟨5, fin7_lt_of_val rfl⟩
+  | _ => none
+
+/-- Computable checker discharges all closure obligations of `miniKQvsKRP` via `by decide`
+    (zero axioms). -/
+theorem miniKQvsKRP_cert_valid :
+    verifyFinFortressCert miniKQvsKRP miniKQvsKRP_sAtt miniKQvsKRP_sDef miniKQvsKRP_policy = true := by
+  decide
+
+def miniKQvsKRP_cert : ClosedFortressCert miniKQvsKRP.toFortressGame :=
+  verifyFinFortressCert_sound miniKQvsKRP miniKQvsKRP_sAtt miniKQvsKRP_sDef
+    miniKQvsKRP_policy miniKQvsKRP_cert_valid
+
+/-- Positive non-vacuity control on `miniKQvsKRP`: the alternative reply `2 → 3` is a
+    legal defender move, and any policy playing `3` loses in two rounds (`0 → 2 → 3 → 6`). -/
+theorem miniKQvsKRP_bad_policy_loses :
+    (⟨3, fin7_lt_of_val rfl⟩ : Fin 7) ∈ miniKQvsKRP.defMoves ⟨2, fin7_lt_of_val rfl⟩ ∧
+    FortressAttackerWinsInf miniKQvsKRP.toFortressGame
+      (fun _ => some (⟨3, fin7_lt_of_val rfl⟩ : Fin 7)) 2 ⟨0, fin7_lt_of_val rfl⟩ := by
+  refine ⟨List.Mem.tail _ (List.Mem.head _), ?_⟩
+  refine ⟨⟨2, fin7_lt_of_val rfl⟩, List.Mem.head _, (fun h => nomatch h), Or.inr ?_⟩
+  refine Or.inr ⟨(fun h => nomatch h), ?_⟩
+  exact ⟨⟨6, fin7_lt_of_val rfl⟩, List.Mem.head _, (fun h => nomatch h), Or.inl rfl⟩
+
+/-- Abstract safety at toy vertices 0 and 1, with and without the two mandatory cutoffs. -/
+theorem miniKQvsKRP_master_safety :
+    let G := miniKQvsKRP.toFortressGame
+    let C := miniKQvsKRP_cert
+    let finEq : Fin 7 → Fin 7 → Bool := fun a b => a.val == b.val
+    let s0 : Fin 7 := ⟨0, fin7_lt_of_val rfl⟩
+    let s1 : Fin 7 := ⟨1, fin7_lt_of_val rfl⟩
+    ((∀ k, ¬ FortressAttackerWinsInf G C.π k s0) ∧
+     FortressInfiniteHorizonSafeAtt G s0 ∧
+     (∀ hist clk k, ¬ FideAttackerWins G 100 (kFoldTriggered (id : Fin 7 → Fin 7) finEq 3) C.π k hist clk s0) ∧
+     (∀ hist clk k, ¬ FideAttackerWins G 150 (kFoldTriggered (id : Fin 7 → Fin 7) finEq 5) C.π k hist clk s0)) ∧
+    ((∀ k, ¬ FortressAttackerWinsInf G C.π k s1) ∧
+     FortressInfiniteHorizonSafeAtt G s1 ∧
+     (∀ hist clk k, ¬ FideAttackerWins G 100 (kFoldTriggered (id : Fin 7 → Fin 7) finEq 3) C.π k hist clk s1) ∧
+     (∀ hist clk k, ¬ FideAttackerWins G 150 (kFoldTriggered (id : Fin 7 → Fin 7) finEq 5) C.π k hist clk s1)) :=
+  ⟨closedFortress_master_fide_safety (id : Fin 7 → Fin 7) (fun a b : Fin 7 => a.val == b.val)
+     miniKQvsKRP_cert (show miniKQvsKRP_sAtt ⟨0, fin7_lt_of_val rfl⟩ = true from rfl),
+   closedFortress_master_fide_safety (id : Fin 7 → Fin 7) (fun a b : Fin 7 => a.val == b.val)
+     miniKQvsKRP_cert (show miniKQvsKRP_sAtt ⟨1, fin7_lt_of_val rfl⟩ = true from rfl)⟩
+
+end FideFortressCertificate
 
 end InvariantDefense
 
