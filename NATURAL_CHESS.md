@@ -30,6 +30,20 @@ Count knights and rooks on light squares plus kings on the d-file, modulo two. T
 
 The exhaustive forward search reached 2,261,328 e-capture boards. An independent search matched **31,296** of their reflections to d-captures, leaving **2,230,032** without mirrors. A surviving losing queen blocks this exception.
 
+## All 960 Chess960 Starting Positions (`259 vs 0`)
+
+White has more mirrorless wins in **259 starts**. Black has more in **none**. These are cooperative endings with all pawns home and the king as the first capture, wherever it stands. Castling requires rights and clear paths, with no attack tests. We forget rights when comparing final placements. Each start gets its own count.
+
+| Can an odd number of moves restore the opening placement before a capture? | Starts | White leads | Tied | Black leads |
+|---|---:|---:|---:|---:|
+| Yes | 476 | 0 | 476 | 0 |
+| No | 484 | 259 | 225 | 0 |
+| **Total** | **960** | **259** | **701** | **0** |
+
+An odd return lets the same visible position occur with either side to move. In those 476 starts every ending pairs with its mirror. Other ties can have many unpaired boards. Standard chess (#518) has 170,544 per side. At #8 (`QBNNBRKR`), only knights can move and White leads by six, 10,662 to 10,656.
+
+Run `python3 scripts/verify_chess960.py` with the Python `chess` package. The [checker](scripts/verify_chess960.py) rebuilds each back rank with castling rights, counts knight placements by move parity and merges boards with two possible last captures. It checks [every row](data/chess960.csv) using the knight connectivity result that a placement of four knights with the required parity is reachable by knight moves from the center unless the previous mover has both knights trapped in back-rank holes. It tests those exceptions for a possible last back-rank move. The script assumes this connectivity result.
+
 ## Check the arithmetic
 
 Run `python3 scripts/verify_natural_chess.py` with the Python `chess` package installed. It replays both shortest wins and the mirror pair, checks parity after each ply, and enumerates the static counts independently of the forward search.
