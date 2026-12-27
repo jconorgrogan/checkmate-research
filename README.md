@@ -80,6 +80,10 @@ In the two games below, the pawns restrict which pieces can move, and the kings 
 
 The stronger [Chiral Balance Conjecture](CHIRAL_MATES.md) asks whether `N(a, b) = N(b, a)`, where `N` counts mirror pairs with `a` reachable White-winning masks and `b` Black-winning masks. For `M_KQkq_30`, [replay and retrograde analysis](scripts/verify_chiral_balance.py) give **14/16 for White and 16/16 for Black**. Whether the full distribution balances remains open.
 
+> **[Natural Chess](NATURAL_CHESS.md)** ends on king capture. Even without castling records,
+> 341,088 king-first wins with all pawns home have no reachable mirror.
+> Replay the seven-ply win and [check the counts](scripts/verify_natural_chess.py).
+
 ## Theorem 1: Universal Board-Only `W(n, p) = B(n, p)` & Exact Global Parity
 
 **Statement:** Under clockless standard legal chess rules (legal moves, castling, legal effective en passant, and promotions enforced), count each reachable checkmate board `(board, side-to-move)` once, forgetting unused castling flags at the terminal board. For every piece count `n` (`2 <= n <= 32`) and every pawn count `p` (`0 <= p <= 16`), the reachable checkmate sets are mirror-identical (`Mate k -> Mate (rev k)`) and **`W(n, p) = B(n, p)`**. Moreover, both the pure no-castling reachable set and the standard board-plus-turn reachable set have **ODD** cardinality (`|R_{0,leg}(s_0)| mod 2 = 1` and `|R_{board+stm}(s_0)| mod 2 = 1`), with exact White-start-only cardinality **`2,079,173,445`**.

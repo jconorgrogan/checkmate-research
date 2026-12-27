@@ -2,6 +2,10 @@
 
 A checkmate can remember who moved first. In [the example below](#one-board-pair-32-states), Black can deliver mate with **any of 16 castling masks**. White can reach the reflected mate with **only 14**.
 
+> **[Natural Chess](NATURAL_CHESS.md)** ends on king capture. Even without castling records,
+> 341,088 king-first wins with all pawns home have no reachable mirror.
+> Replay the seven-ply win and [check the counts](scripts/verify_natural_chess.py).
+
 ## What the position remembers
 
 In clockless legal chess (`V_leg`), let τ flip ranks, exchange piece colors and the turn, and exchange `K ↔ k` and `Q ↔ q`. A **Chiral Mate** is a checkmate reachable from the standard White-to-move start whose exact image under τ is unreachable from that start. Effective en passant is absent at mate.
